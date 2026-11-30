@@ -1115,6 +1115,62 @@ COVERS["ace-crane-rated-twice-the-load"] = [
     C(428, 238, 9, "s w"),
 ];
 
+// OBSC Perfection — what it makes: build-to-print steel parts. A machined flange (bore and six bolt holes, one in
+// the accent), a shock-absorber rod with its eye end, and a stamped bracket below.
+COVERS["obscp-kitchen-same-reservation-book"] = [
+  "teal",
+  L(146, 262, 540, 262, "s t") +
+    // the flange: disc, bore, six bolt holes
+    C(440, 138, 70, "s w") +
+    C(440, 138, 28, "s m") +
+    C(440, 138, 12, "s w") +
+    range(6)
+      .map((i) => {
+        const a = (i * Math.PI) / 3 - Math.PI / 2;
+        return C(f(440 + 48 * Math.cos(a)), f(138 + 48 * Math.sin(a)), 7, i === 0 ? "s a" : "s d");
+      })
+      .join("") +
+    // the shock-absorber rod: eye, bush, rod, chamfered tip
+    C(180, 110, 20, "s w") +
+    C(180, 110, 8, "s d") +
+    R(198, 101, 150, 18, 4, "s l") +
+    P("M348 101 l10 4 v10 l-10 4", "s") +
+    L(250, 101, 250, 119, "s t") +
+    // the stamped bracket: an L with two punched holes
+    P("M190 240 h140 v-16 h-118 v-50 h-22 z", "s m") +
+    C(201, 194, 6, "s w") +
+    C(296, 232, 5, "s w"),
+];
+
+// Aimtron Electronics — what it makes: boards and the boxes they go into. A populated circuit board (two chips,
+// traces, mounting holes) cabled to a box-build enclosure with a panel, vents and one status light (the accent).
+COVERS["aimtron-fixer-upper-two-more"] = [
+  "green",
+  L(146, 262, 540, 262, "s t") +
+    // the board
+    R(166, 72, 236, 162, 12, "s l") +
+    C(186, 92, 6, "s w") +
+    C(382, 92, 6, "s w") +
+    C(186, 214, 6, "s w") +
+    C(382, 214, 6, "s w") +
+    P("M236 132 H300 V176 H330", "s t") +
+    P("M236 132 V210 H360", "s t") +
+    P("M210 100 H360", "s t") +
+    G(236, 132, chip(), 0.8) +
+    G(330, 176, chip(), 0.6) +
+    C(300, 104, 7, "s m") +
+    C(320, 104, 7, "s m") +
+    // the cable to the enclosure
+    P("M402 152 C 414 152 412 162 424 162", "s") +
+    // the enclosure: body, panel, vents, status light
+    R(424, 84, 112, 150, 10, "s w") +
+    R(440, 102, 80, 42, 4, "s m") +
+    range(4)
+      .map((i) => L(442, 166 + i * 12, 500, 166 + i * 12, "s t"))
+      .join("") +
+    C(512, 210, 6, "s a"),
+];
+
 // --- frame --------------------------------------------------------------------
 function frame(tone, body, label) {
   const t = TONES[tone];
