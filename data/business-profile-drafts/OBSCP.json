@@ -1,0 +1,220 @@
+{
+  "company": "OBSCP",
+  "company_name": "OBSC Perfection Limited",
+  "prepared_on": "2026-11-30",
+  "review_status": "user_approved",
+  "source_period": "H1 FY27",
+  "latest_source_date": "2026-10-31",
+  "about_company": {
+    "about_short": "Precision metal components manufacturer serving automotive, defense, marine, and renewables customers.",
+    "about_long": "OBSC Perfection Limited makes precision metal components and assemblies for automotive, defense, marine, and renewable-energy applications. It is a build-to-print manufacturer, producing to customer specifications through machining, investment casting, hot and cold forging, stamping, and surface treatment. The company earns revenue from component sales to OEMs and Tier-1 suppliers, including through customer nominations. It operates six manufacturing facilities in India and reported exports to 17 countries in FY26.",
+    "business_intro": "OBSCP is a precision-engineering supplier that makes parts to customers' drawings rather than selling a standard product catalogue. Automotive parts for OEMs and Tier-1 suppliers are most of revenue; marine is a long-standing line (17.8% of FY22 revenue and 14.4% in H1 FY27), while defence and aerospace work is still early. Forging and stamping have been added to its machining and investment-casting base.",
+    "company_timeline": [
+      {
+        "year": 2017,
+        "title": "Incorporated as OBSC Perfection",
+        "detail": "OBSC Perfection Limited was incorporated in 2017.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slide 13, Key Milestones"
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "title": "Opens first machining plant in Pune",
+        "detail": "Plant 1, the company's first machining facility, was established in Pune.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slide 13, Key Milestones"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Opens investment casting plant in Pune",
+        "detail": "Plant 2 added investment casting in Pune; surface treatment also dates from 2022.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slides 13 and 16"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Listed on NSE Emerge",
+        "detail": "The company listed on the SME platform and added a Pune machining facility.",
+        "sources": [
+          {
+            "url": "https://www.obscperfection.com/obscp_reports/OBSCPERFECTION_20052026160620_Disclosure_Investor_Presentation_20May26.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Revenue journey"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Adds hot and cold forging plants",
+        "detail": "Plant 5 in Pune began hot forging, and the Faridabad facility (Plant 6, bought as machinery assets) added cold forging.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slides 13 and 16"
+          },
+          {
+            "url": "https://www.obscperfection.com/obscp_reports/OBSCPERFECTION_20052026160620_Disclosure_Investor_Presentation_20May26.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Value Chain Up-move with Forging Capability"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Adds stamping; gets AS 9100D certification",
+        "detail": "Stamping capacity was installed in H1 FY27, and the purchase came with about ₹2 Cr a month of existing business. AS 9100D certification for the aerospace division followed TÜV India's recommendation on 7 September 2026. Land was also acquired at Supa and Sanand.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slides 10 and 13"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "Machining, investment casting, hot and cold forging, stamping, surface treatment, welding and fabrication, and assembly and packaging are disclosed in the FY26 deck.",
+        "title": "Eight process capabilities",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.obscperfection.com/obscp_reports/OBSCPERFECTION_20052026160620_Disclosure_Investor_Presentation_20May26.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Manufacturing Processes"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "OBSCP reports six facilities across Pune, Chennai and Faridabad, with more than 175,000 square feet of manufacturing space.",
+        "title": "Six manufacturing facilities",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.obscperfection.com/obscp_reports/OBSCPERFECTION_20052026160620_Disclosure_Investor_Presentation_20May26.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "About OBSC Perfection"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "Exports were ₹4,899.5 lakh, 28.9% of H1 FY27 revenue from operations, against 19.6% in FY26, 20.1% in FY25 and 16.9% in FY24. The USA alone was 17.5% of H1 FY27 revenue (6.3% in FY26). Exports were also 55% of the ₹1,200+ Cr order book at 30 September 2026. OBSCP sold to 16 countries in H1 FY27 and 17 in FY26.",
+        "title": "Exports were 28.9% of H1 FY27 revenue",
+        "period": "FY24–H1 FY27",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Exports, FY24",
+            "value": 16.9
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Exports, FY25",
+            "value": 20.1
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Exports, FY26",
+            "value": 19.6
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Exports, H1 FY27",
+            "value": 28.9
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+            "label": "H1 FY27 investor presentation (31 Oct 2026)",
+            "locator": "Slides 12, 18, 19 and 24"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Management says confirmed nominations are binding documents; purchase orders, nominated orders and scheduling agreements make up different parts of the order book.",
+        "title": "Nominations underpin programme work",
+        "period": "Q4 FY26",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_25052026164158_Disclosure_Transcript_25th_May_2026.pdf",
+            "label": "Q4 FY26 earnings call",
+            "locator": "Q&A"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "In May 2025 management named its three largest customers: ZF Group, Tenneco and JTEKT. In May 2026 it said Tata AutoComp had risen from its 10th-largest customer a year earlier to its second-largest that month. No customer's share of revenue is disclosed in the decks or calls.",
+        "title": "Top customers: ZF, Tenneco, JTEKT; Tata AutoComp now No. 2",
+        "period": "May 2025–May 2026",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_21052025145546_Transcript_of_Investor_Conference_Call_19_May_2025.pdf",
+            "label": "Q4 FY25 earnings call (19 May 2025)",
+            "locator": "Q&A"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_25052026164158_Disclosure_Transcript_25th_May_2026.pdf",
+            "label": "Q4 FY26 earnings call (21 May 2026)",
+            "locator": "Q&A"
+          }
+        ],
+        "category": "customers"
+      }
+    ],
+    "what_changed": {
+      "headline": "Exports and marine took a bigger share of H1 FY27 revenue; forging and stamping were added",
+      "text": "In H1 FY27 exports rose to 28.9% of revenue from 19.6% in FY26, Marine to 14.4% from 6.3%, and Automotive fell to 79.2% from 85.6%. The process base widened at the same time: 12,000 tonnes a year of hot and cold forging capacity, installed over Q4 FY26, ran at about 35% in H1 FY27 (annualised), and stamping capacity installed in H1 FY27 was 13% utilised.",
+      "period": "FY26–H1 FY27",
+      "sources": [
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+          "label": "H1 FY27 investor presentation (31 Oct 2026)",
+          "locator": "Slides 10, 17 and 24"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "H1 FY27 investor presentation (31 Oct 2026)",
+      "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_31102026173809_Disclosure_Investor_Presentation_31st_Oct_2026_.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 investor presentation",
+      "url": "https://www.obscperfection.com/obscp_reports/OBSCPERFECTION_20052026160620_Disclosure_Investor_Presentation_20May26.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY25 earnings call (19 May 2025)",
+      "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_21052025145546_Transcript_of_Investor_Conference_Call_19_May_2025.pdf",
+      "locator": "customers"
+    },
+    {
+      "label": "Q4 FY26 earnings call (21 May 2026)",
+      "url": "https://nsearchives.nseindia.com/corporate/OBSCPERFECTION_25052026164158_Disclosure_Transcript_25th_May_2026.pdf",
+      "locator": "customers and business model"
+    }
+  ]
+}

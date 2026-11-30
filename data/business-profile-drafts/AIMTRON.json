@@ -1,22 +1,22 @@
 {
   "company": "AIMTRON",
   "company_name": "Aimtron Electronics",
-  "prepared_on": "2026-09-25",
+  "prepared_on": "2026-11-30",
   "review_status": "user_approved",
-  "source_period": "FY26",
-  "latest_source_date": "2026-05-02",
+  "source_period": "H1 FY27",
+  "latest_source_date": "2026-11-12",
   "about_company": {
-    "about_long": "Aimtron Electronics provides electronics system design and manufacturing, including PCB assembly, box-build system integration and ODM programs. It serves industrial, telecom, power, IoT, medical, automotive, defence and other customers. Its India operations are in Vadodara and Bengaluru. The group also includes Aimtron Electronics LLC in Texas and Aimtron International Controls in Decatur, Illinois, following the 2026 acquisition of International Control Services. Revenue comes from design and manufacturing programs; the FY26 product mix reported by the company covers India standalone operations.",
+    "about_long": "Aimtron Electronics provides electronics system design and manufacturing, including PCB assembly, box-build system integration and ODM programs. It serves industrial, telecom, power, IoT, medical, automotive, defence and other customers. Its India operations are in Vadodara and Bengaluru, and Aimtron Mechatronics, a wholly owned Indian subsidiary set up in September 2025, is building a greenfield plant in Vadodara. The group also includes Aimtron Electronics LLC in Texas and Aimtron International Controls in Decatur, Illinois, following the 2026 acquisition of International Control Services. Revenue comes from design and manufacturing programs; the H1 FY27 product mix is reported for the consolidated group, while the FY26 mix covered the India company only.",
     "about_short": "Aimtron Electronics is an ODM-led ESDM company offering design, PCB assembly, Box Build and system integration.",
-    "business_intro": "Aimtron designs and manufactures electronics for industrial and other equipment makers. Customers pay for PCB assembly, full-system box builds and design-led manufacturing programs; its US acquisition joined group results for two months of FY26.",
+    "business_intro": "Aimtron designs and manufactures electronics for industrial and other equipment makers. Customers pay for PCB assembly, full-system box builds and design-led manufacturing programs. Its US subsidiary AIC, consolidated from February 2026, booked about US$6 million to US$6.5 million of revenue in H1 FY27, by management's account.",
     "company_timeline": [
       {
         "year": 2011,
         "title": "Aimtron Electronics Private Limited incorporated",
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 7"
           }
         ]
@@ -26,9 +26,24 @@
         "title": "Operations began with the first SMT line",
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 7"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "title": "Opened the Vadodara manufacturing plant",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
+            "locator": "Slide 7"
+          },
+          {
+            "url": "https://nsearchives.nseindia.in/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf",
+            "label": "FY26 annual report"
           }
         ]
       },
@@ -37,8 +52,8 @@
         "title": "Bengaluru manufacturing facility inaugurated",
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 7"
           }
         ]
@@ -48,8 +63,8 @@
         "title": "Listed on the NSE Emerge platform",
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 7"
           }
         ]
@@ -59,8 +74,8 @@
         "title": "Acquired International Control Services in Decatur, Illinois",
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slides 7 and 13"
           }
         ]
@@ -68,134 +83,272 @@
     ],
     "business_facts": [
       {
-        "category": "business_model",
-        "title": "India product mix",
-        "text": "In FY26 India standalone revenue, Box Build contributed 68.8%, PCBA 28.6% and ODM 2.6%. These shares exclude the US acquired business.",
+        "text": "In FY26 standalone revenue, which covers Aimtron Electronics Ltd only and none of its US subsidiaries (the Texas LLC or AIC), Box Build contributed 68.8%, PCBA 28.6% and ODM 2.6%.",
+        "title": "Product mix of the Indian company (standalone)",
         "period": "FY26, India standalone",
-        "sources": [
-          {
-            "label": "FY26 investor presentation",
-            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
-            "locator": "Slide 33"
-          }
-        ],
         "metrics": [
           {
+            "unit": "% of standalone revenue",
             "label": "Box Build share",
-            "value": 68.8,
-            "unit": "% of India revenue"
+            "value": 68.8
           },
           {
+            "unit": "% of standalone revenue",
             "label": "PCBA share",
-            "value": 28.6,
-            "unit": "% of India revenue"
+            "value": 28.6
           },
           {
+            "unit": "% of standalone revenue",
             "label": "ODM share",
-            "value": 2.6,
-            "unit": "% of India revenue"
+            "value": 2.6
           }
-        ]
-      },
-      {
-        "category": "geography",
-        "title": "India standalone customer geography",
-        "text": "India accounted for 74.3% of FY26 India standalone revenue by customer geography; the USA accounted for 11.1%. This split is not the consolidated group mix.",
-        "period": "FY26, India standalone",
+        ],
         "sources": [
           {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 33"
           }
         ],
+        "category": "business_model"
+      },
+      {
+        "text": "By customer geography, India was 74.3% of FY26 standalone revenue, the USA 11.1%, North America 7.9%, Spain 3.3%, Australia 1.6% and others 1.8% (FY26 deck). The FY26 annual report puts FOB goods exports at ₹32.4 Cr, 12.6% of the same standalone revenue, against the deck's 25.7% outside India; the two measures are not reconciled in the company's documents. On the annual report's measure, exports fell from 73.9% of standalone revenue in FY24 to 44.7% in FY25 and 12.6% in FY26 (derived). The H1 FY27 deck gives no revenue geography.",
+        "title": "Customer regions and exports (standalone)",
+        "period": "FY26 standalone; exports FY24 to FY26",
         "metrics": [
           {
-            "label": "India share",
+            "label": "India",
             "value": 74.3,
-            "unit": "% of India revenue"
+            "unit": "% of standalone revenue"
           },
           {
-            "label": "USA share",
+            "label": "USA",
             "value": 11.1,
-            "unit": "% of India revenue"
+            "unit": "% of standalone revenue"
+          },
+          {
+            "label": "North America",
+            "value": 7.9,
+            "unit": "% of standalone revenue"
+          },
+          {
+            "label": "Spain",
+            "value": 3.3,
+            "unit": "% of standalone revenue"
+          },
+          {
+            "label": "Australia",
+            "value": 1.6,
+            "unit": "% of standalone revenue"
+          },
+          {
+            "label": "Others",
+            "value": 1.8,
+            "unit": "% of standalone revenue"
           }
-        ]
-      },
-      {
-        "category": "footprint",
-        "title": "India and US operating footprint",
-        "text": "The deck lists manufacturing operations in Vadodara and Bengaluru, and the acquired International Control Services facility in Decatur, Illinois, under the Texas subsidiary.",
-        "period": "FY26",
+        ],
         "sources": [
           {
-            "label": "FY26 investor presentation",
-            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf"
-          }
-        ]
-      },
-      {
-        "category": "capabilities",
-        "title": "Current approvals and qualifications",
-        "text": "The deck lists AS9100D, ISO 13485, IATF 16949, CDSCO and Trusted Telecom Partner status. RDSO railway vendor approval remains in progress.",
-        "period": "FY26",
-        "sources": [
-          {
-            "label": "FY26 investor presentation",
             "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
+            "locator": "Slide 33"
+          },
+          {
+            "url": "https://nsearchives.nseindia.in/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf",
+            "label": "FY26 annual report",
+            "locator": "Standalone notes 19 and 32"
+          },
+          {
+            "url": "https://archives.nseindia.com/annual_reports/SME_AR_27603_AIMTRON_2024_2025_A_11097029_23082025151609.pdf",
+            "label": "FY25 annual report",
+            "locator": "Earnings in foreign currencies note"
+          },
+          {
+            "url": "https://archives.nseindia.com/annual_reports/SME_AR_25855_AIMTRON_2023_2024_05092024175033.pdf",
+            "label": "FY24 annual report",
+            "locator": "Note 30, earnings in foreign currencies"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Manufacturing runs in Vadodara and Bengaluru, with design centres in Vadodara and Ahmedabad. The H1 FY27 deck counts 9 SMT lines with 2 more upcoming; the FY26 deck lists 9 SMT lines, 37 THT lines and 3 box-build lines. In the US, AIC's plant of about 58,000 sq ft in Decatur, Illinois, sits under the Texas subsidiary Aimtron Electronics LLC. Aimtron Mechatronics, a wholly owned Indian subsidiary, was still building its greenfield plant in Vadodara at the 6 Nov 2026 call.",
+        "title": "India and US operating footprint",
+        "period": "H1 FY27",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_06112026165641_Intimation_Investor_Presentation_for_Concall_06-11-2026.pdf",
+            "label": "H1 FY27 investor presentation",
+            "locator": "Slides 5, 9, 10 and 13"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
+            "locator": "Slide 18"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_12112026161221_Intimation_Con_Call_Transcript_12-11-2026.pdf",
+            "label": "H1 FY27 earnings call transcript",
+            "locator": "Page 17"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The deck lists AS9100D, ISO 13485, IATF 16949, CDSCO and Trusted Telecom Partner status. RDSO railway vendor approval remains in progress.",
+        "title": "Current approvals and qualifications",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
             "locator": "Slide 17"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "AIC added about US$1.6 million of revenue in the last two months of FY26 and, by management's account, about US$6 million to US$6.5 million in H1 FY27. Its order book rose from US$7.2 million at 31 Mar 2026 to US$18.8 million at 30 Sep 2026, after a record Q2 FY27 order intake of about US$12 million, and it added five new customers in that quarter.",
+        "title": "AIC (US): revenue and order book since the acquisition",
+        "period": "FY26 to H1 FY27, AIC",
+        "metrics": [
+          {
+            "label": "AIC order book, 31 Mar 2026",
+            "value": 7.2,
+            "unit": "USD million"
+          },
+          {
+            "label": "AIC order book, 30 Sep 2026",
+            "value": 18.8,
+            "unit": "USD million"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_12112026161221_Intimation_Con_Call_Transcript_12-11-2026.pdf",
+            "label": "H1 FY27 earnings call transcript",
+            "locator": "Pages 5 and 15"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_06112026165641_Intimation_Investor_Presentation_for_Concall_06-11-2026.pdf",
+            "label": "H1 FY27 investor presentation",
+            "locator": "Slide 10"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+            "label": "FY26 investor presentation",
+            "locator": "Slide 14"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_02052026182728_Intimation_InvestorPresentation_Transcripts_02-05-2026.pdf",
+            "label": "H2 FY26 earnings call transcript",
+            "locator": "Page 22"
+          }
+        ],
+        "category": "expansion"
+      },
+      {
+        "category": "customers",
+        "title": "Group concentration undisclosed; acquired ICS's top five at 40%",
+        "text": "Aimtron does not disclose customer concentration for the group; its H1 FY27 deck says it serves 100+ customers. The January 2026 acquisition deck gives the acquired ICS business (now AIC) top 3 customers at 25% and top 5 at 40% of its revenue, without a period. AIC's North American OEM relationships include Caterpillar and John Deere (H1 FY27 deck).",
+        "period": "ICS, disclosed Jan 2026 (period not stated)",
+        "metrics": [
+          {
+            "label": "Top 3 customers",
+            "value": 25,
+            "unit": "% of ICS revenue"
+          },
+          {
+            "label": "4–5 largest customers",
+            "value": 15,
+            "unit": "% of ICS revenue"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_28012026093941_Investor_presentation.pdf",
+            "label": "Acquisition presentation on ICS (28 Jan 2026)",
+            "locator": "Customer Concentration & Sector Mix slide"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_06112026165641_Intimation_Investor_Presentation_for_Concall_06-11-2026.pdf",
+            "label": "H1 FY27 investor presentation",
+            "locator": "Slides 5 and 10"
           }
         ]
       },
       {
         "category": "expansion",
-        "title": "US acquisition contribution",
-        "text": "International Control Services, now Aimtron International Controls, contributed US$1.6 million to consolidated FY26 revenue over two months.",
-        "period": "FY26, two months",
+        "title": "₹205 Cr preferential issue to fund acquisitions",
+        "text": "Shareholders approved a preferential issue of about ₹205 Cr; on the 6 Nov 2026 call management said about ₹30 Cr would go to working capital and the rest to acquisitions. It is evaluating targets in South India and North America, possibly Mexico, and said two companies are lined up; no deal had been signed by that call. An earlier ₹94.57 Cr warrant issue (September 2025) part-funded the AIC purchase alongside US$4.3 million of debt and internal accruals.",
+        "period": "H1 FY27 call, 6 Nov 2026",
         "sources": [
           {
-            "label": "H2 FY26 earnings call transcript",
-            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_02052026182728_Intimation_InvestorPresentation_Transcripts_02-05-2026.pdf",
-            "locator": "Page 21"
-          }
-        ],
-        "metrics": [
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_12112026161221_Intimation_Con_Call_Transcript_12-11-2026.pdf",
+            "label": "H1 FY27 earnings call transcript",
+            "locator": "Pages 3, 8 and 22"
+          },
           {
-            "label": "AIC contribution",
-            "value": 1.6,
-            "unit": "USD million"
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_28012026093941_Investor_presentation.pdf",
+            "label": "Acquisition presentation on ICS (28 Jan 2026)",
+            "locator": "Financing of Acquisition slide"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_04112026155904_Board_Meeting_Outcome_-_Revised.pdf",
+            "label": "H1 FY27 financial results (revised board outcome)"
           }
         ]
       }
     ],
     "what_changed": {
       "headline": "A US operating business joined Aimtron’s group",
-      "text": "Aimtron acquired International Control Services in Decatur, Illinois, in 2026 and now operates it as Aimtron International Controls. The acquired business contributed US$1.6 million during two months of FY26 consolidation. The reported India product mix therefore describes the standalone India business, while the FY26 group financials include the acquired US operation.",
-      "period": "FY26",
+      "text": "Aimtron completed its purchase of International Control Services in Decatur, Illinois, in January 2026 and runs it as Aimtron International Controls (AIC), consolidated from February 2026. AIC added about US$1.6 million of revenue in the last two months of FY26 and, by management's account, about US$6 million to US$6.5 million in H1 FY27. Revenue earned outside the Indian company (consolidated minus standalone, derived) rose from 14.6% of consolidated revenue in FY26 to 28.1% in H1 FY27; it includes the Texas subsidiary as well as AIC.",
+      "period": "FY26 to H1 FY27",
       "sources": [
         {
-          "label": "FY26 investor presentation",
-          "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
-          "locator": "Slides 7 and 13"
+          "url": "https://nsearchives.nseindia.in/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf",
+          "label": "FY26 annual report",
+          "locator": "Chairman's message; notes 18 and 19"
         },
         {
-          "label": "H2 FY26 earnings call transcript",
-          "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_02052026182728_Intimation_InvestorPresentation_Transcripts_02-05-2026.pdf",
-          "locator": "Page 21"
+          "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_04112026155904_Board_Meeting_Outcome_-_Revised.pdf",
+          "label": "H1 FY27 financial results (revised board outcome)",
+          "locator": "Page 3"
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_12112026161221_Intimation_Con_Call_Transcript_12-11-2026.pdf",
+          "label": "H1 FY27 earnings call transcript",
+          "locator": "Page 15"
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+          "label": "FY26 investor presentation",
+          "locator": "Slides 7, 13 and 14"
         }
       ]
     }
   },
   "about_sources": [
     {
-      "label": "Aimtron FY26 investor presentation",
-      "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
-      "locator": "Slides 7, 13 and 33"
+      "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_06112026165641_Intimation_Investor_Presentation_for_Concall_06-11-2026.pdf",
+      "label": "Aimtron H1 FY27 investor presentation",
+      "locator": "Slides 5, 9, 10, 13 and 19"
     },
     {
-      "label": "Aimtron H2 FY26 earnings-call transcript",
-      "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_02052026182728_Intimation_InvestorPresentation_Transcripts_02-05-2026.pdf",
-      "locator": "Management remarks and page 21"
+      "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_12112026161221_Intimation_Con_Call_Transcript_12-11-2026.pdf",
+      "label": "Aimtron H1 FY27 earnings-call transcript",
+      "locator": "Pages 3, 5, 8, 15, 17 and 22"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/corporate/AIMTRON_29042026180627_Intimation_Investor_Presentation_for_Concall_29-04-2026.pdf",
+      "label": "Aimtron FY26 investor presentation",
+      "locator": "Slides 7, 13, 14, 18 and 33"
+    },
+    {
+      "url": "https://nsearchives.nseindia.in/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf",
+      "label": "Aimtron FY26 annual report",
+      "locator": "Chairman's message; notes 18, 19 and 32"
     }
   ]
 }
