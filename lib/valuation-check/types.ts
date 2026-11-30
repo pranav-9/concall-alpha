@@ -104,7 +104,14 @@ export type ValuationCheckRow = {
     industry_n?: number | null;
     industry_median_pe?: number | null;
     context_only?: boolean;
-    /** Phase C peer pill (v2+): current multiple vs the whole-industry median row. */
+    /**
+     * Where the median row comes from (2026-11-30). "peer_set": the company page's embedded
+     * table, a median over the peers Screener curates for this company (industry_n of them).
+     * "whole_industry" or absent: the old peers API's whole-industry median.
+     */
+    median_basis?: "peer_set" | "whole_industry" | null;
+    source?: "page_embedded" | "api" | null;
+    /** Phase C peer pill (v2+): current multiple vs the median row (see median_basis). */
     pill?: ValuationPill | null;
     ratio_to_industry_median?: number | null;
     pill_basis?: string | null;
@@ -336,6 +343,8 @@ export type NormalizedValuationCheck = {
   peerContext: {
     medianPe: number | null;
     industryN: number | null;
+    /** True when the median is over Screener's curated peer set, not the whole industry. */
+    peerSet: boolean;
     qualityContextNote: string | null;
   } | null;
 };
