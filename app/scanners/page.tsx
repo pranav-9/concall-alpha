@@ -10,7 +10,8 @@
 // against the Screener market cap under the Valuation Check, with its growth).
 // Plus four broker scans off the Broker Notes tab's data (Under the radar, Targets
 // raised / cut, Street vs price, Upside to target), listed only while
-// BROKER_NOTES_ENABLED is on (visibleScans); they share one read.
+// BROKER_NOTES_ENABLED is on (visibleScans); they share one read. The index lists
+// them as their own group, "From broker notes", under the six (scanGroups).
 //
 // Each card carries its scan's count over the discovery-listed companies. An old
 // tab link (`?scan=` / `?mine=` / `?sort=`) redirects to the scan's own page.
@@ -20,11 +21,11 @@ import Link from "next/link";
 import { permanentRedirect } from "next/navigation";
 
 import { currentReportingQuarter } from "@/lib/current-quarter";
-import { buildScans, listedScope, scanCounts } from "@/lib/scanners/scope";
+import { buildScans, listedScope, scanCounts, type ScanCounts } from "@/lib/scanners/scope";
 import { cn } from "@/lib/utils";
 
-import { legacyScannersHref, scannersHref, visibleScans } from "./href";
-import { SCAN_META } from "./meta";
+import { legacyScannersHref, scanGroups, scannersHref, visibleScans, type ScanId } from "./href";
+import { SCAN_GROUP_META, SCAN_META } from "./meta";
 import { readScanInputs } from "./read";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export default async function ScannersIndexPage({
   if (legacy) permanentRedirect(legacy);
 
   const scans = visibleScans();
+  const groups = scanGroups();
   const counts = scanCounts(buildScans(await readScanInputs(scans), listedScope, currentReportingQuarter()));
 
   return (
@@ -61,43 +63,90 @@ export default async function ScannersIndexPage({
           </p>
         </header>
 
-        <ul className="mt-7 grid gap-3 sm:mt-9 sm:grid-cols-2 lg:grid-cols-3">
-          {scans.map((id) => {
-            const { label, blurb, countNoun } = SCAN_META[id];
-            const count = counts[id];
+        {groups.length === 1 ? (
+          <ScanCards scans={groups[0].scans} counts={counts} headingLevel="h2" className="mt-7 sm:mt-9 lg:grid-cols-3" />
+        ) : (
+          groups.map((group, index) => {
+            const { heading, note } = SCAN_GROUP_META[group.id];
             return (
-              <li key={id}>
-                <Link
-                  href={scannersHref(id, false)}
-                  prefetch={false}
-                  className={cn(
-                    "group flex h-full flex-col rounded-xl border border-[var(--rule)] bg-[var(--paper-2)] px-5 py-4 transition-colors",
-                    "hover:bg-[var(--paper)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--signal)]",
-                  )}
-                >
-                  <h2 className="house-display text-[21px] leading-[1.1] text-[var(--ink)] sm:text-[23px]">{label}</h2>
-                  <p className="mt-2 flex-1 text-[13px] leading-[1.5] text-[var(--ink-soft)]">{blurb}</p>
-                  <p className="house-data mt-4 flex items-baseline justify-between gap-3 text-[11px] text-[var(--ink-soft)]">
-                    <span>
-                      {count != null ? (
-                        <>
-                          <span className="text-[20px] leading-none text-[var(--signal)]">{count}</span>{" "}
-                          {countNoun}
-                        </>
-                      ) : (
-                        "Unavailable just now"
-                      )}
+              <section
+                key={group.id}
+                aria-labelledby={`scan-group-${group.id}`}
+                className={index === 0 ? "mt-7 sm:mt-9" : "mt-10 sm:mt-12"}
+              >
+                <div className="border-t border-[var(--rule)] pt-4">
+                  <h2
+                    id={`scan-group-${group.id}`}
+                    className="house-display text-[22px] leading-[1.1] text-[var(--ink)] sm:text-[26px]"
+                  >
+                    {heading}
+                    <span className="house-data ml-2 align-middle text-[11px] text-[var(--ink-soft)]">
+                      {group.scans.length} scans
                     </span>
-                    <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
-                      &rarr;
-                    </span>
-                  </p>
-                </Link>
-              </li>
+                  </h2>
+                  <p className="mt-1.5 max-w-2xl text-[13px] leading-[1.5] text-[var(--ink-soft)]">{note}</p>
+                </div>
+                <ScanCards
+                  scans={group.scans}
+                  counts={counts}
+                  headingLevel="h3"
+                  className={cn("mt-4", group.id === "broker" ? "lg:grid-cols-4" : "lg:grid-cols-3")}
+                />
+              </section>
             );
-          })}
-        </ul>
+          })
+        )}
       </div>
     </main>
+  );
+}
+
+function ScanCards({
+  scans,
+  counts,
+  headingLevel: Heading,
+  className,
+}: {
+  scans: readonly ScanId[];
+  counts: ScanCounts;
+  headingLevel: "h2" | "h3";
+  className?: string;
+}) {
+  return (
+    <ul className={cn("grid gap-3 sm:grid-cols-2", className)}>
+      {scans.map((id) => {
+        const { label, blurb, countNoun } = SCAN_META[id];
+        const count = counts[id];
+        return (
+          <li key={id}>
+            <Link
+              href={scannersHref(id, false)}
+              prefetch={false}
+              className={cn(
+                "group flex h-full flex-col rounded-xl border border-[var(--rule)] bg-[var(--paper-2)] px-5 py-4 transition-colors",
+                "hover:bg-[var(--paper)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--signal)]",
+              )}
+            >
+              <Heading className="house-display text-[21px] leading-[1.1] text-[var(--ink)] sm:text-[23px]">{label}</Heading>
+              <p className="mt-2 flex-1 text-[13px] leading-[1.5] text-[var(--ink-soft)]">{blurb}</p>
+              <p className="house-data mt-4 flex items-baseline justify-between gap-3 text-[11px] text-[var(--ink-soft)]">
+                <span>
+                  {count != null ? (
+                    <>
+                      <span className="text-[20px] leading-none text-[var(--signal)]">{count}</span> {countNoun}
+                    </>
+                  ) : (
+                    "Unavailable just now"
+                  )}
+                </span>
+                <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
+                  &rarr;
+                </span>
+              </p>
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
   );
 }

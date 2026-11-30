@@ -4,7 +4,7 @@
 
 import type { Metadata } from "next";
 
-import { BROKER_SCANS_INDEXED, isBrokerScan, type ScanId } from "./href";
+import { BROKER_SCANS_INDEXED, isBrokerScan, type ScanGroupId, type ScanId } from "./href";
 
 export type ScanMeta = {
   label: string;
@@ -71,6 +71,21 @@ export const SCAN_META: Record<ScanId, ScanMeta> = {
     blurb:
       "The brokers' median price target against today's price, for companies with two or more recent targets. The brokers' published views, not ours.",
     countNoun: "ranked",
+  },
+};
+
+/**
+ * The index's group headings. Shown only when both groups are listed; the broker note
+ * keeps the scans' own rule: the archive is one channel and the views are the brokers'.
+ */
+export const SCAN_GROUP_META: Record<ScanGroupId, { heading: string; note: string }> = {
+  research: {
+    heading: "From our research",
+    note: "Read off each company's own page: its forensic checks, valuation, guidance, price and order book.",
+  },
+  broker: {
+    heading: "From broker notes",
+    note: "Read off the sell-side notes in the research archive we track (one channel). The brokers' published views, credited to them, not ours.",
   },
 };
 
