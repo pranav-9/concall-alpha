@@ -3,12 +3,13 @@ import assert from "node:assert/strict";
 import {
   BROKER_SCANS,
   BROKER_SCANS_INDEXED,
+  scanGroups,
   sitemapScanPaths,
   toScanId,
   visibleScans,
   wantsBrokerRows,
 } from "../app/scanners/href";
-import { SCAN_META, scanMetadata } from "../app/scanners/meta";
+import { SCAN_GROUP_META, SCAN_META, scanMetadata } from "../app/scanners/meta";
 import { BOARD_READS, classifyBoardRead } from "../lib/board-read";
 import { normalizeBrokerNotes } from "../lib/broker-notes/normalize";
 import { revisionDirection, targetRevisions } from "../lib/broker-notes/revisions";
@@ -598,6 +599,18 @@ test("flag on: ten scans; one broker read whenever any broker scan is wanted", (
   assert.equal(wantsBrokerRows(["street-vs-price"], ON), true);
   assert.equal(wantsBrokerRows(visibleScans(ON), ON), true, "the index reads it once for all four");
   assert.equal(wantsBrokerRows(["peg", "garp"], ON), false);
+});
+
+test("index groups: the broker four are their own cohort after the six; one group with the flag off", () => {
+  const on = scanGroups(ON);
+  assert.deepEqual(on.map((g) => g.id), ["research", "broker"]);
+  assert.deepEqual([...on[1].scans], [...BROKER_SCANS]);
+  assert.deepEqual(on.flatMap((g) => g.scans), [...visibleScans(ON)], "every visible scan listed once, in order");
+  const off = scanGroups(OFF);
+  assert.deepEqual(off.map((g) => g.id), ["research"], "no empty broker group when the flag is off");
+  assert.deepEqual([...off[0].scans], [...visibleScans(OFF)]);
+  assert.match(SCAN_GROUP_META.broker.note, /archive we track/);
+  assert.doesNotMatch(SCAN_GROUP_META.broker.note, /ignore/i);
 });
 
 test("indexing: broker scans out of the sitemap and noindex while BROKER_SCANS_INDEXED is false (D21)", () => {
