@@ -11,6 +11,7 @@ import "server-only";
 
 import { unstable_cache } from "next/cache";
 
+import { getConcallData } from "@/app/company/get-concall-data";
 import { parseCompanyQualityPayload } from "@/lib/company-quality/types";
 import { currentReportingQuarter } from "@/lib/current-quarter";
 import { readFleetGuidance } from "@/lib/guidance-snapshot/fleet-items";
@@ -23,6 +24,14 @@ import { toValuationScale } from "@/lib/valuation-band";
 import { derivePeg } from "@/lib/valuation-check/normalize";
 import type { ValuationCheckRow } from "@/lib/valuation-check/types";
 
+import {
+  BROKER_NOTE_SCAN_SELECT,
+  BROKER_VALUATION_SELECT,
+  brokerNoteForScan,
+  brokerValuationFromSelect,
+  type BrokerScanRow,
+  type BrokerValuationSelectRow,
+} from "./broker";
 import type { GarpRow } from "./garp";
 import { buildGuidanceUpgradeRow, type GuidanceUpgradeRow } from "./guidance-upgrades";
 import { buildOrderBookRow, pickOrderBookSeries, type OrderBookRow } from "./order-book";
@@ -320,3 +329,111 @@ async function fetchGuidanceUpgradeRows(): Promise<GuidanceUpgradeData> {
 
 /** Every company with a raised live commitment, plus every company with guidance on record. Throws on a failed read. */
 export const getGuidanceUpgradeRows = unstable_cache(withBackoff("scanners: guidance upgrades", fetchGuidanceUpgradeRows), ["scanners-guidance-upgrades-v5"], { revalidate: 600 });
+
+// ── Broker scans (Under the radar, Targets raised / cut, Street vs price, Upside) ──
+//
+// ONE cached read for all four (D4). It caches narrow rows only (D2) — every broker
+// note without its headline, the valuation row cut to the reverse_dcf paths the Broker
+// Notes tab's blocks read, and the live-Read legs — so the entry stays a fraction of
+// Next's 2 MB data-cache limit as notes grow nightly. Nothing is normalized here:
+// normalizeBrokerNotes runs per company at render with `now` (lib/scanners/broker.ts),
+// the same render-time freshness rule as PEG and GARP. Every company is a row, notes or
+// not, because Under the radar's universe is the company list.
+
+const toFiniteOrNull = (value: unknown): number | null => {
+  if (typeof value === "number" && Number.isFinite(value)) return value;
+  if (typeof value === "string") {
+    const parsed = parseFloat(value);
+    return Number.isFinite(parsed) ? parsed : null;
+  }
+  return null;
+};
+
+// PostgREST caps an unpaginated select at 1000 rows. Paged on message_id (the primary
+// key) so a nightly upsert during the read can't skip or repeat a row.
+const NOTES_PAGE = 1000;
+
+async function readBrokerNotes(): Promise<Record<string, unknown>[]> {
+  const supabase = createPublicReadClient();
+  const rows: Record<string, unknown>[] = [];
+  for (let from = 0; ; from += NOTES_PAGE) {
+    const { data, error } = await supabase
+      .from("broker_notes")
+      .select(BROKER_NOTE_SCAN_SELECT)
+      .order("message_id", { ascending: true })
+      .range(from, from + NOTES_PAGE - 1);
+    if (error) throw error;
+    const page = (data ?? []) as unknown as Record<string, unknown>[];
+    rows.push(...page);
+    if (page.length < NOTES_PAGE) break;
+  }
+  return rows;
+}
+
+async function fetchBrokerScanRows(): Promise<BrokerScanRow[]> {
+  const supabase = createPublicReadClient();
+  const [companies, notes, valuationRes, concall, growthRes] = await Promise.all([
+    readCompanies(),
+    readBrokerNotes(),
+    supabase.from("valuation_check").select(BROKER_VALUATION_SELECT).eq("valuation_published", true),
+    // The live board Read's legs, built exactly as app/sectors/page.tsx builds them (D20):
+    // the recency-weighted 4Q blend and the gated valuation leg from getConcallData, and
+    // the latest growth_outlook score per company.
+    getConcallData(),
+    supabase
+      .from("growth_outlook")
+      .select("company, growth_score, run_timestamp")
+      .order("run_timestamp", { ascending: false }),
+  ]);
+  if (valuationRes.error) throw valuationRes.error;
+  if (growthRes.error) throw growthRes.error;
+
+  const notesByCode = new Map<string, unknown[]>();
+  for (const raw of notes) {
+    const code = upper(typeof raw.company_code === "string" ? raw.company_code : null);
+    if (!code) continue;
+    const list = notesByCode.get(code) ?? [];
+    list.push(brokerNoteForScan(raw));
+    notesByCode.set(code, list);
+  }
+
+  const valuationByCode = new Map<string, BrokerScanRow["valuation"]>();
+  for (const raw of (valuationRes.data ?? []) as unknown as BrokerValuationSelectRow[]) {
+    const row = brokerValuationFromSelect(raw);
+    if (row.company_code) valuationByCode.set(row.company_code, row);
+  }
+
+  const legByCode = new Map<string, { blend: number | null; valuation: number | null }>();
+  for (const row of concall.rows) {
+    legByCode.set(row.company.toUpperCase(), {
+      blend: toFiniteOrNull(row["Latest 4Q Blend"]),
+      valuation: toValuationScale(toFiniteOrNull(row.valuationScore)),
+    });
+  }
+  const latestGrowth = new Map<string, number | null>();
+  for (const row of (growthRes.data ?? []) as Array<{ company: string | null; growth_score: unknown }>) {
+    const key = row.company?.trim().toUpperCase();
+    if (!key || latestGrowth.has(key)) continue; // newest-first: the first row is the latest run
+    latestGrowth.set(key, toFiniteOrNull(row.growth_score));
+  }
+
+  const rows: BrokerScanRow[] = [];
+  for (const [code, company] of companies) {
+    const leg = legByCode.get(code);
+    const nameKey = (company.name ?? "").trim().toUpperCase();
+    rows.push({
+      ...company,
+      notes: notesByCode.get(code) ?? [],
+      valuation: valuationByCode.get(code) ?? null,
+      legs: {
+        concallScore: leg?.blend ?? null,
+        growthScore: latestGrowth.get(code) ?? latestGrowth.get(nameKey) ?? null,
+        valuationScore: leg?.valuation ?? null,
+      },
+    });
+  }
+  return rows;
+}
+
+/** Every company with its broker notes, narrow valuation row and Read legs. Throws on a failed read. */
+export const getBrokerScanRows = unstable_cache(withBackoff("scanners: broker scans", fetchBrokerScanRows), ["scanners-broker-v1"], { revalidate: 600 });

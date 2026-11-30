@@ -1,6 +1,6 @@
 // /scanners — the index of scans. Each scan runs one rule across every company
 // we cover and has its own page at /scanners/<scan> (2026-10-14; before that
-// every scan was a tab here, `?scan=`). Five scans: Red flags (the Quality tab's
+// every scan was a tab here, `?scan=`). Six base scans: Red flags (the Quality tab's
 // forensic checks that trip), PEG (under 1× on both forward and trailing, off
 // the Valuation Check), GARP (Growth score Solid or better AND Valuation score
 // Fair or better, off the leaderboard's two columns), Guidance upgrades (live
@@ -8,6 +8,9 @@
 // Price trend (every company's current price phase, off the Price journey card)
 // and Order book vs market cap (the disclosed book off the Key Variables card
 // against the Screener market cap under the Valuation Check, with its growth).
+// Plus four broker scans off the Broker Notes tab's data (Under the radar, Targets
+// raised / cut, Street vs price, Upside to target), listed only while
+// BROKER_NOTES_ENABLED is on (visibleScans); they share one read.
 //
 // Each card carries its scan's count over the discovery-listed companies. An old
 // tab link (`?scan=` / `?mine=` / `?sort=`) redirects to the scan's own page.
@@ -20,7 +23,7 @@ import { currentReportingQuarter } from "@/lib/current-quarter";
 import { buildScans, listedScope, scanCounts } from "@/lib/scanners/scope";
 import { cn } from "@/lib/utils";
 
-import { legacyScannersHref, scannersHref, SCANS } from "./href";
+import { legacyScannersHref, scannersHref, visibleScans } from "./href";
 import { SCAN_META } from "./meta";
 import { readScanInputs } from "./read";
 
@@ -41,7 +44,8 @@ export default async function ScannersIndexPage({
   const legacy = legacyScannersHref((await searchParams) ?? {});
   if (legacy) permanentRedirect(legacy);
 
-  const counts = scanCounts(buildScans(await readScanInputs(SCANS), listedScope, currentReportingQuarter()));
+  const scans = visibleScans();
+  const counts = scanCounts(buildScans(await readScanInputs(scans), listedScope, currentReportingQuarter()));
 
   return (
     <main className="house min-h-screen">
@@ -58,7 +62,7 @@ export default async function ScannersIndexPage({
         </header>
 
         <ul className="mt-7 grid gap-3 sm:mt-9 sm:grid-cols-2 lg:grid-cols-3">
-          {SCANS.map((id) => {
+          {scans.map((id) => {
             const { label, blurb, countNoun } = SCAN_META[id];
             const count = counts[id];
             return (

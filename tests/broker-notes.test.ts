@@ -11,7 +11,7 @@ import {
   BrokerNotesSection,
 } from "../app/company/components/broker-notes-section";
 import { isBrokerNotesEnabled } from "../lib/broker-notes/flag";
-import { median, normalizeBrokerNotes, targetFitsPrice } from "../lib/broker-notes/normalize";
+import { impliedNotePrice, median, normalizeBrokerNotes, targetFitsPrice } from "../lib/broker-notes/normalize";
 import { BROKER_NOTES_SELECT, brokerNoteRowSchema, type BrokerNoteRow } from "../lib/broker-notes/types";
 import { normalizeValuationCheck } from "../lib/valuation-check/normalize";
 import type { NormalizedValuationCheck, ValuationCheckRow } from "../lib/valuation-check/types";
@@ -292,6 +292,18 @@ test("guard: in-band controls are kept, downside notes included", () => {
   assert.equal(fits(1200, 660, 20), true, "0.66 is inside it");
   assert.equal(fits(100, 1000, 100, "DOWNSIDE"), false, "a 100% downside implies no price");
   assert.equal(fits(3000, 1000, null), true, "no stated move: 3x passes the 0.2x–5x fallback");
+});
+
+test("impliedNotePrice: target ÷ (1 ± stated move), shared with the revision scan's split guard", () => {
+  const implied = (target: number | null, upside: number | null, direction: "UPSIDE" | "DOWNSIDE" | null) =>
+    impliedNotePrice({ target_price: target, stated_upside_pct: upside, direction });
+  close(implied(1200, 20, "UPSIDE") ?? undefined, 1000, "1,200 at 20% upside was written at 1,000");
+  close(implied(900, 10, "DOWNSIDE") ?? undefined, 1000, "900 at 10% downside was written at 1,000");
+  assert.equal(implied(1200, null, null), null, "no stated move → no implied price");
+  assert.equal(implied(1200, 20, null), null, "a move with no direction is no stated move");
+  assert.equal(implied(null, 20, "UPSIDE"), null, "no target → no implied price");
+  assert.equal(implied(100, 100, "DOWNSIDE"), null, "a 100% downside leaves no price (factor 0)");
+  assert.equal(implied(100, 120, "DOWNSIDE"), null, "factor below 0 → null");
 });
 
 test("guard: an excluded broker leaves the median to the rest and is counted", () => {

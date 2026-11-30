@@ -110,6 +110,22 @@ export function median(values: number[]): number {
 }
 
 /**
+ * The share price a note was written at: target ÷ (1 ± its stated move). Null when the
+ * note has no target or no stated move, or when a downside of 100% or more leaves no
+ * price at all (factor ≤ 0). Shared by the tab's price-fit guard (targetFitsPrice) and
+ * the revision scan's split guard (lib/broker-notes/revisions.ts), so the two can't drift.
+ */
+export function impliedNotePrice(
+  note: Pick<BrokerNoteRow, "target_price" | "stated_upside_pct" | "direction">,
+): number | null {
+  if (note.target_price === null || note.stated_upside_pct === null || note.direction === null) return null;
+  const move = note.stated_upside_pct / 100;
+  const factor = note.direction === "UPSIDE" ? 1 + move : 1 - move;
+  if (factor <= 0) return null;
+  return note.target_price / factor;
+}
+
+/**
  * Does this note's target still fit today's price? With a stated move, compare today's
  * price with the price the note implies; without one, only an absurd target fails.
  * No price, or no target, means nothing to check.
@@ -121,10 +137,9 @@ export function targetFitsPrice(
   const target = note.target_price;
   if (price === null || target === null) return true;
   if (note.stated_upside_pct !== null && note.direction !== null) {
-    const move = note.stated_upside_pct / 100;
-    const factor = note.direction === "UPSIDE" ? 1 + move : 1 - move;
-    if (factor <= 0) return false;
-    const ratio = price / (target / factor);
+    const implied = impliedNotePrice(note);
+    if (implied === null) return false;
+    const ratio = price / implied;
     return ratio >= PRICE_FIT_BAND.low && ratio <= PRICE_FIT_BAND.high;
   }
   const ratio = target / price;
@@ -329,10 +344,10 @@ export function normalizeBrokerNotes(
     const figures = brokerGroups
       .map(({ newestRead }) =>
         newestRead && newestRead[field] !== null
-          ? { pct: newestRead[field] as number, window: newestRead.cagr_horizon }
+          ? { broker: newestRead.broker, pct: newestRead[field] as number, window: newestRead.cagr_horizon }
           : null,
       )
-      .filter((f): f is { pct: number; window: string | null } => f !== null);
+      .filter((f): f is GrowthBlock["figures"][number] => f !== null);
     if (figures.length > 0) {
       const pcts = figures.map((f) => f.pct);
       const windows = [...new Set(figures.map((f) => f.window?.trim()).filter((w): w is string => Boolean(w)))].sort();
@@ -345,6 +360,7 @@ export function normalizeBrokerNotes(
           brokerCount: figures.length,
           windows,
         },
+        figures,
         ourBase:
           source.ourBaseFraction !== null ? { pct: source.ourBaseFraction * 100, window: source.ourWindow } : null,
         priceAssumes:

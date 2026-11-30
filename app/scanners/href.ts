@@ -1,9 +1,49 @@
-export const SCANS = ["red-flags", "peg", "garp", "guidance", "trend", "order-book"] as const;
-export type ScanId = (typeof SCANS)[number];
+import { isBrokerNotesEnabled } from "@/lib/broker-notes/flag";
 
-/** A path segment → a scan, or null (the page 404s). */
-export const toScanId = (raw: string | undefined): ScanId | null =>
-  (SCANS as readonly string[]).includes(raw ?? "") ? (raw as ScanId) : null;
+/** The six scans every reader sees. */
+export const BASE_SCANS = ["red-flags", "peg", "garp", "guidance", "trend", "order-book"] as const;
+/**
+ * The four broker scans (2026-11-30), off the Broker Notes tab's data. They follow the
+ * tab's kill switch, BROKER_NOTES_ENABLED: off → not listed, not routed, not in the
+ * sitemap, and broker_notes is never read for them (visibleScans).
+ */
+export const BROKER_SCANS = ["under-radar", "target-revisions", "street-vs-price", "broker-upside"] as const;
+
+export type BaseScanId = (typeof BASE_SCANS)[number];
+export type BrokerScanId = (typeof BROKER_SCANS)[number];
+export type ScanId = BaseScanId | BrokerScanId;
+
+/**
+ * Search indexing of the broker scans (D21). While false, their pages carry robots
+ * noindex and the sitemap leaves them out, though readers can open them. Flip to true
+ * once the T4 SEBI compliance read covers the four scans.
+ */
+export const BROKER_SCANS_INDEXED = false;
+
+type Env = Record<string, string | undefined>;
+
+export const isBrokerScan = (id: string): id is BrokerScanId => (BROKER_SCANS as readonly string[]).includes(id);
+
+/** Every scan a reader can open right now: the six, plus the broker four when the flag is on. */
+export function visibleScans(env: Env = process.env): readonly ScanId[] {
+  return isBrokerNotesEnabled(env) ? [...BASE_SCANS, ...BROKER_SCANS] : BASE_SCANS;
+}
+
+/** True when any of `ids` is a broker scan that is visible — the only time broker_notes is read. */
+export function wantsBrokerRows(ids: readonly ScanId[], env: Env = process.env): boolean {
+  return isBrokerNotesEnabled(env) && ids.some(isBrokerScan);
+}
+
+/** The scan paths the sitemap lists: visible, and indexable (broker scans wait on BROKER_SCANS_INDEXED). */
+export function sitemapScanPaths(env: Env = process.env, indexBrokerScans: boolean = BROKER_SCANS_INDEXED): string[] {
+  return visibleScans(env)
+    .filter((id) => indexBrokerScans || !isBrokerScan(id))
+    .map((id) => `/scanners/${id}`);
+}
+
+/** A path segment → a visible scan, or null (the page 404s). */
+export const toScanId = (raw: string | undefined, env: Env = process.env): ScanId | null =>
+  (visibleScans(env) as readonly string[]).includes(raw ?? "") ? (raw as ScanId) : null;
 
 /** Legacy `?scan=` value → its scan; anything else was the old default, Red flags. */
 export const parseScan = (raw: string | undefined): ScanId => toScanId(raw) ?? "red-flags";
