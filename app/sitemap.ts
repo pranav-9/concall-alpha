@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-import { SCANS } from "@/app/scanners/href";
+import { sitemapScanPaths } from "@/app/scanners/href";
 
 import { getAllPostMeta } from "@/app/blog/posts";
 import { getCachedCompanySearchRows } from "@/lib/company-search-cache";
@@ -52,7 +52,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "daily",
       priority: 1,
     },
-    ...[...STATIC_ROUTES, ...SCANS.map((scan) => `/scanners/${scan}`)].map((route) => ({
+    // The visible scans; the broker scans stay out while BROKER_SCANS_INDEXED is false.
+    ...[...STATIC_ROUTES, ...sitemapScanPaths()].map((route) => ({
       url: `${base}${route}`,
       changeFrequency: "weekly" as const,
       priority: 0.5,

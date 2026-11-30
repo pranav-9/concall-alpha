@@ -138,6 +138,12 @@ export type GrowthBlock = {
   metric: GrowthMetric;
   metricLabel: string;
   brokers: { lowPct: number; highPct: number; brokerCount: number; windows: string[] };
+  /**
+   * The figures behind `brokers`, one per broker, each with its own window as printed
+   * (`cagr_horizon`). The tab shows only the aggregate; the Street vs price scan filters
+   * these on the window's starting year (lib/scanners/broker.ts).
+   */
+  figures: Array<{ broker: string; pct: number; window: string | null }>;
   /** Our base case, percent a year, with its window. */
   ourBase: { pct: number; window: string } | null;
   /** What today's price implies, percent a year; null when rebased, residual income or missing. */

@@ -7,6 +7,17 @@
 
 import type { ReportingQuarter } from "@/lib/current-quarter";
 
+import {
+  buildBrokerUpsideScan,
+  buildStreetVsPriceScan,
+  buildTargetRevisionScan,
+  buildUnderRadarScan,
+  type BrokerScanRow,
+  type BrokerUpsideScan,
+  type StreetVsPriceScan,
+  type TargetRevisionScan,
+  type UnderRadarScan,
+} from "./broker";
 import { buildGarpScan, type GarpRow, type GarpScan } from "./garp";
 import { buildGuidanceUpgradeScan, type GuidanceUpgradeRow, type GuidanceUpgradeScan } from "./guidance-upgrades";
 import { buildOrderBookScan, type OrderBookRow, type OrderBookScan } from "./order-book";
@@ -21,6 +32,12 @@ export type ScanInputs = {
   trendRows: TrendRow[] | null;
   garpRows: GarpRow[] | null;
   orderBookRows: OrderBookRow[] | null;
+  /**
+   * One read for all four broker scans (getBrokerScanRows), so a page reads the broker
+   * rows once however many broker scans it shows; null (not asked for, or a failed read)
+   * makes all four unavailable together.
+   */
+  brokerRows: BrokerScanRow[] | null;
 };
 
 export type Scans = {
@@ -30,6 +47,10 @@ export type Scans = {
   trend: TrendScan | null;
   garp: GarpScan | null;
   orderBook: OrderBookScan | null;
+  underRadar: UnderRadarScan | null;
+  targetRevisions: TargetRevisionScan | null;
+  streetVsPrice: StreetVsPriceScan | null;
+  brokerUpside: BrokerUpsideScan | null;
 };
 
 export type ScanCounts = {
@@ -39,6 +60,10 @@ export type ScanCounts = {
   trend: number | null;
   garp: number | null;
   "order-book": number | null;
+  "under-radar": number | null;
+  "target-revisions": number | null;
+  "street-vs-price": number | null;
+  "broker-upside": number | null;
 };
 
 export const listedScope = (c: ScanCompany) => c.listed;
@@ -64,6 +89,22 @@ export function buildScans(
     trend: inputs.trendRows ? buildTrendScan(inputs.trendRows.filter(scope), now) : null,
     garp: inputs.garpRows ? buildGarpScan(inputs.garpRows.filter(scope), now) : null,
     orderBook: inputs.orderBookRows ? buildOrderBookScan(inputs.orderBookRows.filter(scope), now) : null,
+    ...buildBrokerScans(inputs.brokerRows, scope, now),
+  };
+}
+
+function buildBrokerScans(
+  brokerRows: BrokerScanRow[] | null,
+  scope: (c: ScanCompany) => boolean,
+  now: Date,
+): Pick<Scans, "underRadar" | "targetRevisions" | "streetVsPrice" | "brokerUpside"> {
+  if (!brokerRows) return { underRadar: null, targetRevisions: null, streetVsPrice: null, brokerUpside: null };
+  const rows = brokerRows.filter(scope);
+  return {
+    underRadar: buildUnderRadarScan(rows, now),
+    targetRevisions: buildTargetRevisionScan(rows, now),
+    streetVsPrice: buildStreetVsPriceScan(rows, now),
+    brokerUpside: buildBrokerUpsideScan(rows, now),
   };
 }
 
@@ -78,5 +119,11 @@ export function scanCounts(scans: Scans): ScanCounts {
     garp: scans.garp?.hits.length ?? null,
     // Every fresh company with a book is a row, so the card counts what it scanned.
     "order-book": scans.orderBook?.scanned ?? null,
+    // Broker scans: what each page lists up top.
+    "under-radar": scans.underRadar?.rows.length ?? null,
+    "target-revisions": scans.targetRevisions?.listed ?? null,
+    "street-vs-price": scans.streetVsPrice?.comparable ?? null,
+    // The ranked list only; the "Fewer recent targets" fold is not counted.
+    "broker-upside": scans.brokerUpside?.main.length ?? null,
   };
 }

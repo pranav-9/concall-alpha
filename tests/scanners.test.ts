@@ -33,6 +33,7 @@ import {
   type TrendRow,
 } from "../lib/scanners/price-trend";
 import { buildRedFlagScan, type RedFlagHit, type RedFlagRow } from "../lib/scanners/red-flags";
+import type { BrokerScanRow } from "../lib/scanners/broker";
 import { buildScans, listedScope, scanCounts, watchlistScope } from "../lib/scanners/scope";
 import { derivePeg } from "../lib/valuation-check/normalize";
 
@@ -489,6 +490,57 @@ assert.equal(parseOrderBookSort(undefined), "ratio");
 // ── Scope: listed by default, the reader's watchlist (listed or not) with the filter ──
 
 const unlisted = { ...rf("BIGCAP", [cash]), listed: false };
+
+// Broker scans (D13 fixture): AAA and BIGCAP have no notes (Under the radar); BBB has
+// two brokers, one raising its target, both with a PAT forecast from FY26 and a fresh price.
+const brokerNote = (o: Record<string, unknown>) => ({
+  schema_version: "broker_notes_v1",
+  company_code: "BBB",
+  note_type: "company_update",
+  headline: null,
+  direction: "UPSIDE",
+  target_source: "caption",
+  has_estimate: false,
+  rating_raw: null,
+  rating_bucket: "not_read",
+  rating_source: "none",
+  revenue_cagr_pct: null,
+  ebitda_cagr_pct: null,
+  pat_cagr_pct: null,
+  cagr_horizon: null,
+  loaded_at: "2026-10-06T00:00:00+00:00",
+  ...o,
+});
+const brokerRow = (code: string, notes: unknown[], o: Partial<BrokerScanRow> = {}): BrokerScanRow => ({
+  ...company(code),
+  notes,
+  valuation: null,
+  legs: { concallScore: 6, growthScore: 6, valuationScore: 5 },
+  ...o,
+});
+const brokerRows: BrokerScanRow[] = [
+  brokerRow("AAA", []),
+  brokerRow("BBB", [
+    brokerNote({ message_id: 1, report_date: "2026-07-01", broker: "X", broker_raw: "X", target_price: 1100, stated_upside_pct: 10 }),
+    brokerNote({
+      message_id: 2, report_date: "2026-09-20", broker: "X", broker_raw: "X", target_price: 1210, stated_upside_pct: 10,
+      has_estimate: true, rating_source: "pdf_read", rating_bucket: "bullish", pat_cagr_pct: 20, cagr_horizon: "FY26-29E",
+    }),
+    brokerNote({
+      message_id: 3, report_date: "2026-09-25", broker: "Y", broker_raw: "Y", target_price: 1150, stated_upside_pct: 15,
+      has_estimate: true, rating_source: "pdf_read", rating_bucket: "bullish", pat_cagr_pct: 25, cagr_horizon: "FY26-28E",
+    }),
+  ], {
+    valuation: {
+      company_code: "BBB",
+      priced_as_of: "2026-10-04",
+      price_at_run: 1000,
+      reverse_dcf: { ladder_basis: "earnings", ladder_metric: "pat", phase5_scenarios: { base: 0.3 }, implied_cagr_pct: 35 },
+    },
+  }),
+  brokerRow("BIGCAP", [], { listed: false }),
+];
+
 const inputs = {
   redFlagRows: [rf("AAA", [cash]), rf("BBB", [debt]), rf("CLEAN", []), unlisted],
   pegRows: [{ ...pr("AAA", 0.5, 0.5), listed: true }, { ...pr("BIGCAP", 0.4, 0.4), listed: false }],
@@ -499,11 +551,15 @@ const inputs = {
   trendRows: [tr("AAA", "up", 2, 1, { asOf: "2026-10-05" }), { ...tr("BIGCAP", "down", 0.5, 1, { asOf: "2026-10-05" }), listed: false }],
   garpRows: [gp("AAA", 7, 6), gp("BBB", 5, 6), gp("BIGCAP", 8, 7, { listed: false })],
   orderBookRows: [ob("AAA", 500, 1000), ob("BIGCAP", 900, 1000, { listed: false })],
+  brokerRows,
 };
 const listed = buildScans(inputs, listedScope, Q2FY27, NOW);
 assert.deepEqual(
   scanCounts(listed),
-  { "red-flags": 2, peg: 1, guidance: 1, trend: 1, garp: 1, "order-book": 1 },
+  {
+    "red-flags": 2, peg: 1, guidance: 1, trend: 1, garp: 1, "order-book": 1,
+    "under-radar": 1, "target-revisions": 1, "street-vs-price": 1, "broker-upside": 1,
+  },
   "default = listed companies only",
 );
 assert.equal(listed.redFlags?.scanned, 3, "an unlisted company is not in the default universe");
@@ -515,18 +571,24 @@ assert.deepEqual(
   ["AAA", "BIGCAP"],
   "watchlist = the reader's companies, including one outside the discovery list",
 );
-assert.deepEqual(scanCounts(mineScans), { "red-flags": 2, peg: 2, guidance: 0, trend: 2, garp: 2, "order-book": 2 });
+assert.deepEqual(scanCounts(mineScans), {
+  "red-flags": 2, peg: 2, guidance: 0, trend: 2, garp: 2, "order-book": 2,
+  "under-radar": 2, "target-revisions": 0, "street-vs-price": 0, "broker-upside": 0,
+});
 assert.equal(mineScans.guidance?.scanned, 2, "BBB isn't watched, so its raise drops; AAA + BIGCAP were read");
 assert.deepEqual(
   scanCounts(
     buildScans(
-      { redFlagRows: null, pegRows: null, guidance: null, trendRows: null, garpRows: null, orderBookRows: null },
+      { redFlagRows: null, pegRows: null, guidance: null, trendRows: null, garpRows: null, orderBookRows: null, brokerRows: null },
       listedScope,
       Q2FY27,
       NOW,
     ),
   ),
-  { "red-flags": null, peg: null, guidance: null, trend: null, garp: null, "order-book": null },
+  {
+    "red-flags": null, peg: null, guidance: null, trend: null, garp: null, "order-book": null,
+    "under-radar": null, "target-revisions": null, "street-vs-price": null, "broker-upside": null,
+  },
   "a failed read stays unavailable, never an empty scan",
 );
 

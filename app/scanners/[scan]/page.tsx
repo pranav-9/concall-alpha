@@ -7,6 +7,10 @@
 // listed or not, since watchlists are user-owned and unfiltered. The filter is
 // a link, so a view is shareable and needs no client JS. The phone tab bar
 // lights Scanners here (lib/phone-chrome, one-level sub-route).
+//
+// The four broker scans (Under the radar, Targets raised / cut, Street vs price,
+// Upside to target) exist only while BROKER_NOTES_ENABLED is on (toScanId 404s them
+// otherwise) and carry robots noindex until BROKER_SCANS_INDEXED flips (scanMetadata).
 
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -15,20 +19,25 @@ import { notFound } from "next/navigation";
 import { mobileChipClass } from "@/components/mobile-card";
 import { currentReportingQuarter } from "@/lib/current-quarter";
 import { authHrefWithNext } from "@/lib/safe-next-path";
+import { parseStreetSort } from "@/lib/scanners/broker";
 import { parseOrderBookSort } from "@/lib/scanners/order-book";
 import { parsePegSort } from "@/lib/scanners/peg";
 import { buildScans, listedScope, scanCounts, watchlistScope, type Scans } from "@/lib/scanners/scope";
 import { getReaderWatchlist } from "@/lib/watchlist-codes";
 
+import { BrokerUpsideScanView } from "../broker-upside-scan";
 import { GarpScanView } from "../garp-scan";
 import { GuidanceUpgradeScanView } from "../guidance-upgrade-scan";
-import { scannersHref, SCANS, toScanId, type ScanId } from "../href";
-import { SCAN_META } from "../meta";
+import { scannersHref, toScanId, visibleScans, type ScanId } from "../href";
+import { SCAN_META, scanMetadata } from "../meta";
 import { OrderBookScanView } from "../order-book-scan";
 import { PegScanView } from "../peg-scan";
 import { PriceTrendScanView } from "../price-trend-scan";
 import { readScanInputs } from "../read";
 import { RedFlagScanView } from "../red-flag-scan";
+import { StreetVsPriceScanView } from "../street-vs-price-scan";
+import { TargetRevisionsScanView } from "../target-revisions-scan";
+import { UnderRadarScanView } from "../under-radar-scan";
 import { WatchlistFilterChip, type WatchlistFilterState } from "../watchlist-filter";
 
 type Params = { scan: string };
@@ -37,12 +46,7 @@ type SearchParams = { sort?: string; mine?: string };
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const id = toScanId((await params).scan);
   if (!id) return {};
-  const { label, blurb } = SCAN_META[id];
-  return {
-    title: `${label} – Scanners – Story of a Stock`,
-    description: blurb,
-    alternates: { canonical: `/scanners/${id}` },
-  };
+  return scanMetadata(id);
 }
 
 export default async function ScanPage({
@@ -74,7 +78,9 @@ export default async function ScanPage({
       ? { sort: "trailing" }
       : scan === "order-book" && query.sort === "growth"
         ? { sort: "growth" }
-        : undefined;
+        : scan === "street-vs-price" && query.sort === "behind"
+          ? { sort: "behind" }
+          : undefined;
   const filter: WatchlistFilterState = !reader.userId
     ? { kind: "signed-out", signInHref: authHrefWithNext("/auth/login", scannersHref(scan, true, keep)) }
     : watchCodes && watchCodes.size === 0
@@ -105,7 +111,7 @@ export default async function ScanPage({
         <nav aria-label="Other scans" className="mt-12 border-t border-[var(--rule)] pt-5">
           <p className="house-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--ink-soft)]">Other scans</p>
           <ul className="mt-3 flex flex-wrap gap-2">
-            {SCANS.filter((id) => id !== scan).map((id) => (
+            {visibleScans().filter((id) => id !== scan).map((id) => (
               <li key={id}>
                 <Link href={scannersHref(id, mine)} prefetch={false} className={mobileChipClass(false)}>
                   {SCAN_META[id].label}
@@ -169,6 +175,37 @@ function ScanBody({
       ) : (
         <Unavailable />
       );
+    case "under-radar":
+      return scans.underRadar ? <UnderRadarScanView scan={scans.underRadar} mine={mine} filter={filter} /> : <Unavailable />;
+    case "target-revisions":
+      return scans.targetRevisions ? (
+        <TargetRevisionsScanView scan={scans.targetRevisions} mine={mine} filter={filter} />
+      ) : (
+        <Unavailable />
+      );
+    case "street-vs-price":
+      return scans.streetVsPrice ? (
+        <StreetVsPriceScanView
+          scan={scans.streetVsPrice}
+          sort={parseStreetSort(sort)}
+          mine={mine}
+          filter={filter}
+          sortHref={(s) => scannersHref("street-vs-price", mine, s === "behind" ? { sort: s } : undefined)}
+        />
+      ) : (
+        <Unavailable />
+      );
+    case "broker-upside":
+      return scans.brokerUpside ? (
+        <BrokerUpsideScanView scan={scans.brokerUpside} mine={mine} filter={filter} />
+      ) : (
+        <Unavailable />
+      );
+    default: {
+      // A ScanId with no case fails the type check here instead of rendering a blank page.
+      const unhandled: never = scan;
+      return unhandled;
+    }
   }
 }
 
