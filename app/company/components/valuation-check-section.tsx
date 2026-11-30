@@ -637,7 +637,7 @@ function RatioEvaluation({ valuation }: { valuation: NormalizedValuationCheck })
           {medianPe !== null ? (
             <span className="inline-flex items-center gap-1.5">
               <span className="h-2 w-2 rounded-full bg-sky-500" />
-              industry median
+              {valuation.peerContext?.peerSet ? "peer median" : "industry median"}
             </span>
           ) : null}
         </div>
@@ -645,7 +645,16 @@ function RatioEvaluation({ valuation }: { valuation: NormalizedValuationCheck })
 
       <div className="mt-3 grid gap-2.5 sm:grid-cols-2">{cards}</div>
 
-      {medianPe !== null ? (
+      {medianPe !== null && valuation.peerContext?.peerSet ? (
+        <p className="mt-2.5 text-[11px] leading-snug text-muted-foreground">
+          Peer median P/E is {medianPe.toFixed(1)}x
+          {valuation.peerContext.industryN
+            ? ` across the ${valuation.peerContext.industryN} companies Screener lists as its peers`
+            : " across the companies Screener lists as its peers"}{" "}
+          — Screener&rsquo;s own peer set, not a size-matched one, so it is context only and does not
+          drive the badges above.
+        </p>
+      ) : medianPe !== null ? (
         <p className="mt-2.5 text-[11px] leading-snug text-muted-foreground">
           Industry median P/E is {medianPe.toFixed(1)}x
           {valuation.peerContext?.industryN

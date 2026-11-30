@@ -239,6 +239,7 @@ export function normalizeValuationCheck(
       ? {
           medianPe: toNumber(row.peers.industry_median_pe),
           industryN: toNumber(row.peers.industry_n),
+          peerSet: row.peers.median_basis === "peer_set",
           qualityContextNote: row.peers.quality_context_note ?? null,
         }
       : null,
