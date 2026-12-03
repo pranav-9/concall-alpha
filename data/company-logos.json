@@ -160,6 +160,13 @@
     "source": "https://www.coforge.com/hubfs/favicon.svg",
     "fetchedAt": "2026-10-29"
   },
+  "COHANCE": {
+    "site": "https://www.cohance.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.cohance.com/wp-content/uploads/2025/05/favicon.png",
+    "fetchedAt": "2026-12-03"
+  },
   "CONCORDBIO": {
     "tier": "favicon-32",
     "source": "https://concordbiotech.com/wp-content/uploads/2025/01/favicon.png",
