@@ -1171,6 +1171,47 @@ COVERS["aimtron-fixer-upper-two-more"] = [
     C(512, 210, 6, "s a"),
 ];
 
+// Cohance Lifesciences — what it makes: chemistry for other companies' medicines. A stirred reactor (motor, shaft,
+// impeller, the charge inside) piped through a valve to the drums the product ships in, one drum in the accent, with
+// the ring of a molecule above them.
+COVERS["cohance-cooking-from-the-pantry"] = [
+  "rose",
+  L(146, 262, 540, 262, "s t") +
+    // reactor legs, body with its charge, dome
+    L(216, 252, 228, 224) +
+    L(304, 252, 292, 224) +
+    P("M200 112 h120 v86 a60 30 0 0 1 -120 0 z", "s w") +
+    P("M200 162 h120 v36 a60 30 0 0 1 -120 0 z", "s m") +
+    E(260, 112, 60, 13, "s l") +
+    // motor, shaft, impeller
+    R(244, 62, 32, 36, 4, "s d") +
+    L(260, 98, 260, 200) +
+    P("M236 206 l24 -8 l24 8", "s") +
+    // outlet pipe, valve, and down to the drums
+    P("M320 140 h52 v28", "s") +
+    P("M364 168 l16 16 h-16 l16 -16 z", "s l") +
+    P("M372 184 v14 h38", "s") +
+    // three drums: body, two hoops
+    range(3)
+      .map((i) => {
+        const x = 410 + i * 46;
+        const fill = i === 1 ? "s a" : i === 2 ? "s l" : "s w";
+        return R(x, 182, 38, 70, 5, fill) + L(x, 206, x + 38, 206, "s t") + L(x, 230, x + 38, 230, "s t");
+      })
+      .join("") +
+    // the molecule: an aromatic ring with two substituents
+    G(
+      470,
+      104,
+      P("M0 -30 L26 -15 V15 L0 30 L-26 15 V-15 Z", "s w") +
+        C(0, 0, 13, "s t sm") +
+        L(26, -15, 48, -28) +
+        C(52, -30, 7, "s m") +
+        L(-26, 15, -46, 27) +
+        C(-50, 29, 7, "s d"),
+    ),
+];
+
 // --- frame --------------------------------------------------------------------
 function frame(tone, body, label) {
   const t = TONES[tone];
