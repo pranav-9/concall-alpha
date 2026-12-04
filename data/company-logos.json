@@ -278,6 +278,13 @@
     "source": "https://www.goodluckindia.com/assets/favicon.jpg",
     "fetchedAt": "2026-10-29"
   },
+  "GREAVESCOT": {
+    "site": "https://www.greavescotton.com/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "https://www.greavescotton.com/favicon.ico",
+    "fetchedAt": "2026-12-04"
+  },
   "GRSE": {
     "site": "https://grse.in/",
     "siteFrom": "company.website",
@@ -296,6 +303,13 @@
     "tier": "icon",
     "source": "https://happyforgingsltd.com/wp-content/uploads/2023/09/favicon.png",
     "fetchedAt": "2026-10-29"
+  },
+  "HEGAM": {
+    "site": "https://www.hegadvancedmaterials.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.hegadvancedmaterials.com/images/HEGAM-icon.png",
+    "fetchedAt": "2026-12-04"
   },
   "HFCL": {
     "tier": "icon",

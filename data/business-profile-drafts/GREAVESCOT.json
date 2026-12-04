@@ -1,0 +1,326 @@
+{
+  "company": "GREAVESCOT",
+  "company_name": "Greaves Cotton",
+  "prepared_on": "2026-12-04",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-04",
+  "about_company": {
+    "about_short": "Makes small diesel engines, gensets and vehicle control parts, and controls Ampere e-scooter maker GEML.",
+    "about_long": "Greaves Cotton makes small diesel engines for three-wheelers and microcars, diesel gensets, industrial engines for fire pumps, boats, farm and construction machines, and, through Excel Controlinkage, control cables and gear-shift levers. It reports these as Core businesses: Mobility Solutions (₹1,584 Cr of FY26 revenue), Energy Solutions (₹742 Cr) and Industrial Solutions (₹339 Cr). Its investee businesses are Greaves Electric Mobility (GEML), which sells Ampere electric scooters and three-wheelers (₹786 Cr in FY26, still loss-making), and Greaves Finance, a small EV lender. Engines go to automotive and non-automotive OEMs, while gensets and spares sell through dealers, retailers and a 20,000+ mechanic network; customers outside India gave 10.0% of FY26 consolidated revenue. Greaves Cotton held 62.48% of GEML at March 2026; GEML plans an IPO but management has not set a date.",
+    "business_intro": "Greaves Cotton earns most of its money from diesel engines: sold to three-wheeler and microcar makers, built into gensets it sells through dealers, and supplied to makers of fire pumps, boats and farm and construction machines, with spares and service on top. Its subsidiary Excel Controlinkage makes control cables and levers for vehicle and machine makers. Its majority-owned Greaves Electric Mobility sells Ampere electric scooters and three-wheelers and still runs at a loss.",
+    "company_timeline": [
+      {
+        "year": 1859,
+        "title": "Founded by James Greaves",
+        "detail": "James Greaves founded the business in 1859; George Cotton later joined, forming Greaves Cotton & Company. The company was incorporated in 1922.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf",
+            "locator": "A Journey of Growth Since 1859"
+          },
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          }
+        ]
+      },
+      {
+        "year": 1976,
+        "title": "Starts making light diesel engines with Lombardini",
+        "detail": "Partnered with Lombardini Motori to set up a light diesel engine unit in Chhatrapati Sambhajinagar (CSN), where its main engine plants are.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf",
+            "locator": "A Journey of Growth Since 1859"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Acquires Ampere Vehicles, later renamed GEML",
+        "detail": "Bought Ampere Vehicles, an electric two- and three-wheeler maker, later renamed Greaves Electric Mobility Ltd. Greaves Cotton held 62.48% of it at March 2026.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf",
+            "locator": "A Journey of Growth Since 1859"
+          },
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Acquires 60% of Excel Controlinkage",
+        "detail": "Excel, a Nagpur maker of push-pull cables and control levers, became a subsidiary on 8 May 2023 with a 60% stake; the stake rose to 70% in August 2024 and 80% in August 2025.",
+        "sources": [
+          {
+            "label": "Annual Report 2024-25",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/deba16c4-bf28-4271-b8c5-3a19a2728b94.pdf"
+          },
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Launches Euro V+ diesel engine for Ligier microcars",
+        "detail": "Launched the G499W Euro V+ diesel engine for a four-wheel microcar made by Ligier, a European microcar maker; exports of these engines scaled up through FY26.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf",
+            "locator": "A Journey of Growth Since 1859"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84a89a35-acc7-4de9-85cc-5e0cb022d463.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Takes full ownership of Excel Controlinkage",
+        "detail": "Bought the remaining 20% of Excel for ₹113 Cr in Q2 FY27, and put ₹331 Cr into GEML's rights issue in July 2026.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "Top five customers owe 19% of receivables",
+        "text": "The annual report says there is no single customer dependency: at March 2026 the top five unsecured customers owed ₹53.34 Cr, 19% of consolidated trade receivables, down from 26% a year earlier. Dealers and distributors took 48% of Greaves Cotton's own sales in FY26 (55% in FY25), the top 10 of them 26% of dealer sales. In engine exports the largest customer is a French microcar maker, for which Greaves is the sole engine supplier.",
+        "period": "FY25 to FY26",
+        "sources": [
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Top 5 customers, Mar 2025",
+            "value": 26,
+            "unit": "% of trade receivables"
+          },
+          {
+            "label": "Top 5 customers, Mar 2026",
+            "value": 19,
+            "unit": "% of trade receivables"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Customers outside India gave 10% of FY26 revenue",
+        "text": "Revenue from customers outside India was ₹343.93 Cr in FY26, 10.0% of consolidated revenue, after 6.9% in FY24 and 6.8% in FY25 (consolidated segment note); the annual report puts exports at 13% of standalone turnover. Euro V+ engines for European microcars and Excel's components lead exports; Mobility Solutions exports were ₹106 Cr in H1 FY27 against ₹111 Cr a year earlier.",
+        "period": "FY24 to H1 FY27",
+        "sources": [
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          },
+          {
+            "label": "Annual Report 2024-25",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/deba16c4-bf28-4271-b8c5-3a19a2728b94.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Outside India, FY24",
+            "value": 6.9,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Outside India, FY25",
+            "value": 6.8,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Outside India, FY26",
+            "value": 10.0,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Diesel three-wheeler engines are about 16% of revenue",
+        "text": "Diesel engines sold to three-wheeler makers brought in ₹545 Cr in FY26, 15.8% of consolidated revenue, after ₹427 Cr (16.2%) in FY24. Management puts diesel at about 20% of L5 three-wheeler sales, beside about 40% CNG and 40% electric. Business other than three-wheeler diesel engines was 63% of Mobility Solutions in FY26.",
+        "period": "FY24 to FY26",
+        "sources": [
+          {
+            "label": "Q1 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50abfc8f-8df0-4b0b-9434-419e016a3632.pdf"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84a89a35-acc7-4de9-85cc-5e0cb022d463.pdf"
+          },
+          {
+            "label": "Investor presentation, May 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6126392e-78c7-4394-afc4-950a8c9cb2ab.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "3W diesel engines, FY24",
+            "value": 16.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "3W diesel engines, FY25",
+            "value": 15.6,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "3W diesel engines, FY26",
+            "value": 15.8,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "Nine manufacturing clusters and 20,000+ mechanics",
+        "text": "The company lists 9 manufacturing clusters, 8 regional offices, a 7,000+ retail network and a 20,000+ mechanic network. GEML builds electric two-wheelers at Ranipet, Tamil Nadu, with 4,80,000 units a year of capacity, and three-wheelers at Toopran, Telangana, with 18,000 units.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Ampere's e-scooter share rose to 4.8%",
+        "text": "GEML's share of India's electric two-wheeler market rose from 3.5% in FY25 to 4.3% in FY26 and 4.8% in H1 FY27 (VAHAN registrations for H1 FY27), with about 12% in states making up about 22% of industry volumes in H2 FY26. It sold 62,944 electric two-wheelers in H1 FY27.",
+        "period": "FY25 to H1 FY27",
+        "sources": [
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Greaves funds GEML, which is preparing an IPO",
+        "text": "Greaves Cotton put ₹331 Cr into GEML's ₹530 Cr rights issue in July 2026; the CFO says it covers GEML's cash burn, working capital and capex for the next 12-18 months. GEML filed a draft prospectus dated 23 December 2024 and received approvals in May 2025, whose validity was extended to 30 September 2026; in October 2026 management still called the IPO planned and set no date.",
+        "period": "Dec 2024 to Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf"
+          },
+          {
+            "label": "Investor presentation, May 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6126392e-78c7-4394-afc4-950a8c9cb2ab.pdf"
+          },
+          {
+            "label": "Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Electric mobility's share of revenue jumped in H1 FY27",
+      "text": "GEML's consolidated revenue doubled to ₹680 Cr in H1 FY27 from ₹336 Cr as electric two-wheeler volumes rose 116%, while the Core businesses grew 20% to ₹1,478 Cr. The investee businesses went from 23.6% of revenue before inter-company eliminations in FY26 to 32.5% in H1 FY27 (derived from the issuer's business tables). GEML's EBITDA loss narrowed to ₹63 Cr from ₹78 Cr, while Core EBITDA margin fell to 12.0% from 14.9% on higher commodity costs.",
+      "period": "FY26 to H1 FY27",
+      "sources": [
+        {
+          "label": "Q2 FY27 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf"
+        },
+        {
+          "label": "Q1 FY27 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50abfc8f-8df0-4b0b-9434-419e016a3632.pdf"
+        },
+        {
+          "label": "Q2 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Earnings call transcript, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0d37a455-fe0d-40e6-ae8a-8573e171a49c.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q1 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2df4cb91-3d62-4969-a41d-7a92dd931497.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q1 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=50abfc8f-8df0-4b0b-9434-419e016a3632.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q4 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6126392e-78c7-4394-afc4-950a8c9cb2ab.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q4 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84a89a35-acc7-4de9-85cc-5e0cb022d463.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ab95d721-e8fe-49c4-88f1-de88556d6d77.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Annual Report FY2026",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/628f5b81-d0ec-419a-819e-ab3ab5b50eab.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Annual Report FY2025",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/deba16c4-bf28-4271-b8c5-3a19a2728b94.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}
