@@ -23,6 +23,7 @@ export const COMPANY_LOGO_CODES: ReadonlySet<string> = new Set([
   "AXISCADES",
   "AZAD",
   "BELRISE",
+  "BEML",
   "BETA",
   "BHAGYANGR",
   "BHARATFORG",

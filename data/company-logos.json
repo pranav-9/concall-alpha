@@ -129,6 +129,13 @@
     "source": "https://belriseindustries.com/assets/site/images/logo.png",
     "fetchedAt": "2026-10-29"
   },
+  "BEML": {
+    "site": "https://www.bemlindia.in/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.bemlindia.in/wp-content/uploads/2025/02/FAV_icon-150x150-1.png",
+    "fetchedAt": "2026-12-04"
+  },
   "BETA": {
     "site": "http://www.betadrugslimited.com/",
     "siteFrom": "screener",
