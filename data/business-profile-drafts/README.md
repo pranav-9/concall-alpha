@@ -112,8 +112,9 @@ Rollback backup: `concallyser/data/analysis/section_fix_backups/RRKABEL_2026-10-
 
 Built in the by-hand onboards (no deep-track) from each company's issuer documents
 (concallyser `section_fix_backups/<CODE>_2026-12-04/`); both backgrounds are already
-live inside `business_snapshot.about_company`. Status `draft_pending_user_review`
-until the user approves them; then `promote_business_profile.py` writes the review record.
+live inside `business_snapshot.about_company`. User-approved 4 December 2026; review
+records written by `promote_business_profile.py` (rollback backup:
+`concallyser/data/analysis/section_fix_backups/business_profile_promote_2026-12-04_GREAVESCOT_HEGAM.json`).
 
 - **GREAVESCOT** uses the Q4 FY26 – Q2 FY27 calls and decks and the FY25 / FY26 annual
   reports. Consolidated view: engines, gensets and Excel Controlinkage as the core,
