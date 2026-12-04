@@ -1,0 +1,299 @@
+{
+  "company": "HEGAM",
+  "company_name": "HEG Advanced Materials",
+  "prepared_on": "2026-12-04",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-12",
+  "about_company": {
+    "about_short": "Hydro and wind power, battery packs and storage systems (REPlus), and a graphite anode plant being built (TACC).",
+    "about_long": "HEG Advanced Materials (HEGAM) is the listed company left after HEG Ltd's graphite-electrode business was demerged into a new HEG Ltd in 2026; Q2 FY27 is its first quarter reported on this basis. Its profitable base is green power: two run-of-river hydro plants in Himachal Pradesh (Malana 86 MW, AD Hydro 192 MW) that sell on the power exchange, and a 14 MW wind farm in Maharashtra on a long-term PPA. REPlus Engitech, 74% owned, makes lithium-ion battery packs and battery energy storage systems (BESS) and today earns mostly from storage EPC projects. TACC, wholly owned, is building a 20,000 MT synthetic-graphite anode plant at Dewas for battery cell makers, due June 2027, and is developing graphene and graphite crucibles. Hydro cash flows and the balance sheet fund a capex plan of about ₹5,500 Cr across these businesses through FY29.",
+    "business_intro": "HEG Advanced Materials holds three businesses after the 2026 demerger of its graphite electrodes: green power (two hydro plants in Himachal Pradesh and a wind farm), REPlus Engitech, which makes battery packs and energy-storage systems, and TACC, which is building a synthetic-graphite anode plant for battery cell makers. Hydro power is sold daily on the power exchange, REPlus earns from storage projects and pack supply, and TACC has no commercial sales yet.",
+    "company_timeline": [
+      {
+        "year": 1972,
+        "title": "Incorporated in Madhya Pradesh",
+        "detail": "The company that became graphite-electrode maker HEG Ltd, and is now HEG Advanced Materials, dates from 1972 by its corporate identity number.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf",
+            "locator": "Contact slide (CIN)"
+          }
+        ]
+      },
+      {
+        "year": 2001,
+        "title": "Commissions the 86 MW Malana hydro plant",
+        "detail": "Built by the LNJ Bhilwara group's power arm, Bhilwara Energy, in Himachal Pradesh; Bhilwara Energy merged into the company under the 2026 scheme.",
+        "sources": [
+          {
+            "label": "HEG GreenTech investor presentation (Jul 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88bdd2bc-5c8c-4533-afa7-016ceccb8057.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          },
+          {
+            "label": "Demerger update webinar transcript (19 Jan 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "title": "Commissions the 192 MW AD Hydro plant",
+        "detail": "Allain Duhangan, near Manali in Himachal Pradesh; with Malana it makes up 278 MW of hydro capacity.",
+        "sources": [
+          {
+            "label": "HEG GreenTech investor presentation (Jul 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88bdd2bc-5c8c-4533-afa7-016ceccb8057.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "title": "Commissions 14 MW Bhendewade wind farm",
+        "detail": "Seven 2 MW turbines in Maharashtra, selling to MSEDCL under a 13-year PPA.",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires Statkraft's 49% of Malana and AD Hydro",
+        "detail": "Bhilwara Energy used its right of first refusal to buy the 49% stake for ₹1,205 Cr, taking sole ownership of both hydro plants.",
+        "sources": [
+          {
+            "label": "Demerger update webinar transcript (19 Jan 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf"
+          },
+          {
+            "label": "HEG GreenTech investor presentation (Jul 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88bdd2bc-5c8c-4533-afa7-016ceccb8057.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Demerges graphite electrodes; renamed HEG Advanced Materials",
+        "detail": "Under the composite scheme the electrode business moved to a new HEG Ltd and Bhilwara Energy merged in; FY26 was restated without the graphite undertaking.",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          },
+          {
+            "label": "Demerger update webinar transcript (19 Jan 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "No anchor buyer: hydro power sells daily on the exchange",
+        "text": "The two hydro plants sell on the Indian power exchange at merchant prices, ₹6-6.5 a unit this year, after 20% of hydro generation goes free to the Himachal Pradesh government. The 14 MW wind farm sells to MSEDCL under a 13-year PPA, and the 200 MWh BESS project under development has Gujarat Urja Vikas Nigam as its client.",
+        "period": "FY27 to Nov 2026",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Free power to Himachal Pradesh",
+            "value": 20,
+            "unit": "% of hydro generation"
+          },
+          {
+            "label": "Available for sale",
+            "value": 80,
+            "unit": "% of hydro generation"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Power in Himachal and Maharashtra; anode output aimed at exports",
+        "text": "Operating capacity is 278 MW of hydro in Himachal Pradesh and 14 MW of wind in Maharashtra. TACC's anode plant is at Dewas and its demo plant at Mandideep, both in Madhya Pradesh; management says the first 20,000 MT of anode will be mostly exported, with non-Chinese raw material because customers ask for it.",
+        "period": "Nov 2026",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          },
+          {
+            "label": "Q2 FY26 earnings call transcript (Nov 2025)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed1982be-1171-4433-be0e-2e1a958c0d25.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Himachal Pradesh hydro",
+            "value": 278,
+            "unit": "MW operating"
+          },
+          {
+            "label": "Maharashtra wind",
+            "value": 14,
+            "unit": "MW operating"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "Two hydro plants, a wind farm, a 1 GWh pack line and a demo plant",
+        "text": "Malana (86 MW, operating since 2001) and AD Hydro (192 MW, since 2010) have reservoirs that let them sell about 30% of output as peak power; normative generation is about 1 billion units a year, 75% of it in April-September. REPlus assembles packs on a 1 GWh line in Pune; TACC's 200 MT anode demo plant at Mandideep has run for about 12 months.",
+        "period": "Nov 2026",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          },
+          {
+            "label": "Q2 FY26 earnings call transcript (Nov 2025)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed1982be-1171-4433-be0e-2e1a958c0d25.pdf"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "37 PhDs and Masters; anode samples sent to 20+ cell makers",
+        "text": "TACC's research team of 37 PhDs and Masters has filed 5+ patents and runs 20+ R&D projects across anode, graphene and silicon-doped materials. Anode from the demo plant went to over 20 global cell makers for validation; graphene is made in a 10 MT pilot plant by an in-house process for which a patent has been filed.",
+        "period": "Jan-Nov 2026",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          },
+          {
+            "label": "Demerger update webinar transcript (19 Jan 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Anode to 20,000 MT by June 2027, 44,000 MT by March 2029",
+        "text": "Plans, not yet capacity: the 20,000 MT Dewas anode plant was 61% complete in November 2026, targeting commercial start by June 2027, and Phase II on the same site takes it to 44,000 MT by March 2029. REPlus is adding 5 GWh (COD March 2027), graphene targets a 500 MT plant by September 2028, and an 80,000-unit crucible facility is planned. Management puts the programme at about ₹5,500 Cr.",
+        "period": "Plan as of Nov 2026",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Ownership: TACC and power wholly owned, REPlus 74%",
+        "text": "TACC and the hydro and IPP businesses are wholly owned; REPlus's founders hold the other 26%. The holding company's own revenue is small (₹7.6 Cr standalone in Q2 FY27), so the earnings sit in the subsidiaries.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Demerger update webinar transcript (19 Jan 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "REPlus is mostly storage project work today",
+        "text": "About 70-80% of REPlus's business is EPC for storage projects and 20-30% is product manufacturing and supply; management plans a 50:50 split next year. The CFO puts its EBITDA margin at about 10%, give or take 1-2 points; data-centre products earn the best margin, then EV, BESS and UPS.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Graphite electrodes demerged: HEGAM is now a green power and battery-materials group",
+      "text": "From Q2 FY27 the company reports only continuing operations (green power, REPlus and TACC), with FY26 restated without the graphite undertaking. Restated FY26 consolidated revenue from these businesses was ₹909.7 Cr; Q2 FY27, the first post-demerger quarter and the hydro peak season, was ₹429.9 Cr.",
+      "period": "Q2 FY27",
+      "sources": [
+        {
+          "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf"
+        },
+        {
+          "label": "Q2 FY27 investor presentation (Nov 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Demerger update webinar transcript, 19 Jan 2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2212a48e-cf10-4d46-a0db-314fb805daad.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Demerger update webinar presentation, Jan 2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5318bdae-b736-4ccf-82b9-63850266467e.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88629c2d-1d3c-4ce4-a6b4-7ab304a34d4b.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation (non-deal roadshow), Jul 2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=88bdd2bc-5c8c-4533-afa7-016ceccb8057.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed1982be-1171-4433-be0e-2e1a958c0d25.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f524e89c-cdea-4643-8680-63925f77bb6d.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}
