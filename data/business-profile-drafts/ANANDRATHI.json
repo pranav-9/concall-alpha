@@ -1,0 +1,354 @@
+{
+  "company": "ANANDRATHI",
+  "company_name": "Anand Rathi Wealth",
+  "prepared_on": "2026-12-04",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-16",
+  "about_company": {
+    "about_short": "Wealth manager distributing mutual funds and structured products to 14,309 HNI and ultra-HNI families in India.",
+    "about_long": "Anand Rathi Wealth runs a private wealth business for high- and ultra-high-net-worth families: at September 2026, 431 relationship managers looked after ₹1,05,847 Cr for 14,309 client families. It earns a yearly trail commission on the mutual funds its clients hold, about 1.09% after GST by management's account, and books its margin on structured products upfront, which management puts at about 1.17% a year on the same basis. In FY26, mutual fund distribution brought in ₹494 Cr and other financial products, led by structured products, ₹648 Cr of ₹1,149 Cr revenue from operations. Most of the structured products it sells are issued by Anand Rathi Global Finance, a group NBFC in which it holds about 8% and whose products it does not guarantee. Two smaller arms sit alongside: Digital Wealth for mass-affluent investors and the OFA software platform for mutual fund distributors. FY26 revenue came from one reportable segment, distribution of financial products in India.",
+    "business_intro": "Anand Rathi Wealth advises wealthy Indian families and is paid by distributing the products it recommends: a yearly trail commission from fund houses on clients' mutual fund holdings, and an upfront margin on structured products. Relationship managers, most of them trained in-house, run a standard model portfolio and serve about 33 families each.",
+    "company_timeline": [
+      {
+        "year": 1995,
+        "title": "Incorporated as a private limited company",
+        "detail": "Incorporated on 22 March 1995; converted to a public company on 8 March 2017.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2002,
+        "title": "Starts as a mutual fund distributor",
+        "detail": "Mutual fund distribution remains the core product line, with clients' equity funds at the centre of the model portfolio.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "title": "Launches the private wealth business",
+        "detail": "Rakesh Rawal, now Executive Director and CEO, joined the same year.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          }
+        ]
+      },
+      {
+        "year": 2012,
+        "title": "Introduces structured products",
+        "detail": "Feroze Azeez, now Joint CEO, joined and introduced structured products, used as the portfolio's 'Plan B' stabiliser.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Lists on BSE and NSE",
+        "detail": "The board describes it as India's first pure-play wealth solution firm to list on both exchanges.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Crosses ₹1,00,000 Cr AUM with 400 RMs",
+        "detail": "Total AUM stood at ₹1,08,377 Cr at 30 September 2026.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "At September 2026, 14,309 private wealth client families held ₹1,05,847 Cr with the company. Families with ₹50 Cr or more held 31.0% of that AUM, ₹5-50 Cr families 49.6% and ₹50 lakh-5 Cr families 19.4%; in September 2021 the shares were 15.7%, 51.3% and 33.0%. The company attributes the upward shift to higher wallet share and portfolio returns.",
+        "title": "AUM concentration: families above ₹5 Cr hold 80.6%",
+        "period": "Sep 2026 (vs Sep 2021)",
+        "metrics": [
+          {
+            "unit": "% of private wealth AUM",
+            "label": "₹50 Cr and above",
+            "value": 31.0
+          },
+          {
+            "unit": "% of private wealth AUM",
+            "label": "₹5-50 Cr",
+            "value": 49.6
+          },
+          {
+            "unit": "% of private wealth AUM",
+            "label": "₹50 lakh-5 Cr",
+            "value": 19.4
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "FY26 revenue came from a single segment, distribution of financial products within India. The office network grew from 11 Indian locations in March 2022 to 18 in March 2026, with Dubai and the UK abroad. UK operations started in Q1 FY27, and regulatory approvals for GIFT City came in Q2 FY27.",
+        "title": "Domestic revenue from a growing Indian branch network",
+        "period": "FY22-FY26",
+        "metrics": [
+          {
+            "unit": "offices",
+            "label": "Indian offices, Mar 2022",
+            "value": 11
+          },
+          {
+            "unit": "offices",
+            "label": "Indian offices, Mar 2026",
+            "value": 18
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c787fb6-ff52-4e8a-8394-ce1a45673491.pdf",
+            "label": "Earnings call transcript, Q2 FY27"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "FY26 revenue from operations was ₹1,149 Cr: mutual fund distribution ₹494 Cr, other financial products (structured products, referral, consultancy and commission income) ₹648 Cr, and IT enabled services ₹6.5 Cr. Shares are derived from those amounts. Management puts the mutual fund trail at about 1.09% a year after GST and the structured-product margin at about 1.17% a year on market value, booked upfront.",
+        "title": "Trail income on funds, upfront margin on structured products",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of revenue from ops",
+            "label": "Mutual fund distribution",
+            "value": 43.0
+          },
+          {
+            "unit": "% of revenue from ops",
+            "label": "Other financial products",
+            "value": 56.4
+          },
+          {
+            "unit": "% of revenue from ops",
+            "label": "IT enabled services",
+            "value": 0.6
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f26fafbc-54ac-43e9-a450-b717a3932b3a.pdf",
+            "label": "Earnings call transcript, Q4 FY26"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "AUM lost to client attrition was 0.52% in FY25, 0.54% in FY26 and 0.26% in H1 FY27. Families with the company for over three years held 83% of private wealth AUM in September 2026, against 80% a year earlier. When seven RMs left in FY26 with ₹1,212 Cr under management, ₹987 Cr (81%) stayed; in FY25, 69% stayed.",
+        "title": "Client AUM lost: 0.52% in FY25, 0.54% in FY26",
+        "period": "FY25-H1 FY27",
+        "metrics": [
+          {
+            "unit": "% of AUM",
+            "label": "AUM lost to attrition, FY25",
+            "value": 0.52
+          },
+          {
+            "unit": "% of AUM",
+            "label": "AUM lost to attrition, FY26",
+            "value": 0.54
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cb2a3ea3-af69-49ff-82e9-2e7a1ae1ab9b.pdf",
+            "label": "Annual Report FY2024-25"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f26fafbc-54ac-43e9-a450-b717a3932b3a.pdf",
+            "label": "Earnings call transcript, Q4 FY26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "Relationship managers rose from 386 to 431 between September 2025 and September 2026, AUM per RM from ₹231 Cr to ₹246 Cr, with about 33 client families each. Of the 45 RMs added in FY26, 78% were trained by the company after college; management says lateral hires were under 8-10% of the last 100 RMs. In FY25, 48% of RMs had been with the firm for over five years.",
+        "title": "431 relationship managers, mostly trained in-house",
+        "period": "Sep 2025-Sep 2026",
+        "metrics": [
+          {
+            "unit": "₹ Cr",
+            "label": "AUM per RM, Sep 2025",
+            "value": 231
+          },
+          {
+            "unit": "₹ Cr",
+            "label": "AUM per RM, Sep 2026",
+            "value": 246
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+            "label": "Investor presentation, Q2 FY27"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f26fafbc-54ac-43e9-a450-b717a3932b3a.pdf",
+            "label": "Earnings call transcript, Q4 FY26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f5cf54e-7b9c-4b35-a322-b075772401ff.pdf",
+            "label": "Earnings call transcript, Q2 FY26"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cb2a3ea3-af69-49ff-82e9-2e7a1ae1ab9b.pdf",
+            "label": "Annual Report FY2024-25"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "Most structured products sold are issued by Anand Rathi Global Finance, a group NBFC; third-party issuers are a smaller share. The company holds about 8% of it, took up its entitlement of about ₹40 Cr in the NBFC's ₹512 Cr rights issue in FY26 at ₹500 a share, and gives no guarantee on its products.",
+        "title": "Structured products come mainly from a group NBFC",
+        "period": "FY26-Q1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5305fb5f-10d4-4698-8963-61940f23e4a2.pdf",
+            "label": "Earnings call transcript, Q1 FY27"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f26fafbc-54ac-43e9-a450-b717a3932b3a.pdf",
+            "label": "Earnings call transcript, Q4 FY26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e5b0b1af-fdb7-4020-a9b8-9de84187eb15.pdf",
+            "label": "Earnings call transcript, Q3 FY26"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Digital Wealth serves mass-affluent investors with ₹10 lakh-5 Cr: AUM of ₹2,531 Cr and 7,584 clients at September 2026. The OFA platform, run by subsidiary FIINFRA, sells software subscriptions to mutual fund distributors and had 6,898 subscribers at September 2026; IT enabled services brought in ₹6.5 Cr in FY26.",
+        "title": "Digital Wealth and the OFA platform serve smaller investors",
+        "period": "Sep 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c787fb6-ff52-4e8a-8394-ce1a45673491.pdf",
+            "label": "Earnings call transcript, Q2 FY27"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          }
+        ],
+        "category": "expansion"
+      },
+      {
+        "text": "A UK subsidiary, incorporated in February 2025 and authorised by the FCA as a non-MiFID adviser and arranger, started operations in Q1 FY27. A wholly owned GIFT City subsidiary to manage alternative investment funds was incorporated on 16 February 2026 and received approvals in Q2 FY27. Freedom Wealth Solutions was sold on 17 December 2025.",
+        "title": "Abroad: Dubai, London, and a GIFT City fund arm",
+        "period": "FY25-Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+            "label": "Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c787fb6-ff52-4e8a-8394-ce1a45673491.pdf",
+            "label": "Earnings call transcript, Q2 FY27"
+          }
+        ],
+        "category": "expansion"
+      }
+    ],
+    "what_changed": {
+      "text": "Mutual fund distribution income rose from ₹154 Cr in FY22 to ₹494 Cr in FY26, a 34% CAGR, and its share of total revenue went from 36% to 41%, as the annual report puts it. Trail income on assets clients hold is recurring, so a larger part of revenue now repeats each year without a new sale.",
+      "period": "FY22-FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+          "label": "Annual Report FY2025-26"
+        }
+      ],
+      "headline": "Mutual fund trail income grew faster than the rest of revenue"
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1a529225-ee50-47db-b8d3-3ce2627c4419.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=90543029-e2e0-4880-89e4-588e5fcdcbc8.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6c787fb6-ff52-4e8a-8394-ce1a45673491.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q4 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f26fafbc-54ac-43e9-a450-b717a3932b3a.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Annual Report FY2024-25",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cb2a3ea3-af69-49ff-82e9-2e7a1ae1ab9b.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3f5cf54e-7b9c-4b35-a322-b075772401ff.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q1 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5305fb5f-10d4-4698-8963-61940f23e4a2.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q3 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e5b0b1af-fdb7-4020-a9b8-9de84187eb15.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

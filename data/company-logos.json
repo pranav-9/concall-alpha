@@ -1,4 +1,11 @@
 {
+  "360ONE": {
+    "site": "https://www.360.one/",
+    "siteFrom": "company.website",
+    "tier": "picked",
+    "source": "https://www.360.one/assets/icons/360-one-brand-logo-black.svg",
+    "fetchedAt": "2026-12-04"
+  },
   "AARTIDRUGS": {
     "site": "http://www.aartidrugs.com/",
     "siteFrom": "screener",
@@ -54,6 +61,13 @@
     "tier": "icon",
     "source": "https://www.ambergroupindia.com/wp-content/uploads/2025/02/cropped-Amber-Logo-Favicon-180x180.png",
     "fetchedAt": "2026-10-29"
+  },
+  "ANANDRATHI": {
+    "site": "https://www.anandrathiwealth.in/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "google-favicon",
+    "fetchedAt": "2026-12-04"
   },
   "APARINDS": {
     "site": "http://www.apar.com/",
@@ -483,6 +497,13 @@
     "tier": "icon",
     "source": "https://static.wixstatic.com/media/01ef4d_0da61b5b85714dda8c2aa9b327baba27%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/01ef4d_0da61b5b85714dda8c2aa9b327baba27%7Emv2.png",
     "fetchedAt": "2026-10-29"
+  },
+  "MOTILALOFS": {
+    "site": "https://www.motilaloswal.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.motilaloswal.com/favicon.ico",
+    "fetchedAt": "2026-12-04"
   },
   "MTARTECH": {
     "tier": "favicon-32",
