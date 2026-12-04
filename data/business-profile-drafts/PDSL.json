@@ -1,0 +1,324 @@
+{
+  "company": "PDSL",
+  "company_name": "PDS",
+  "prepared_on": "2026-12-04",
+  "review_status": "draft",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-11",
+  "about_company": {
+    "about_long": "PDS Limited is a design-led apparel sourcing and supply-chain group: its 40+ business verticals design private-label clothing for retailers such as Primark, Tesco, ASDA, Walmart and Target, place the orders with 600+ approved partner factories in countries including Bangladesh, India, Sri Lanka, Vietnam, Turkey and Egypt, and ship the goods. In the main design-led model PDS is the vendor on record and, by management's account, earns a 15-18% gross margin; in sourcing-as-a-service it runs a retailer's sourcing operation on a cost-plus fee, and a brand arm wholesales licensed brands. It also owns three garment factories, two in Bangladesh and Knit Gallery in India, reported as the Manufacturing segment, and invests in fashion supply-chain start-ups through PDS Ventures. Sourcing made about 92% of FY26 segment revenue and Manufacturing about 8%; by customer location, UK and Europe bought 74% of FY26 goods revenue and North America 20%. Many verticals are run by entrepreneurs who hold equity in them, so minority holders took 37.8% of H1 FY27 profit. Consolidated FY26 revenue was ₹13,110 Cr at a 2.7% EBIT margin.",
+    "about_short": "Design-led apparel sourcing group that designs, sources and ships private-label clothing for UK, EU and US retailers.",
+    "what_changed": {
+      "text": "By customer location, North America bought ₹2,529 Cr of goods in FY26 against ₹2,057 Cr in FY25, up 23% while total goods revenue rose 4.5%, lifting its share to 20.0% from 17.0%. Asia, Middle East & others fell to 2.8% from 7.9%. The shift continued in H1 FY27, when management's estimates show the Americas up 44% to 23% of revenue.",
+      "period": "FY25 to H1 FY27",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+          "label": "PDS Annual Report 2025-26",
+          "locator": "Note 44"
+        },
+        {
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+          "label": "Q2 FY27 investor presentation",
+          "locator": null
+        }
+      ],
+      "headline": "North America's share of goods revenue rose to 20% in FY26 from 17%"
+    },
+    "business_facts": [
+      {
+        "text": "PDS serves more than 250 brands and retailers and says no single customer dependency goes beyond 10%. Primark is its single largest customer, and its top-5 UK customers have bought from it for 20+ years. US accounts include Walmart, Target, Kohl's and Fashion Nova. The company does not publish a top-5 or top-10 revenue share.",
+        "title": "No customer above 10%; 250+ brands served",
+        "period": "FY26 to H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+            "label": "PDS Investor Day presentation, June 2026",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+            "label": "PDS Annual Report 2025-26",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e1fdfca-c9d9-4325-89a7-38b2a82fe4ad.pdf",
+            "label": "Q3 FY26 earnings call transcript",
+            "locator": null
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "By customer location, FY26 sale of goods split UK and Europe 74.0%, North America 20.0%, India 3.2% and Asia, Middle East & others 2.8% (consolidated, annual report). North America was 17.0% in FY25. Management's broad estimate for H1 FY27 puts the Americas at 23% of revenue.",
+        "title": "UK and Europe buy 74% of goods revenue",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of FY26 goods revenue",
+            "label": "UK and Europe",
+            "value": 74.0
+          },
+          {
+            "unit": "% of FY26 goods revenue",
+            "label": "North America",
+            "value": 20.0
+          },
+          {
+            "unit": "% of FY26 goods revenue",
+            "label": "India",
+            "value": 3.2
+          },
+          {
+            "unit": "% of FY26 goods revenue",
+            "label": "Asia, Middle East & others",
+            "value": 2.8
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+            "label": "PDS Annual Report 2025-26",
+            "locator": "Note 44"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": null
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "In design-led sourcing PDS designs into a retailer's private label and becomes the vendor on record, with 30 to 40 approved factories working under it for one account; every piece has a confirmed buyer before production begins. Management puts the gross margin in this model at 15-18%. Group gross margin was 20.6% in FY26 and the EBIT margin 2.7%.",
+        "title": "Vendor on record at a 15-18% gross margin",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0dd2533-bdda-4edf-980c-6848cb0c4e0c.pdf",
+            "label": "Q4 FY26 earnings call transcript",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+            "label": "PDS Investor Day presentation, June 2026",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "PDS runs as a federation of 40+ business verticals whose CEOs hold equity in their businesses. Minority holders took 37.8% of H1 FY27 profit after tax and the owners 62.2%; in FY26 the owners' share was ₹112 Cr of ₹178 Cr.",
+        "title": "Vertical heads own equity; minorities take ~38% of profit",
+        "period": "FY26 and H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+            "label": "PDS Investor Day presentation, June 2026",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "GoodEarth Apparels (~10 mn pieces a year) and Progress Apparel (~12 mn) in Bangladesh and Knit Gallery (~40 mn+) in India. Manufacturing earned a 5.5% EBIT margin in FY26 against sourcing's 2.1%, but a 6% return on gross capital employed; H1 FY27 manufacturing revenue was ₹452 Cr, almost flat year on year.",
+        "title": "Three owned factories, about 62 mn pieces a year",
+        "period": "FY26 and H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+            "label": "PDS Annual Report 2025-26",
+            "locator": "Manufacturing Transformation Driving Growth"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=00246c4b-ff32-474f-8148-45abc232ed37.pdf",
+            "label": "Q2 FY27 earnings call transcript",
+            "locator": null
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The platform runs 90+ offices in 22+ countries with 250+ designers and 600+ compliant partner factories, handling about 1.3 mn pieces a day. FY26 GMV was ₹19,666 Cr against ₹13,110 Cr of revenue.",
+        "title": "600+ partner factories, 250+ designers, 90+ offices",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "The ten largest sourcing verticals made about 75% of H1 FY27 revenue ($617.7 mn, up 13.2%) at a 4.3% PBT margin (management accounts). In FY26 the same group's revenue fell 4.4% and its PBT margin slipped to 4.5% from 5.4%, with a Germany vertical down 37% after customer Gerry Weber's insolvency.",
+        "title": "Ten sourcing verticals make about 75% of revenue",
+        "period": "FY26 and H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+            "label": "PDS Investor Day presentation, June 2026",
+            "locator": null
+          }
+        ],
+        "category": "business_model"
+      }
+    ],
+    "business_intro": "PDS designs private-label clothing for large UK, European and US retailers and has it made by 600+ approved partner factories across Asia and North Africa, earning a gross margin as the vendor on record or a cost-plus fee when it runs a retailer's sourcing. It also owns three garment factories in Bangladesh and India and a venture arm. Many of its 40+ business verticals are run by entrepreneurs who own a stake in them.",
+    "company_timeline": [
+      {
+        "year": 2017,
+        "title": "Enters manufacturing with a Bangladesh greenfield plant",
+        "detail": "Set up GoodEarth Apparels and later Progress Apparel in Bangladesh; COVID delayed stabilisation, and the manufacturing business turned a PBT loss of about $14 million into a profit of about $4 million by FY25.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+            "label": "PDS Annual Report 2025-26",
+            "locator": "Manufacturing Transformation Driving Growth"
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "title": "Launches PDS Ventures, a corporate venture arm",
+        "detail": "Backs fashion supply-chain start-ups (80+ direct investments); it exited two holdings at a profit in Q3 FY26 and now says the portfolio is to be self-sustaining with no new investments.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+            "label": "PDS Investor Day presentation, June 2026",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Raises ₹430 crore through a QIP",
+        "detail": "80,22,388 shares allotted on 27 August 2024 at ₹536 each; ₹278 crore of the proceeds had repaid borrowings by 31 March 2025.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ad8e843d-e070-437f-802b-c5cb378bea19.pdf",
+            "label": "PDS Annual Report 2024-25",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires Knit Gallery, an Indian garment maker",
+        "detail": "A subsidiary from 13 May 2025; its factory makes about 40 million pieces a year, and its integration helped FY26 Manufacturing revenue grow 31% to ₹1,034 crore.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+            "label": "PDS Annual Report 2025-26",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0dd2533-bdda-4edf-980c-6848cb0c4e0c.pdf",
+            "label": "Q4 FY26 earnings call transcript",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Signs a ~$50 mn sourcing-as-a-service mandate in the US",
+        "detail": "Signed in February 2026 with a leading US value retailer; management calls sourcing-as-a-service its highest-margin service line.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": null
+          }
+        ]
+      }
+    ]
+  },
+  "about_sources": [
+    {
+      "label": "PDS Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4ba82b32-9816-4429-890e-821fe254737a.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee950b37-fbdc-4398-b94d-6dbf25cd1217.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=00246c4b-ff32-474f-8148-45abc232ed37.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "PDS Investor Day presentation, June 2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=628ef757-8a88-41d0-a1bd-9325abc417c3.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f0dd2533-bdda-4edf-980c-6848cb0c4e0c.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a97a1a71-aaa5-4a3e-8fcb-52d3104aec36.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q3 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e1fdfca-c9d9-4325-89a7-38b2a82fe4ad.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "PDS Annual Report 2024-25",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ad8e843d-e070-437f-802b-c5cb378bea19.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}
