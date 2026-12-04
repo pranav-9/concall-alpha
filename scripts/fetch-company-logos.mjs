@@ -109,6 +109,7 @@ const PICKED = {
   PGEL: { url: "https://pgel.in/assets/images/favicon/favicon.png", referer: "https://pgel.in/", note: "PG emblem; served only with the site as Referer" },
   DEEDEV: { url: "https://www.deepiping.com/assets/images/logo/logo-blue.png", note: "header logo; filename skipped by the header search" },
   KILBUNENGG: { url: "https://www.kilburnengg.com/wp-content/themes/kilburn/images/fav-icon.jpg", minPx: FALLBACK_PX, note: "32px favicon, the E emblem of the header logo" },
+  "360ONE": { url: "https://www.360.one/assets/icons/360-one-brand-logo-black.svg", note: "the header brand mark (square 63x61 SVG, rasterised); /favicon.ico 404s and the page is a script shell; looked at at 96px on 2026-12-04" },
   SRF: { url: "https://www.srf.com/assets/images/favicon.png", note: "the site's own 150px icon, the ribbon emblem of the header logo; looked at at 96px on 2026-11-13. srf.com serves its certificate without the GlobalSign intermediate, so Node refuses it: run with NODE_EXTRA_CA_CERTS=<gsrsaovsslca2018.pem>" },
 };
 
@@ -267,7 +268,10 @@ async function normalise(buf, { minPx, maxAspect = Infinity }) {
   const t = await sharp(trimmed).metadata();
   if (!t.width || !t.height || Math.max(t.width, t.height) / Math.min(t.width, t.height) > maxAspect) return null;
   // A white mark on transparency (made for a dark header) is blank on our tile.
-  const { channels } = await sharp(trimmed).flatten({ background: "#ffffff" }).stats();
+  // stats() reads the pipeline's input, not its output, so flatten into a buffer first — otherwise a black mark on
+  // transparency (RGB 0 everywhere) reads as flat and is rejected (360ONE, 2026-12-04).
+  const flat = await sharp(trimmed).flatten({ background: "#ffffff" }).png().toBuffer();
+  const { channels } = await sharp(flat).stats();
   if (channels.slice(0, 3).every((c) => c.stdev < 6)) return null;
   return sharp(trimmed)
     .resize(SIZE, SIZE, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
