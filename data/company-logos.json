@@ -591,6 +591,13 @@
     "source": "https://assetscdn1.paytm.com/images/catalog/view_item/2832559/1725599834382.png",
     "fetchedAt": "2026-10-29"
   },
+  "PDSL": {
+    "site": "https://www.pdsltd.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://pdsltd.com/wp-content/uploads/2025/10/favicon.png",
+    "fetchedAt": "2026-12-04"
+  },
   "PGEL": {
     "site": "https://pgel.in/",
     "siteFrom": "screener",

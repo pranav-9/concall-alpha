@@ -103,6 +103,7 @@ export const COMPANY_LOGO_CODES: ReadonlySet<string> = new Set([
   "OMNI",
   "OSWALPUMPS",
   "PAYTM",
+  "PDSL",
   "PGEL",
   "PINELABS",
   "PITTIENG",
