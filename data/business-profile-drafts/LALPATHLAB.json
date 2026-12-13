@@ -1,0 +1,357 @@
+{
+  "company": "LALPATHLAB",
+  "company_name": "Dr. Lal PathLabs Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Pathology lab chain with 312 labs that earns per test, mostly from walk-in patients in North India",
+    "about_long": "Dr. Lal PathLabs runs a network of clinical laboratories that test blood and other samples for patients, doctors, hospitals and corporates, and reports a single business segment. Samples reach its 312 labs, led by a National Reference Lab in Delhi, through company and franchise patient service centres, pick-up points at hospitals, doctors and smaller labs, and home collection. About 75% of revenue comes from patients who come or book directly (B2C) and the rest from institutions (B2B). Revenue grows with patient and sample volumes and with revenue per patient, which rises as the mix moves toward SwasthFit check-up bundles (27% of FY26 revenue) and specialised tests. North and East India carry most of the business; Delhi NCR alone was 31% of FY26 revenue. Figures are consolidated.",
+    "business_intro": "Dr. Lal PathLabs is a diagnostics chain: patients and doctors send blood and other samples to its labs, which run pathology tests and some radiology, and it is paid per test or per health check-up package. About three-quarters of revenue comes straight from patients and the rest from hospitals, labs and corporates. Its home market is Delhi NCR and the rest of North India.",
+    "company_timeline": [
+      {
+        "year": 1949,
+        "title": "Founded by Dr. Major S. K. Lal",
+        "detail": "Incorporated as Dr. Lal PathLabs Private Ltd. in 1995.",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "Our Evolution slide"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "title": "Sets up the National Reference Lab in Delhi",
+        "detail": "The Delhi lab heads a hub-and-spoke network; regional reference labs followed in Kolkata, Bengaluru and Mumbai.",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "Our Evolution slide"
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "title": "Lists on the stock exchanges through an IPO",
+        "detail": "IPO listing in December 2015.",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "Our Evolution slide"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Acquires Suburban Diagnostics",
+        "detail": "Suburban was later folded into the parent through a voluntary liquidation; its business sits in the West region.",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "Our Evolution slide"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e9fbf8bd-fd52-4d89-813a-1d42d3c15af6.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Commissions the Regional Reference Lab in Mumbai",
+        "detail": null,
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "Our Evolution slide"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Acquires 70% of S N GeneLab, a Surat genomics lab",
+        "detail": "Completed in August 2026 (Q2 FY27) for ₹168 Cr; the lab had FY26 revenue of about ₹60 Cr and EBITDA of about ₹15 Cr. The remaining 30% is under a put and call option.",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "About 75% of revenue comes straight from patients; no customer is 10%",
+        "text": "Patients who walk in or book directly (B2C) brought about 75% of revenue in FY26 and again in Q1 FY27; hospitals, labs, doctors and corporates (B2B) brought the other 25%. Management calls the 75 : 25 mix one it wants to keep. No single customer contributed 10% or more of consolidated revenue in FY26 or FY25.",
+        "period": "FY26 to Q1 FY27",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e9fbf8bd-fd52-4d89-813a-1d42d3c15af6.pdf"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q1 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=174e06e1-c7da-4350-9542-41550c0741ca.pdf"
+          },
+          {
+            "label": "Dr. Lal PathLabs Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c5a19268-920d-4aea-ab34-1f70d8f0a847.pdf",
+            "locator": "Note 37 Segment Reporting"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "B2C (patients), FY26",
+            "value": 75,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "B2B (institutions), FY26",
+            "value": 25,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "North and East India bring about 77% of revenue; Delhi NCR alone 31%",
+        "text": "FY26 revenue by region: Delhi NCR 31%, Uttar Pradesh & Uttarakhand 19%, East India 15%, West 14%, rest of North India 13%, South 6% and others 2% of revenue; the mix barely moved from FY25 (East up a point, West down a point). Customers outside India brought ₹21 Cr (₹214.45 Mn) of FY26 revenue of ₹2,763 Cr, under 1%.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c5a19268-920d-4aea-ab34-1f70d8f0a847.pdf",
+            "locator": "MD&A, Region-wise Revenue Breakup; Note 37"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Delhi NCR",
+            "value": 31,
+            "unit": "% of FY26 revenue"
+          },
+          {
+            "label": "Uttar Pradesh & Uttarakhand",
+            "value": 19,
+            "unit": "% of FY26 revenue"
+          },
+          {
+            "label": "East India",
+            "value": 15,
+            "unit": "% of FY26 revenue"
+          },
+          {
+            "label": "West",
+            "value": 14,
+            "unit": "% of FY26 revenue"
+          },
+          {
+            "label": "Rest of North India",
+            "value": 13,
+            "unit": "% of FY26 revenue"
+          },
+          {
+            "label": "South",
+            "value": 6,
+            "unit": "% of FY26 revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "312 labs, 7,727 patient service centres and 13,935 pick-up points",
+        "text": "At 31 March 2026 the network had 312 clinical labs (including the National Reference Lab in Delhi and regional reference labs in Kolkata, Bengaluru and Mumbai), 7,727 patient service centres and 13,935 pick-up points, up from 277 labs, 5,102 centres and 10,938 pick-up points at the end of FY23.",
+        "period": "31 Mar 2026",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ba56175-86cf-445c-a01f-723172550106.pdf",
+            "locator": "Operating highlights slide"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Clinical labs, FY23",
+            "value": 277,
+            "unit": "labs"
+          },
+          {
+            "label": "Clinical labs, FY24",
+            "value": 280,
+            "unit": "labs"
+          },
+          {
+            "label": "Clinical labs, FY25",
+            "value": 298,
+            "unit": "labs"
+          },
+          {
+            "label": "Clinical labs, FY26",
+            "value": 312,
+            "unit": "labs"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "SwasthFit check-up bundles rose to 27% of revenue",
+        "text": "Revenue is patients times revenue per patient. In FY26 the company served 30.3 million patients and 94.5 million samples; revenue per patient rose to ₹912 from ₹855 and tests per patient to 3.1 from 3.0. SwasthFit, its bundled preventive check-up, was 27% of FY26 revenue against 24% in FY25, and 27% in H1 FY27.",
+        "period": "FY26; H1 FY27",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "FY26 Performance Overview"
+          },
+          {
+            "label": "Dr. Lal PathLabs Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c5a19268-920d-4aea-ab34-1f70d8f0a847.pdf",
+            "locator": "MD&A, Revenue Metrics Overview"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ba56175-86cf-445c-a01f-723172550106.pdf",
+            "locator": "H1 FY27 Performance Overview"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "SwasthFit share, FY25",
+            "value": 24,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "SwasthFit share, FY26",
+            "value": 27,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "SwasthFit share, H1 FY27",
+            "value": 27,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "Test menu of 4,800+ tests; 53 NABL and 2 CAP accredited labs",
+        "text": "At 31 March 2026 the catalogue held 525 test panels, 3,130 pathology tests and 1,173 radiology and cardiology tests. 53 labs are NABL accredited and 2 are CAP accredited. The company launched 136 new tests in FY26, 13 of them first in India, and about 140 in H1 FY27. Radiology is under 5% of the business.",
+        "period": "FY26; H1 FY27",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+            "locator": "About DLPL; quality slide"
+          },
+          {
+            "label": "Dr. Lal PathLabs Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c5a19268-920d-4aea-ab34-1f70d8f0a847.pdf",
+            "locator": "MD&A"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=49771ba0-e85e-4a5e-874e-143583c5be01.pdf"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "First steps abroad: Dubai subsidiary, a Ghana lab and an Uzbekistan JV",
+        "text": "In Q1 FY27 the company incorporated a wholly owned subsidiary in Dubai and approved buying 80% of Sunshine Healthcare, a diagnostics business in Ghana, for up to GHS 45.6 million; by Q2 FY27 it had acquired the Ghana business and incorporated a joint venture in Uzbekistan. International revenue is under 5% of the total.",
+        "period": "Q1 FY27 to Q2 FY27",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q1 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=174e06e1-c7da-4350-9542-41550c0741ca.pdf"
+          },
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Bolt-on labs: S N GeneLab 70% and Centrapath now wholly owned",
+        "text": "In Q2 FY27 the company completed the purchase of 70% of S N GeneLab, a Surat genomics lab, for ₹168 Cr, and bought the remaining 30% of its subsidiary Centrapath Labs, making it wholly owned.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Revenue growth stepped up to 19.4% in H1 FY27 from 12.2% in FY26",
+      "text": "H1 FY27 revenue grew 19.4% to ₹1,672 Cr, against 12.2% for FY26, on patient volumes up 8.6% and samples up 12.2%, with a government CGHS/ECHS rate revision that management says adds 2% to 3% to revenue growth. EBITDA margin rose to 31.6% from 29.7% in H1 FY26.",
+      "period": "H1 FY27",
+      "sources": [
+        {
+          "label": "Dr. Lal PathLabs Q2 FY27 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ba56175-86cf-445c-a01f-723172550106.pdf",
+          "locator": "H1 FY27 Performance Overview; Financials"
+        },
+        {
+          "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+          "locator": "FY26 Performance Overview"
+        },
+        {
+          "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Dr. Lal PathLabs Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aeb5de2-6ca2-45ea-9485-467f86a7b975.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Q4 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e9fbf8bd-fd52-4d89-813a-1d42d3c15af6.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=20dd7b84-d4a8-44a7-a839-b81ed6984be2.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Q1 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=174e06e1-c7da-4350-9542-41550c0741ca.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c5a19268-920d-4aea-ab34-1f70d8f0a847.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ba56175-86cf-445c-a01f-723172550106.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Dr. Lal PathLabs Q3 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=49771ba0-e85e-4a5e-874e-143583c5be01.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

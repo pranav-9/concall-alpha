@@ -1,0 +1,364 @@
+{
+  "company": "MEDANTA",
+  "company_name": "Global Health Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Runs six Medanta multi-specialty hospitals in North and East India and is paid per patient treated",
+    "about_long": "Global Health runs six Medanta-branded tertiary and quaternary care hospitals, in Gurugram, Lucknow, Patna, Ranchi, Indore and Noida, with 3,811 installed beds at 30 September 2026; the Gurugram campus alone has 1,440. It is paid for each patient treated: inpatient care brought 82% of revenue and outpatient care 18% in H1 FY27, and in Q2 FY27 patients paying in cash brought 56% of inpatient revenue and insurers 27%, with the rest from government and corporate schemes such as CGHS and ECHS. International patients who travel to its hospitals brought 7% of FY26 revenue. Around the hospitals it runs 28 pharmacies and 13 labs. The company reports a single segment, healthcare services, and earns all its revenue in India. Figures are consolidated.",
+    "business_intro": "Medanta is a chain of large multi-specialty hospitals in North and East India that treat complex cases such as heart, cancer, digestive and brain conditions. It earns fees for each inpatient stay, procedure and outpatient visit, paid by patients, insurers and government health schemes, and sells medicines and lab tests around its hospitals. Its six hospitals are in Gurugram, Lucknow, Patna, Ranchi, Indore and Noida.",
+    "company_timeline": [
+      {
+        "year": 2004,
+        "title": "Incorporated; buys a 43-acre site in Gurugram",
+        "detail": "The company was incorporated on 13 August 2004; the Gurugram site became the Medicity campus.",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Corporate overview; notes to the financial statements"
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "title": "Opens Medanta - The Medicity in Gurugram",
+        "detail": "Its flagship tertiary and quaternary care campus, now 1,440 installed beds (30 Sep 2026).",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Corporate overview, hospital profiles"
+          },
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Network slide"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Opens its Lucknow hospital, its first in Uttar Pradesh",
+        "detail": "Planned for 950 beds; 803 beds were installed at 30 Sep 2026.",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Corporate overview, hospital profiles"
+          },
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Network slide"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Lists on NSE and BSE through an IPO",
+        "detail": "Shares listed on 16 November 2022; the Carlyle Group (Anant Investments) exited completely in the IPO.",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Notes to the financial statements, corporate information"
+          },
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Journey slide"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Merges subsidiary Medanta Holdings into the company",
+        "detail": "NCLT approved the scheme on 20 February 2025; it became effective on 1 March 2025, with 1 April 2024 as the appointed date.",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Note on the scheme of amalgamation"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Opens Medanta Noida, a 550-bed hospital",
+        "detail": "Opened in September 2025 and formally inaugurated on 27 November 2025; 482 beds were installed at 30 Sep 2026.",
+        "sources": [
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Corporate overview, hospital profiles"
+          },
+          {
+            "label": "Global Health Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=982eefb5-7662-498f-872e-628b1eb7289c.pdf",
+            "locator": "Medanta Noida slide"
+          },
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Network slide"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "No customer is 10% of revenue; cash patients pay 56% of inpatient revenue",
+        "text": "Revenue comes from individual patients and the schemes and insurers that pay for them; no single customer brought 10% or more of revenue in FY26. Of inpatient revenue in Q2 FY27, patients paying in cash brought 56% and insurers (through TPAs) 27%; government and corporate schemes such as CGHS, ECHS, the railways and PSUs brought most of the rest. Management put insurance at about 26-27% of the payor mix for the company as a whole.",
+        "period": "Q2 FY27 (payor mix); FY26 (customer test)",
+        "sources": [
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "ARPP and revenue mix slide"
+          },
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Segment note"
+          },
+          {
+            "label": "Global Health Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ef79fd6-fd64-4635-96fd-3e8f240e4da9.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Cash, Q2 FY27",
+            "value": 56,
+            "unit": "% of inpatient revenue"
+          },
+          {
+            "label": "Insurance (TPA), Q2 FY27",
+            "value": 27,
+            "unit": "% of inpatient revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "International patients bring 7% of revenue; all revenue is earned in India",
+        "text": "All patients are treated in India, so the company books all its revenue there. Patients travelling from abroad grew from 4% of revenue in FY22 to 6% in FY23-FY25 and 7% in FY26, when they brought ₹278 Cr, up 33.2%; in Q2 FY27 they brought ₹99.3 Cr, up 30.3%. Management expects Bangladesh to come back and is seeing traction from Africa, Southeast Asia and the CIS.",
+        "period": "FY22 to Q2 FY27",
+        "sources": [
+          {
+            "label": "Global Health Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=982eefb5-7662-498f-872e-628b1eb7289c.pdf",
+            "locator": "Domestic and international revenue breakdown slide"
+          },
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Q2 FY27 performance summary"
+          },
+          {
+            "label": "Global Health Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+            "locator": "Segment note"
+          },
+          {
+            "label": "Global Health Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c1fd981a-a599-4f3b-94b5-75f72a37ace2.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "International, FY22",
+            "value": 4,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "International, FY24",
+            "value": 6,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "International, FY26",
+            "value": 7,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "3,811 installed beds across six hospitals; Gurugram alone has 1,440",
+        "text": "At 30 September 2026 the six hospitals had 3,811 installed beds, 955+ of them ICU beds, and 110 operating theatres: Gurugram 1,440, Lucknow 803 (950 planned), Patna 601 (650 planned), Noida 482 (550 planned), Ranchi 310 across two units and Indore 175. The company engages 2,580+ doctors.",
+        "period": "30 Sep 2026",
+        "sources": [
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Network and hospital slides"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Gurugram",
+            "value": 1440,
+            "unit": "installed beds"
+          },
+          {
+            "label": "Lucknow",
+            "value": 803,
+            "unit": "installed beds"
+          },
+          {
+            "label": "Patna",
+            "value": 601,
+            "unit": "installed beds"
+          },
+          {
+            "label": "Noida",
+            "value": 482,
+            "unit": "installed beds"
+          },
+          {
+            "label": "Ranchi",
+            "value": 310,
+            "unit": "installed beds"
+          },
+          {
+            "label": "Indore",
+            "value": 175,
+            "unit": "installed beds"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "Heart and cancer care bring a third of healthcare-services revenue",
+        "text": "In H1 FY27 heart care brought 20.3% of healthcare-services revenue (internal MIS, excluding other operating income), cancer 13.9%, digestive 11.1%, neurosciences 11.0% and kidney & urology 8.3%. Cancer here includes medical and radiation oncology, head & neck, bone marrow transplant and breast surgery; GI and uro-oncology sit in the digestive and kidney institutes.",
+        "period": "H1 FY27",
+        "sources": [
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Diverse revenue mix slide"
+          },
+          {
+            "label": "Global Health Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ef79fd6-fd64-4635-96fd-3e8f240e4da9.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Heart, H1 FY27",
+            "value": 20.3,
+            "unit": "% of services revenue"
+          },
+          {
+            "label": "Cancer, H1 FY27",
+            "value": 13.9,
+            "unit": "% of services revenue"
+          },
+          {
+            "label": "Digestive, H1 FY27",
+            "value": 11.1,
+            "unit": "% of services revenue"
+          },
+          {
+            "label": "Neuro, H1 FY27",
+            "value": 11.0,
+            "unit": "% of services revenue"
+          },
+          {
+            "label": "Kidney & Urology, H1 FY27",
+            "value": 8.3,
+            "unit": "% of services revenue"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Plans about 3,450 more beds in six new hospitals",
+        "text": "A plan, not capacity yet: after an FY27 target of 4,155 installed beds, six greenfield hospitals (South Delhi 400, Pitampura 750, Mumbai 750, Guwahati 650, Varanasi 400, Ghaziabad 500) would add about 3,450 beds, taking the network to 7,605. The deck puts total capex at about ₹6,239 Cr over the next 4-5 years; the call said over ₹6,000 Cr. ₹338.5 Cr was spent in H1 FY27, and the company held net cash of ₹781.5 Cr at 30 Sep 2026.",
+        "period": "Plan as of Nov 2026",
+        "sources": [
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "On-going expansion projects; estimated capex plan"
+          },
+          {
+            "label": "Global Health Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ef79fd6-fd64-4635-96fd-3e8f240e4da9.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Pharmacies and labs extend care outside the hospitals",
+        "text": "The OPD pharmacy business (hospital and retail) earned ₹182.6 Cr in FY26, up 30.4%, and the lab business ₹45.9 Cr, up 39.0%; in H1 FY27 they grew 51.9% and 29.4%. At 30 Sep 2026 the network had 28 pharmacies (7 in hospitals, 4 in medi-clinics, 17 retail) and 13 labs with 850+ pick-up points.",
+        "period": "FY26 to 30 Sep 2026",
+        "sources": [
+          {
+            "label": "Global Health investor presentation, November 2026",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+            "locator": "Medanta Pharmacy and Labs slide"
+          },
+          {
+            "label": "Global Health Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=982eefb5-7662-498f-872e-628b1eb7289c.pdf",
+            "locator": "Medanta Pharmacy and Labs slide"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Noida broke even within a year, and the newer hospitals now bring 39% of revenue",
+      "text": "Medanta Noida, opened in September 2025, posted operating EBITDA of ₹8.6 Cr on revenue from operations of ₹105.9 Cr in Q2 FY27, against a loss of ₹19.9 Cr a year earlier. With it, Cluster 2 (Lucknow, Patna, Noida) grew revenue from operations 63.2% in Q2 FY27 and brought 38.8% of H1 FY27 revenue from operations, up from 29.0% of total income in FY25 (consolidated; the headline measure changed in Q2 FY27).",
+      "period": "Q2 FY27",
+      "sources": [
+        {
+          "label": "Global Health Q2 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ef79fd6-fd64-4635-96fd-3e8f240e4da9.pdf"
+        },
+        {
+          "label": "Global Health investor presentation, November 2026",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+          "locator": "Q2 FY27 performance summary; Cluster 2 slide"
+        },
+        {
+          "label": "Global Health Q4 FY26 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=982eefb5-7662-498f-872e-628b1eb7289c.pdf",
+          "locator": "Developing hospitals slide"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Global Health Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9040bf1f-b351-419c-b32c-25f5436333cc.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Global Health investor presentation, November 2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b2d41d50-3b35-46cc-8d28-552d31805439.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Global Health Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=982eefb5-7662-498f-872e-628b1eb7289c.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Global Health Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0ef79fd6-fd64-4635-96fd-3e8f240e4da9.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Global Health Q4 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c1fd981a-a599-4f3b-94b5-75f72a37ace2.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

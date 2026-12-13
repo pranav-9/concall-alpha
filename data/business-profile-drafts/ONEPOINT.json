@@ -1,0 +1,342 @@
+{
+  "company": "ONEPOINT",
+  "company_name": "One Point One Solutions Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Mumbai customer-experience outsourcer with contact centres in India and Latin America and an AI platform, ResolX.",
+    "about_long": "One Point One Solutions (1Point1) runs outsourced customer service, collections, trust and safety, finance and accounting and knowledge-process work for enterprises, billed mostly on time and material. It reports a single operating segment, business process outsourcing services. Its client base leans on banking and financial services: BFSI was 43% of revenue on the vertical split it printed before its Latin American acquisition. Since 28 February 2026 it consolidates Netcom BCC, a contact-centre operator in Costa Rica, Colombia and Panama that management put at roughly half of Q1 FY27 revenue. In May 2026 it launched ResolX, an agentic-AI platform held in a 60%-owned subsidiary and priced on an integration fee plus a charge per resolution rather than a licence.",
+    "business_intro": "1Point1 staffs and runs customer-service, collections and back-office operations for banks, insurers, airlines and other enterprises from delivery centres in India, the US and Latin America. Most revenue is billed on time and material under three- or five-year contracts; its ResolX AI platform charges a one-time integration fee and then a fee per resolution.",
+    "company_timeline": [
+      {
+        "year": 2008,
+        "title": "Founded in Mumbai",
+        "detail": "The company's corporate journey dates its foundation phase to FY 2008, growing from a Mumbai start-up into a national BPO; it listed on the NSE SME platform in FY 2017-18 and moved to the NSE main board in FY 2018-19.",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Corporate journey slide"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Acquires ITCube Solutions",
+        "detail": "First acquisition, a subsidiary since 22 February 2024; it adds legal, analytics and IT services with centres in Pune and Cincinnati. ITCube's FY26 turnover was about ₹46.8 Cr.",
+        "sources": [
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Form AOC-1; MD&A"
+          },
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Corporate journey slide"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires ITNITY in Singapore",
+        "detail": "Second acquisition, made in September 2025 through One Point One Singapore; the group holds 73.68% of ITNITY.",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Corporate journey slide"
+          },
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Notes to standalone financial statements"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Acquires Netcom BCC in Latin America",
+        "detail": "Purchase agreement signed 19 December 2025; control and consolidation from 28 February 2026, for USD 33.37 million, of which USD 28.78 million is goodwill. Netcom runs four delivery centres in Costa Rica, Colombia and Panama for Latin American banks.",
+        "sources": [
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Note on acquisition of Netcom Group"
+          },
+          {
+            "label": "Q1 FY27 investor presentation (Aug 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b64a9ca3-e3e2-4f4a-b9dd-2197ecc88ca6.pdf",
+            "locator": "Strategic LATAM expansion slide"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Lists on BSE",
+        "detail": "Completed a BSE listing in April 2026, adding to its NSE listing.",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Corporate journey slide"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Launches ResolX agentic-AI platform",
+        "detail": "Launched in May 2026 under One Point One Technology Labs, registered in June 2025 and 60% held at March 2026. By November 2026 ResolX had 14 deployments across 7 enterprise clients.",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Corporate journey slide"
+          },
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Form AOC-1"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://1point1-assets.b-cdn.net/Transcript%20of%20Earnings%20Conference%20Call%20for%20Q2%20FY%202026-27.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "100+ clients; top-client concentration not disclosed",
+        "text": "The company says it serves 100+ clients. Asked for the top five clients' share on the Q4 FY26 call, management did not give it and said revenue is 'very high on BFSI'; the annual report lists dependence on a limited number of large clients as a risk.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8a0b375-5f79-4627-b425-f58d52e4522f.pdf",
+            "locator": "Company overview slide"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript (29 May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=51df281d-46c2-4ee5-9481-237f49547b80.pdf"
+          },
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Risk management, MD&A"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Clients (100+), Q2 FY27",
+            "value": 100,
+            "unit": "clients"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "India was 72% of revenue before the Latin American deal",
+        "text": "On the company's FY25 slide India was 72% of revenue, America 18%, APAC 8% and Europe 1%. Netcom, consolidated from 28 February 2026, was roughly half of Q1 FY27 revenue on the CEO's estimate, so the current mix is far more Latin American; no post-acquisition geographic split has been printed.",
+        "period": "FY25",
+        "sources": [
+          {
+            "label": "Netcom BCC acquisition presentation (22 Dec 2025)",
+            "url": "https://nsearchives.nseindia.com/corporate/ONEPOINT_22122025113558_ONEPOINT.pdf",
+            "locator": "Broad based growth slide"
+          },
+          {
+            "label": "Q1 FY27 earnings call transcript (13 Aug 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=46dffb0d-e021-4eb8-9014-7e6e0068f3ea.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "India",
+            "value": 72,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "America",
+            "value": 18,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "APAC",
+            "value": 8,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Europe",
+            "value": 1,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "10 delivery centres on four continents",
+        "text": "The Q2 FY27 deck lists 10 global delivery centres across 4 continents and 8000+ professionals, with headquarters in Mumbai. Netcom adds four centres in Costa Rica, Colombia and Panama; ITCube runs centres in Pune and Cincinnati.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8a0b375-5f79-4627-b425-f58d52e4522f.pdf",
+            "locator": "Company overview slide"
+          },
+          {
+            "label": "Q1 FY27 investor presentation (Aug 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b64a9ca3-e3e2-4f4a-b9dd-2197ecc88ca6.pdf",
+            "locator": "Strategic LATAM expansion slide"
+          },
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "MD&A"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Time-and-material billing; ResolX priced per resolution",
+        "text": "Outside ResolX the business is priced on time and material. ResolX charges no platform or licence fee: a one-time integration and deployment fee, then a charge for each resolution delivered. The Q1 FY27 deck says up to 30% of fees are indexed to client-defined outcomes.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://1point1-assets.b-cdn.net/Transcript%20of%20Earnings%20Conference%20Call%20for%20Q2%20FY%202026-27.pdf"
+          },
+          {
+            "label": "Q1 FY27 investor presentation (Aug 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b64a9ca3-e3e2-4f4a-b9dd-2197ecc88ca6.pdf",
+            "locator": "AI-powered CX DX slide"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Netcom bought for USD 33.37 million, partly on bank debt",
+        "text": "Netcom was acquired through a Dubai holding subsidiary for USD 33.37 million. USD 14.75 million of acquisition debt had been drawn by the Q4 FY26 call, at a cost management puts near 9%. Goodwill on consolidation rose to ₹315.96 Cr at March 2026 from ₹35.24 Cr a year earlier.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "One Point One Solutions Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+            "locator": "Note on acquisition of Netcom Group"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript (29 May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=51df281d-46c2-4ee5-9481-237f49547b80.pdf"
+          },
+          {
+            "label": "Q1 FY27 earnings call transcript (13 Aug 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=46dffb0d-e021-4eb8-9014-7e6e0068f3ea.pdf"
+          },
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Consolidated balance sheet"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "AI platform still in capital work in progress",
+        "text": "The in-house AI platform sat in capital work in progress at ₹72.93 Cr at 31 March 2026 and had not been capitalised by the Q2 FY27 call, when the CFO said it may be capitalised in the coming quarter. ResolX reported 14 deployments across 7 enterprise clients; management has not disclosed its revenue.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation (May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+            "locator": "Consolidated balance sheet"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+            "url": "https://1point1-assets.b-cdn.net/Transcript%20of%20Earnings%20Conference%20Call%20for%20Q2%20FY%202026-27.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation (Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8a0b375-5f79-4627-b425-f58d52e4522f.pdf",
+            "locator": "ResolX slide"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Netcom more than doubled quarterly revenue; the India business grew 12-13%",
+      "text": "Consolidated revenue from operations rose from ₹70.9 Cr in Q2 FY26 to ₹174.6 Cr in Q2 FY27 (+146.9%). The Q1 FY27 call put the jump primarily on the first full quarter of Netcom, consolidated from 28 February 2026; the standalone India business grew 11.6% that quarter to ₹61.1 Cr, and 13.2% in FY26 to ₹227.95 Cr. EBITDA margin on the decks' own measure went from 30.6% to 25.9% as Netcom changed the delivery mix.",
+      "period": "Q2 FY26 to Q2 FY27",
+      "sources": [
+        {
+          "label": "Q2 FY27 investor presentation (Nov 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8a0b375-5f79-4627-b425-f58d52e4522f.pdf",
+          "locator": "Financial summary"
+        },
+        {
+          "label": "Q1 FY27 earnings call transcript (13 Aug 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=46dffb0d-e021-4eb8-9014-7e6e0068f3ea.pdf"
+        },
+        {
+          "label": "One Point One Solutions Annual Report 2025-26",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+          "locator": "Directors' report, financial results"
+        },
+        {
+          "label": "Q3 FY26 investor presentation (12 Feb 2026)",
+          "url": "https://nsearchives.nseindia.com/corporate/ONEPOINT_12022026112943_ONEPOINTONE.pdf",
+          "locator": "Financial summary"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Q4 FY26 investor presentation (May 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aea0a63f-2710-4dce-a9c9-35b3b61d4412.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "One Point One Solutions Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c29a814b-9a2e-44b5-8638-f9fa0108dd32.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q1 FY27 investor presentation (Aug 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b64a9ca3-e3e2-4f4a-b9dd-2197ecc88ca6.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 earnings call transcript (5 Nov 2026)",
+      "url": "https://1point1-assets.b-cdn.net/Transcript%20of%20Earnings%20Conference%20Call%20for%20Q2%20FY%202026-27.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 investor presentation (Nov 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8a0b375-5f79-4627-b425-f58d52e4522f.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 earnings call transcript (29 May 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=51df281d-46c2-4ee5-9481-237f49547b80.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Netcom BCC acquisition presentation (22 Dec 2025)",
+      "url": "https://nsearchives.nseindia.com/corporate/ONEPOINT_22122025113558_ONEPOINT.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q1 FY27 earnings call transcript (13 Aug 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=46dffb0d-e021-4eb8-9014-7e6e0068f3ea.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q3 FY26 investor presentation (12 Feb 2026)",
+      "url": "https://nsearchives.nseindia.com/corporate/ONEPOINT_12022026112943_ONEPOINTONE.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "company": "PGIL",
+  "company_name": "Pearl Global Industries Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Makes woven and knit garments for global brands from 25 units in India, Bangladesh, Vietnam, Indonesia and Guatemala",
+    "about_long": "Pearl Global makes ready-to-wear garments to the designs and orders of global brands and retailers, from tops, bottoms and dresses to outerwear, sleepwear and activewear. It runs 16 in-house and 9 partnership units across India, Bangladesh, Vietnam, Indonesia and Guatemala, with Bangladesh the largest base at 59.7 mn of 100.8 mn pieces of FY26 capacity. It is paid per garment shipped on FOB contracts, and a design network of 100+ designers in 10 locations helps brands build collections. Woven garments were 73% of FY26 revenue and knits 27%. Goods landing in the US fell to about half of group revenue by H1 FY26, from 86% in FY21, as sales to Europe, the UK, Japan and Australia grew. Part of the billing runs through the Hong Kong entity, so the reported segment note follows billing entities rather than factory countries.",
+    "business_intro": "Pearl Global is a garment maker that sews clothing for global fashion brands and retailers. It does not sell its own brand: buyers place seasonal orders, Pearl Global sources fabric, makes the garments in its factories across five countries and ships them, earning a price per piece.",
+    "company_timeline": [
+      {
+        "year": 1987,
+        "title": "Commences commercial operations",
+        "detail": "A Hong Kong presence followed in 1998.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Our Journey"
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 7"
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "title": "Lists on the NSE and BSE",
+        "detail": null,
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Our Journey"
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 7"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "title": "Commences operations in Vietnam",
+        "detail": "Vietnam became the outerwear and jacket base.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Our Journey"
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 7"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Acquires Alpha Clothing in Bangladesh",
+        "detail": null,
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Our Journey"
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 7"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Acquires a unit in Guatemala",
+        "detail": "A near-shore base serving US buyers, still in stabilisation in FY26.",
+        "sources": [
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 36"
+          },
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Management Discussion & Analysis"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Commissions new Bangladesh unit and laundry",
+        "detail": "The unit adds about 7 mn pieces at optimum use, taking group capacity to about 108 mn pieces.",
+        "sources": [
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slides 7 and 13"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7c981bec-c64c-48b8-819c-e352a83bd84b.pdf",
+            "locator": null
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "24 customers are 90% of revenue",
+        "text": "In FY26, 90% of consolidated revenue came from 24 customers (23 customers in FY25). Customers added in the last five years made up 48% of FY26 revenue, up from 25% in FY23. Management says it keeps roughly half the business with its top five customers.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Note 46(d), consolidated"
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 46"
+          },
+          {
+            "label": "Q2 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4bc71fab-7c08-4c0e-bfa5-5b299f5328a2.pdf",
+            "locator": null
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Top 24 customers, FY26",
+            "value": 90,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "US share of revenue down to about half",
+        "text": "Goods landing in the US were about 50% of group revenue in H1 FY26, down from 86% in FY21, as the company pushed Europe, the UK, Japan and Australia. EU customers were 15-17% of revenue and the UK about 5% at the time of the Investor Day and the FY26 annual report.",
+        "period": "H1 FY26",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY26",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=484812b8-22b4-428c-a2ea-62cf834ce276.pdf",
+            "locator": null
+          },
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 12"
+          },
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Management Discussion & Analysis"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "US share, FY21",
+            "value": 86,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "US share (about 50%), H1 FY26",
+            "value": 50,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "100.8 mn pieces of capacity in five countries",
+        "text": "FY26 installed capacity was 100.8 mn pieces at 77% blended utilisation across 16 in-house and 9 partnership units: Bangladesh 59.7 mn, India 25.9 mn, Vietnam 7.1 mn, Indonesia 4.8 mn and Guatemala 3.3 mn. A new Bangladesh unit opened in September 2026 adds about 7 mn pieces at optimum use.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slide 44"
+          },
+          {
+            "label": "Investor presentation Q4 FY26",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f48451e-ce99-482b-ac1d-d51855442f0b.pdf",
+            "locator": null
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Bangladesh",
+            "value": 59.7,
+            "unit": "mn pieces"
+          },
+          {
+            "label": "India",
+            "value": 25.9,
+            "unit": "mn pieces"
+          },
+          {
+            "label": "Vietnam",
+            "value": 7.1,
+            "unit": "mn pieces"
+          },
+          {
+            "label": "Indonesia",
+            "value": 4.8,
+            "unit": "mn pieces"
+          },
+          {
+            "label": "Guatemala",
+            "value": 3.3,
+            "unit": "mn pieces"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "Each country makes a different product range",
+        "text": "Vietnam makes outerwear and jackets (down jackets, parkas, blazers); Indonesia women's professional wear and activewear; Guatemala polos and knits; Bangladesh woven, knit and denim garments, sleepwear and activewear; India woven and knit tops, bottoms and dresses.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Investor presentation Q4 FY26",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f48451e-ce99-482b-ac1d-d51855442f0b.pdf",
+            "locator": null
+          },
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+            "locator": "Management Discussion & Analysis"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Paid per piece on FOB contracts, with design support",
+        "text": "Sales are on FOB terms, which limit its exposure to freight swings. A network of 100+ designers in 10 global locations offers brands design co-creation, and part of the billing runs through the Hong Kong entity under a build-to-ship model.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slides 19 and 28"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=574fdeab-7e1d-4365-8ba4-702672f18ccb.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Planned: ₹675-725 Cr capex to FY30",
+        "text": "A plan, not yet capacity: the Investor Day set ₹325-350 Cr for capacity and ₹350-375 Cr for a knitting and dyeing unit in Bangladesh through FY30, beside ₹225 Cr of work in progress at September 2026. Management aims for 170-175 mn pieces by FY30.",
+        "period": "Sep 2026 plan",
+        "sources": [
+          {
+            "label": "Investor Day 2026 presentation (Sep 2026)",
+            "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+            "locator": "Slides 45 and 48"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7c981bec-c64c-48b8-819c-e352a83bd84b.pdf",
+            "locator": null
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "H1 FY27 revenue up 31.1% to ₹3,330 Cr, with growth across all locations",
+      "text": "Consolidated revenue rose 31.1% to ₹3,330 Cr in H1 FY27 and adjusted EBITDA margin reached 10.5%. About ₹98 Cr of that revenue was freight help for some customers, billed at roughly cost (₹96.5 Cr of expenses), and Q2 EBITDA carried about ₹11.5 Cr of one-off gains. Operating cash flow fell to ₹5 Cr as receivable days rose from 30 to 50.",
+      "period": "H1 FY27",
+      "sources": [
+        {
+          "label": "Q2 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7c981bec-c64c-48b8-819c-e352a83bd84b.pdf",
+          "locator": null
+        },
+        {
+          "label": "Investor presentation Q2 FY27",
+          "url": "https://www.pearlglobal.com/wp-content/uploads/2026/11/Investor-Presentation-Q2FY27.pdf",
+          "locator": null
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddbad74a-077d-442c-8a55-b6bb27e7449f.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor Day 2026 presentation (Sep 2026)",
+      "url": "https://www.pearlglobal.com/wp-content/uploads/2026/09/Investor-Day-2026-Presentation.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7c981bec-c64c-48b8-819c-e352a83bd84b.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4bc71fab-7c08-4c0e-bfa5-5b299f5328a2.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation Q2 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=484812b8-22b4-428c-a2ea-62cf834ce276.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation Q4 FY26",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f48451e-ce99-482b-ac1d-d51855442f0b.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q3 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=574fdeab-7e1d-4365-8ba4-702672f18ccb.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation Q2 FY27",
+      "url": "https://www.pearlglobal.com/wp-content/uploads/2026/11/Investor-Presentation-Q2FY27.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "company": "EIHOTEL",
+  "company_name": "EIH Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "draft_pending_user_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Owns and runs Oberoi and Trident luxury hotels in India and abroad, plus an airline-catering business.",
+    "about_long": "EIH Limited owns, leases and manages hotels under two brands: The Oberoi in the luxury segment and Trident in upper upscale. Its hotels hold 3,801 keys in India and 408 abroad, counting owned, joint-venture and managed hotels. Revenue comes from room nights, food and beverage, and other services such as spa, shop licences and management fees; rooms were 48% of FY26 consolidated revenue from operations. Managed hotels pay EIH a fee on gross operating profit plus base and sales-and-marketing fees. EIH also runs Oberoi Flight Services, an airline-catering business that earned ₹150 Cr in Q2 FY27. Demand peaks from October to March, and about half of Q4 FY26 business came from foreign guests.",
+    "business_intro": "EIH runs The Oberoi luxury hotels and Trident upper-upscale hotels, most of them in India and a handful in Egypt, Morocco, Indonesia and Mauritius. It earns money by selling room nights, meals and events at hotels it owns or leases, and by charging fees to owners of hotels it manages. A flight-catering arm, Oberoi Flight Services, supplies airline meals.",
+    "company_timeline": [
+      {
+        "year": 1934,
+        "title": "Founded: M.S. Oberoi starts Oberoi Hotels",
+        "detail": "The annual report dates the story of Oberoi Hotels & Resorts to 1934 and Rai Bahadur M.S. Oberoi.",
+        "sources": [
+          {
+            "label": "EIH Integrated Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+            "locator": "Oberoi Hotels & Resorts, Corporate Overview"
+          }
+        ]
+      },
+      {
+        "year": 1949,
+        "title": "Incorporated as the company now named EIH Limited",
+        "detail": "Year of incorporation 1949; registered office in Kolkata; shares listed on BSE and NSE.",
+        "sources": [
+          {
+            "label": "EIH Integrated Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+            "locator": "BRSR Section A, General Disclosures"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Hands Wildflower Hall, Shimla back to the state",
+        "detail": "After losing a court case, EIH handed the hotel to Himachal Pradesh on 31 March 2025 and kept running it under an operations and management contract.",
+        "sources": [
+          {
+            "label": "EIH Integrated Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+            "locator": "Notes to the consolidated financial statements"
+          },
+          {
+            "label": "EIH Q3 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33a27482-572d-4d9e-8f9e-822018bc3822.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Opens The Oberoi Rajgarh Palace, Khajuraho",
+        "detail": "A palace hotel on a long-term lease, opened in November 2025 and listed with 65 keys in the Q2 FY27 deck.",
+        "sources": [
+          {
+            "label": "EIH Q2 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e7b5f12-04a0-4aa5-95a8-454ed97d11ac.pdf",
+            "locator": null
+          },
+          {
+            "label": "EIH Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+            "locator": "Business Footprint slide"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Signs four managed hotels in one quarter",
+        "detail": "Oberoi Kabini, Oberoi Hampi, Oberoi Coorg and a hotel in Cairo were added in Q3 FY26, all under management contracts.",
+        "sources": [
+          {
+            "label": "EIH Q3 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33a27482-572d-4d9e-8f9e-822018bc3822.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Acquires hotel land near Hyderabad airport",
+        "detail": "Just under 10 acres of freehold land, bought in H1 FY27, for a planned 300-key Trident.",
+        "sources": [
+          {
+            "label": "EIH Q2 FY27 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a39d574-8128-4d83-b443-ab68a871c1c5.pdf",
+            "locator": null
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "geography",
+        "title": "Most keys are in India; 408 are abroad",
+        "text": "Of 4,209 keys at 31 Dec 2025, 3,801 were in India and 408 abroad: Oberoi hotels in Egypt, Morocco, Bali, Lombok and Mauritius, plus a Nile cruiser. Management said foreign guests were about half of Q4 FY26 business.",
+        "period": "31 Dec 2025 (keys); Q4 FY26 (guest mix)",
+        "sources": [
+          {
+            "label": "EIH Q3 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33a27482-572d-4d9e-8f9e-822018bc3822.pdf",
+            "locator": null
+          },
+          {
+            "label": "EIH Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+            "locator": "Business Footprint slide"
+          },
+          {
+            "label": "EIH Q4 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ff211b0-d9a3-449c-ba17-25b4d20f197b.pdf",
+            "locator": null
+          }
+        ],
+        "metrics": [
+          {
+            "label": "India",
+            "value": 3801,
+            "unit": "keys"
+          },
+          {
+            "label": "International",
+            "value": 408,
+            "unit": "keys"
+          }
+        ]
+      },
+      {
+        "category": "customers",
+        "title": "Direct bookings bring 45% of room revenue",
+        "text": "In Q2 FY27 direct bookings were 45% of room revenue at all domestic hotels including managed (48% a year earlier) and MICE business rose to 16% from 12%; corporate and leisure make up the rest. Guests come directly or through corporate clients, travel partners and event planners.",
+        "period": "Q2 FY27 vs Q2 FY26",
+        "sources": [
+          {
+            "label": "EIH Q2 FY27 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a39d574-8128-4d83-b443-ab68a871c1c5.pdf",
+            "locator": null
+          },
+          {
+            "label": "EIH Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+            "locator": "Room Revenue Trends slide"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Direct",
+            "value": 45,
+            "unit": "% of room revenue"
+          },
+          {
+            "label": "MICE",
+            "value": 16,
+            "unit": "% of room revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "3,338 of 4,209 keys are owned",
+        "text": "At 31 Dec 2025 EIH counted 4,209 keys: 3,338 in hotels it owns (directly, through subsidiaries, joint ventures or associates) and 871 in hotels it manages for other owners.",
+        "period": "31 Dec 2025",
+        "sources": [
+          {
+            "label": "EIH Q3 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33a27482-572d-4d9e-8f9e-822018bc3822.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Rooms were 48% of FY26 revenue",
+        "text": "FY26 consolidated revenue from operations was ₹2,939.6 Cr: rooms ₹1,410.5 Cr, food and beverage ₹1,095.6 Cr and other services ₹433.5 Cr. EIH reports a single operating segment, hotels.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "EIH Integrated Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+            "locator": "Consolidated notes: revenue from operations; operating segments"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Managed hotels pay fees on gross operating profit",
+        "text": "For hotels it manages, EIH earns a management fee on the hotel's gross operating profit, plus a base management fee and a sales and marketing fee.",
+        "period": "Q2 FY26",
+        "sources": [
+          {
+            "label": "EIH Q2 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e7b5f12-04a0-4aa5-95a8-454ed97d11ac.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "13 of 15 hotels rank 1st or 2nd in their STR comp set",
+        "text": "In Q2 FY27, 8 hotels ranked first and 5 second among the 15 that STR benchmarks. Oberoi hotels' RevPAR index (RGI) was 169 and Trident's 171 against their comp sets.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "EIH Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+            "locator": "STR competition set slides"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Airline catering: ₹150 Cr in Q2 FY27",
+        "text": "Oberoi Flight Services runs flight kitchens in Mumbai, Delhi, Chennai and Kolkata. Its revenue was ₹150 Cr in Q2 FY27, up about 20% on the year; it pays an airport levy that rises as the business grows.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "EIH Q2 FY27 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a39d574-8128-4d83-b443-ab68a871c1c5.pdf",
+            "locator": null
+          },
+          {
+            "label": "EIH Integrated Annual Report 2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+            "locator": "BRSR Section A, reporting boundary"
+          },
+          {
+            "label": "EIH Q4 FY26 results webinar transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ff211b0-d9a3-449c-ba17-25b4d20f197b.pdf",
+            "locator": null
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Pipeline: 1,099 owned and 1,893 managed keys planned",
+        "text": "A plan, not capacity: the Q2 FY27 deck lists 8 owned hotels with 1,099 keys (2027-2030) and 24 managed hotels with 1,893 keys (2027-2031). The owned list grew from 825 keys in May 2026 after the Hyderabad airport Trident was added.",
+        "period": "Q2 FY27 deck",
+        "sources": [
+          {
+            "label": "EIH Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+            "locator": "Hotels Development Pipeline slides"
+          },
+          {
+            "label": "EIH Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=31293b60-41cf-4eed-89b9-6a42cbfa2148.pdf",
+            "locator": "Hotels Development Pipeline slides"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Rates lifted Q2 FY27 even with rooms out for renovation",
+      "text": "At owned hotels, RevPAR grew 22% in Q2 FY27 on higher room rates while occupancy fell from 74% to 71% because rooms at the Mumbai hotels were being renovated. Consolidated total revenue rose 16% to ₹730 Cr and EBITDA 19% to ₹225 Cr.",
+      "period": "Q2 FY27 vs Q2 FY26",
+      "sources": [
+        {
+          "label": "EIH Q2 FY27 results webinar transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a39d574-8128-4d83-b443-ab68a871c1c5.pdf",
+          "locator": null
+        },
+        {
+          "label": "EIH Q2 FY27 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+          "locator": "Consolidated P&L slide"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "EIH Integrated Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d4d4a065-822c-463d-b9de-44bb25a2125e.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q3 FY26 results webinar transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33a27482-572d-4d9e-8f9e-822018bc3822.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q2 FY26 results webinar transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e7b5f12-04a0-4aa5-95a8-454ed97d11ac.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=896a1caa-6df5-4de1-8440-381908198761.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q2 FY27 results webinar transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7a39d574-8128-4d83-b443-ab68a871c1c5.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q4 FY26 results webinar transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1ff211b0-d9a3-449c-ba17-25b4d20f197b.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "EIH Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=31293b60-41cf-4eed-89b9-6a42cbfa2148.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}
