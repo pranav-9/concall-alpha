@@ -1,0 +1,309 @@
+{
+  "company": "KRISHNADEF",
+  "company_name": "Krishna Defence and Allied Industries Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Makes naval shipbuilding steel sections, special weld consumables and tank armour profiles, plus dairy equipment.",
+    "about_long": "Krishna Defence and Allied Industries (KDAIL) makes special-steel products for India's armed forces at Halol, Gujarat: bulb bars (steel sections that stiffen warship hulls), special-alloy welding wire and electrodes, ballast bricks for underwater platforms, and armoured steel profiles for the Army's T-90 tanks. Its customers are the six or seven shipyards that build for the Navy, plus Heavy Vehicles Factory, Chennai for the profiles; it sells against shipyard orders, short ones at a fixed price and two-to-three-year ones with a price-variation formula. Defence products were 92.5% of FY26 product sales and dairy equipment 7.5%, and almost every sale is domestic. The products were imported from Russia before KDAIL developed them with DRDO's metallurgy lab, and management says only two suppliers are approved by the Navy for bulb bars. It holds 40% of Waveoptix (defence RF electronics) and 20% of Conceptia (ship design), and since April 2026 has set up a 51% composite-doors venture with VABO and stakes in underwater-vehicle and smart-ammunition start-ups.",
+    "business_intro": "KDAIL turns special steel into parts the Navy and Army used to import: bulb bars that stiffen warship hulls, welding wire and electrodes for naval steel, ballast bricks and armoured profiles for T-90 tanks. It sells to the six or seven shipyards that build India's warships and to the Army's tank factory, against purchase orders that follow each ship programme. A small dairy-equipment line, where the company began, makes up the rest.",
+    "company_timeline": [
+      {
+        "year": 1997,
+        "title": "Founded to make dairy equipment at Kalol, Gujarat",
+        "detail": "Started by the late Ashwin N. Shah with a small investment and team; dairy equipment is still made at Kalol.",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 & H1 FY27",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+            "locator": "Our Evolution"
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "title": "Enters defence via DMRL shipbuilding steel transfer",
+        "detail": "Became a transfer-of-technology partner of DMRL, Hyderabad for shipbuilding steel sections, which the Navy had imported.",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 & H1 FY27",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+            "locator": "Our Evolution"
+          },
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Management Discussion & Analysis"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Lists on NSE Emerge, the SME platform",
+        "detail": "Converted from a private to a public limited company in December 2021 before listing.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Management Discussion & Analysis"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Commissions Halol expansion, doubling bulb-bar capacity",
+        "detail": "New fabrication and machining bays operational from April 2025 took bulb-bar capacity from 2,000-2,500 t to 4,000-4,500 t a year.",
+        "sources": [
+          {
+            "label": "Investor presentation Q4 & FY26",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21052026182911_InvestorPPT.pdf",
+            "locator": "Key Business Highlights – FY26"
+          },
+          {
+            "label": "Earnings call transcript, 22 May 2026 (FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_27052026160020_Transcript.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Lists on NSE main board after SME migration",
+        "detail": "Migrated from NSE Emerge to the Capital Market segment with effect from 30 December 2025.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Board's Report"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Incorporates 51% composite-doors venture with VABO",
+        "detail": "Krishna Vabo Defence Composites was incorporated on 2 April 2026 to make fire-resistant composite doors and hatches; first revenue is hoped for in Q4 FY27.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Board's Report"
+          },
+          {
+            "label": "Earnings call transcript, 30 Oct 2026 (H1 FY27)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "Top three customers were 60.8% of FY26 revenue",
+        "text": "Three customers each above 10% of revenue bought ₹148.9 Cr of ₹244.8 Cr in FY26. They are shipyards building Navy ships; management says the top customer changes from year to year with whichever yard wins a platform, from six or seven yards in all.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Note 41(C), major customers"
+          },
+          {
+            "label": "Earnings call transcript, 22 May 2026 (FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_27052026160020_Transcript.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Top 3 customers, FY26",
+            "value": 60.8,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Sales are almost entirely domestic",
+        "text": "Export sales were ₹3.05 lakh of ₹24,478.22 lakh gross revenue in FY26. Management says the naval steels are classified and cannot be exported; Belgian barriers and composite doors are the export products it is working on.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Note 41(C), geographical information"
+          },
+          {
+            "label": "Earnings call transcript, 22 May 2026 (FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_27052026160020_Transcript.pdf"
+          },
+          {
+            "label": "Earnings call transcript, 30 Oct 2026 (H1 FY27)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Domestic, FY26",
+            "value": 99.99,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Export, FY26",
+            "value": 0.01,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "Bulb-bar capacity 4,000-4,500 t a year after April 2025",
+        "text": "Capacity doubled from 2,000-2,500 t to 4,000-4,500 t of bulb bars in April 2025; utilisation was about 60% in H1 FY26. Management says the same plant can support ₹400-450 Cr of revenue with incremental capex.",
+        "period": "FY26 – H1 FY27",
+        "sources": [
+          {
+            "label": "Earnings call transcript, 22 May 2026 (FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_27052026160020_Transcript.pdf"
+          },
+          {
+            "label": "Earnings call transcript, 17 Nov 2025 (H1 FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21112025205444_Trancript_211125.pdf"
+          },
+          {
+            "label": "Earnings call transcript, 30 Oct 2026 (H1 FY27)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "One of two Navy-approved bulb-bar suppliers",
+        "text": "Management says only two players are approved to supply bulb bars to the Navy. In FY26 KDAIL added IRS and Bureau Veritas certification, letting it supply bulb bars for commercial shipbuilding.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Earnings call transcript, 17 Nov 2025 (H1 FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21112025205444_Trancript_211125.pdf"
+          },
+          {
+            "label": "Investor presentation Q4 & FY26",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21052026182911_InvestorPPT.pdf",
+            "locator": "Key Business Highlights"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Fixed-price short orders, price-variation long contracts",
+        "text": "Short shipyard orders deliver in six to nine months at a fixed price, with steel booked from AMNS or Steel Authority on receipt; two-to-three-year contracts carry a quarterly price-variation formula.",
+        "period": "H1 FY26",
+        "sources": [
+          {
+            "label": "Earnings call transcript, 17 Nov 2025 (H1 FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21112025205444_Trancript_211125.pdf"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Order book ₹109 Cr at 30 Sep 2026",
+        "text": "The unexecuted order book was ₹109 Cr at 30 September 2026 against ₹103.4 Cr at 31 March 2026 and about ₹196 Cr at 30 September 2025; bids already submitted stood at ₹305 Cr.",
+        "period": "30 Sep 2026",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 & H1 FY27",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+            "locator": "Financial Highlights"
+          },
+          {
+            "label": "Investor presentation Q4 & FY26",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21052026182911_InvestorPPT.pdf",
+            "locator": "Financial Highlights"
+          },
+          {
+            "label": "Earnings call transcript, 17 Nov 2025 (H1 FY26)",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21112025205444_Trancript_211125.pdf"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "Defence plant at Halol, dairy at Kalol, RF lab in Bengaluru",
+        "text": "Defence products are made at a ~1,50,000 sq ft foundry and fabrication site at Halol; dairy equipment at Kalol (~40,000 sq ft). A ~2,000 sq ft RF optics lab and a ~4,000 sq ft cable-assembly unit sit in Bengaluru; a Chennai underwater-vehicle facility is planned.",
+        "period": "30 Sep 2026",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 & H1 FY27",
+            "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+            "locator": "Infrastructure Overview"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Associates and new ventures",
+        "text": "KDAIL holds 40% of Waveoptix Defence Solution and 20% of Conceptia Software Technologies. After FY26 it took 51% of Krishna Vabo Defence Composites (2 Apr 2026), 50.01% of X-Sub Robotics (27 Apr 2026) and 46.81% of Taharabadkar Solutions (12 May 2026).",
+        "period": "FY26 – May 2026",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+            "locator": "Board's Report, item 39"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "FY26 margins jumped on doubled capacity; H1 FY27 growth slowed and cash went into receivables",
+      "text": "FY26 revenue rose 29.1% to ₹244.8 Cr and EBITDA margin to 21.3% from 16.1%, the first year on the doubled bulb-bar capacity. In H1 FY27 standalone revenue grew 14.3% to ₹132.9 Cr while EBITDA margin reached 26.6%. Sales bunched into August and September, so receivables rose to ₹88.9 Cr at 30 September 2026 from ₹34.7 Cr in March, and cash and bank balances fell to ₹10.1 Cr from ₹31.1 Cr (consolidated balance sheet).",
+      "period": "FY26 – H1 FY27",
+      "sources": [
+        {
+          "label": "Investor presentation Q4 & FY26",
+          "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21052026182911_InvestorPPT.pdf",
+          "locator": "Financial Highlights"
+        },
+        {
+          "label": "Investor presentation Q2 & H1 FY27",
+          "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+          "locator": "Half-yearly P&L and balance sheet"
+        },
+        {
+          "label": "Earnings call transcript, 30 Oct 2026 (H1 FY27)",
+          "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Investor presentation Q2 & H1 FY27",
+      "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_30102026130411_INVESTOR_PRESENTATION_SIGNED.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Annual Report FY2025-26",
+      "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation Q4 & FY26",
+      "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21052026182911_InvestorPPT.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, 22 May 2026 (FY26)",
+      "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_27052026160020_Transcript.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, 30 Oct 2026 (H1 FY27)",
+      "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_03112026144555_Intimation_con_call_transcript_30102026_signed.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, 17 Nov 2025 (H1 FY26)",
+      "url": "https://nsearchives.nseindia.com/corporate/KRISHNA_21112025205444_Trancript_211125.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

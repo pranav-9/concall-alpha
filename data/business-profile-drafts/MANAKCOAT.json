@@ -1,0 +1,289 @@
+{
+  "company": "MANAKCOAT",
+  "company_name": "Manaksia Coated Metals & Industries Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Kutch-based maker of Alu-Zinc and pre-painted steel coils and sheets, two-thirds of it sold abroad.",
+    "about_long": "Manaksia Coated Metals & Industries (MCMIL) buys cold-rolled steel coil, coats it with an aluminium-zinc alloy at its Kutch plant in Gujarat, and paints much of that output on a colour-coating line to sell pre-painted coils and sheets. Its buyers use the steel in construction, appliances, automotive and general engineering, from large European OEMs to Indian pre-engineered-building and sandwich-panel makers. Exports were 68.2% of FY26 consolidated revenue from operations (₹603 Cr of ₹884 Cr), up from 39.2% in FY25, with Europe the largest market. Pre-painted steel was 80% of FY26 tonnage sold. The company earns a conversion spread over the coil it buys: it reprices long-term customers every quarter and says it passes on 90-100% of cost swings. A small Bhopal unit does contract manufacturing of ultramarine blue powder; the annual report's 'Others' segment was 1.5% of FY26 revenue.",
+    "business_intro": "MCMIL turns bought-in cold-rolled steel coil into Alu-Zinc coated and pre-painted steel at one plant in Kutch, Gujarat, close to the Kandla and Mundra ports. It sells to OEMs and fabricators in roofing, cladding, pre-engineered buildings, appliances and HVAC, mostly in Europe, on quarterly-priced orders from long-term customers.",
+    "company_timeline": [
+      {
+        "year": 2006,
+        "title": "Commissions the Kutch coated-steel plant",
+        "detail": "A colour-coating line for value-added coated steel at Kutch, Gujarat, per the company's own timeline.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "title": "Demerged from the Manaksia Group",
+        "detail": "The demerger formed Manaksia Coated Metals & Industries Limited as an independent listed company.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      },
+      {
+        "year": 2018,
+        "title": "Starts the Continuous Galvanising Line in Kutch",
+        "detail": "Production began on the galvanising line, alongside the Zingalvo and Singham galvanised-steel brands.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Raises installed capacity on both lines",
+        "detail": "Upgrades took capacity to 1,32,000 MTPA of galvanised steel and 86,000 MTPA of pre-painted steel.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Recognised as a 3 Star Export House",
+        "detail": null,
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Commissions the Alu-Zinc coating line upgrade",
+        "detail": "The galvanising line was converted to Alu-Zinc and recommissioned at the end of December 2025 after a shutdown of about 35 days, lifting capacity to 1,80,000 MTPA.",
+        "sources": [
+          {
+            "label": "Q4 FY26 earnings call transcript (7 May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a87fd5-cb64-4927-b5cc-ee3728a1a756.pdf"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript (4 Feb 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c88d3aab-6985-428a-9206-97312a21c06e.pdf"
+          },
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Journey, pp. 6-7"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "No export customer above 10% of export sales",
+        "text": "Management put active export customers at roughly 40 to 50 a year, with no single customer above 10% of export sales. It sells direct to large OEMs in Europe, with no distributors, and most business is repeat orders from long-term customers who have signed MoUs with the company. On the Q2 FY27 call an analyst read the QIP document as showing 60% of sales from the top 10 customers; management did not give its own figure.",
+        "period": "FY25-FY26 (Q2 FY26 call); Q2 FY27 call",
+        "sources": [
+          {
+            "label": "Q2 FY26 earnings call transcript (30 Oct 2025)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9d11ea74-d296-49d4-94cd-0363a89707d1.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Exports rose from 39% to 68% of revenue in one year",
+        "text": "Overseas customers bought ₹603 Cr of FY26 revenue from operations against ₹306 Cr in FY25 (consolidated segment note), and exports were 71.25% of revenue in Q2 FY27. Europe takes the dominant share; the annual report counts more than 22 export countries across Europe, Africa and the Middle East, and four new markets (Latvia, Brazil, Jamaica, Somalia) were added in Q1 FY27. Management expects the domestic share to rise once new capacity runs.",
+        "period": "FY25, FY26, Q2 FY27",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Note 41, Segment Reporting"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript (7 May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a87fd5-cb64-4927-b5cc-ee3728a1a756.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf"
+          },
+          {
+            "label": "Q1 FY27 earnings call transcript (15 Jul 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=14793c03-9c17-42dc-8d69-42f8c7cceeba.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Exports, FY25",
+            "value": 39.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Exports, FY26",
+            "value": 68.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Exports, Q2 FY27",
+            "value": 71.25,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "One coating plant at Kutch, 40-50 km from Kandla and Mundra",
+        "text": "The Kutch plant holds a pre-painted steel line of 86,000 MTPA and an Alu-Zinc (former galvanising) line of 1,80,000 MTPA as of 31 March 2026. Management cites its 40-50 km distance to Kandla and Mundra ports as one of the lowest freight costs per ton in the industry. A separate Bhopal plant runs a contract-manufacturing arrangement for ultramarine blue powder.",
+        "period": "31 March 2026; Q2 FY27 call",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+            "locator": "Our Manufacturing Plants"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Alu-Zinc line capacity",
+            "value": 180000,
+            "unit": "MTPA"
+          },
+          {
+            "label": "Pre-painted line capacity",
+            "value": 86000,
+            "unit": "MTPA"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Quarterly repricing on a 3-5 month order book",
+        "text": "Long-term customers are priced every quarter in both export and domestic markets, and management says it passes through 90-100% of cost swings. The order book stood at ₹525 Cr in November 2026, of which ₹420 Cr was export orders for the next 5 months; management says the book stays at 3-5 months. Pre-painted steel was 69.19% and Alu-Zinc 26.48% of Q2 FY27 sales. The main raw material today is cold-rolled coil (CRC).",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=367d3924-e244-41a9-b4b1-3d39ac6f78c2.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Pre-painted steel, Q2 FY27",
+            "value": 69.19,
+            "unit": "% of sales"
+          },
+          {
+            "label": "Alu-Zinc steel, Q2 FY27",
+            "value": 26.48,
+            "unit": "% of sales"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Second colour-coating line due Q3 FY27, cold rolling mill planned",
+        "text": "Planned, not yet operating: a second colour-coating line adding 1,50,000 MTPA (pre-painted capacity 86,000 to 2,36,000 MTPA; estimated capex ₹65 Cr) was targeted for July 2026 and is now targeted within Q3 FY27. Phase 2 is a second Alu-Zinc line (estimated ₹150 Cr) and a cold rolling mill complex (estimated ₹200 Cr) that the deck dates to FY28; on the Q2 FY27 call management put the mill about 15 months after Phase 1, which points past FY28.",
+        "period": "Plans as of Q2 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=367d3924-e244-41a9-b4b1-3d39ac6f78c2.pdf"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript (7 May 2026)",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a87fd5-cb64-4927-b5cc-ee3728a1a756.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Exports and Alu-Zinc reshaped the mix in FY26",
+      "text": "Exports rose to 68.2% of FY26 revenue from 39.2% in FY25, and pre-painted steel rose to 80% of tonnage sold from 74%. In December 2025 the company converted its entire galvanising line to Alu-Zinc coating, lifting that line to 1,80,000 MTPA, after a planned shutdown of about 35 days that cut Q3 FY26 sales.",
+      "period": "FY26",
+      "sources": [
+        {
+          "label": "Annual Report FY2025-26",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+          "locator": "Note 41, Segment Reporting"
+        },
+        {
+          "label": "Q4 FY26 earnings call transcript (7 May 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a87fd5-cb64-4927-b5cc-ee3728a1a756.pdf"
+        },
+        {
+          "label": "Q3 FY26 earnings call transcript (4 Feb 2026)",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c88d3aab-6985-428a-9206-97312a21c06e.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3e1855ce-f42b-402f-9c1c-c6060517efc4.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 earnings call transcript (7 May 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a87fd5-cb64-4927-b5cc-ee3728a1a756.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q3 FY26 earnings call transcript (4 Feb 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c88d3aab-6985-428a-9206-97312a21c06e.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY26 earnings call transcript (30 Oct 2025)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9d11ea74-d296-49d4-94cd-0363a89707d1.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 earnings call transcript (2 Nov 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=501f89a9-3548-4c1e-8bf5-9a7ead7b4cd7.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q1 FY27 earnings call transcript (15 Jul 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=14793c03-9c17-42dc-8d69-42f8c7cceeba.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=367d3924-e244-41a9-b4b1-3d39ac6f78c2.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}
