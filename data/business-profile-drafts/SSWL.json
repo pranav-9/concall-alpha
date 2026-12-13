@@ -1,0 +1,304 @@
+{
+ "company": "SSWL",
+ "company_name": "Steel Strips Wheels Limited",
+ "prepared_on": "2026-10-26",
+ "review_status": "draft",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-10-23",
+ "about_company": {
+  "about_short": "Automotive wheel maker: steel and alloy wheels plus aluminium knuckles, sold mainly to vehicle makers.",
+  "business_intro": "Steel Strips Wheels makes wheels for vehicle makers: steel wheels for cars, trucks, tractors, off-road machines and two- and three-wheelers, aluminium alloy wheels for passenger cars, and, since late 2024, aluminium steering knuckles. It earns its revenue by selling these parts to manufacturers in India and abroad, with metal costs passed on to customers through quarterly price resets.",
+  "about_long": "Steel Strips Wheels Limited (SSWL) designs and makes automotive wheels: steel wheels for passenger vehicles, trucks, tractors, off-road machines and two- and three-wheelers, aluminium alloy wheels for passenger vehicles, and, since late 2024, aluminium steering knuckles. It sells mainly to vehicle makers in India and abroad; exports were about 9% of revenue in FY26 and H1 FY27, down from 14.6% in FY24. Steel wheels were ~56% of H1 FY27 revenue, alloy wheels ~42% and knuckles ~2%. It has about 26 Mn wheels a year of capacity across five wheel plants, plus a hot-rolling mill at Saraikela (Jharkhand) that backward-integrates steel-wheel production. AMW Autocomponent at Bhuj, acquired through insolvency in January 2024, is being built out for alloy wheels and knuckles, and in October 2026 the board approved a ~₹1,400 Cr greenfield plant in Maharashtra, subject to clearances.",
+  "company_timeline": [
+   {
+    "year": 1991,
+    "title": "Starts first steel-wheel production at Dappar, Punjab",
+    "detail": "The company was incorporated on 28 February 1985; its first commercial steel-wheel production began at the Dappar plant in 1991.",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Our Journey"
+     },
+     {
+      "label": "Annual report FY2025-26",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31252_SSWL_2025_2026_A_4761769_03092026171458.pdf"
+     }
+    ]
+   },
+   {
+    "year": 2007,
+    "title": "Begins export production with car wheels for PSA",
+    "detail": "Commercial production for export markets began with passenger-car wheels for PSA Peugeot Citroen, France; HCV wheels started the same year.",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Our Journey"
+     }
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "Commissions the Mehsana alloy wheel plant",
+    "detail": "Passenger-car alloy wheels started at Mehsana with 1.5 Mn wheels of capacity; a hot-rolling mill at Saraikela, Jharkhand began the same year to backward-integrate steel-wheel production.",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Our Journey"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Acquires AMW Autocomponent at Bhuj through insolvency",
+    "detail": "NCLT Ahmedabad approved the resolution plan on 12 Oct 2023; AMW became a wholly owned subsidiary on 9 Jan 2024. Its Bhuj site is being built out for alloy wheels and knuckles.",
+    "sources": [
+     {
+      "label": "Annual report FY2023-24",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_25889_SSWL_2023_2024_0509202419913.pdf"
+     },
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Our Journey"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Launches aluminium knuckles for two OEMs",
+    "detail": "Commercial sales began in the October-December 2024 quarter with 2.5 lakh units a year of capacity, for two vehicle makers; FY25 sales were ~47k knuckles worth ₹11.43 Cr.",
+    "sources": [
+     {
+      "label": "Q3 FY25 earnings call transcript (Jan 2025)",
+      "url": "https://sswlindia.com/wp-content/themes/sswl/assets/docs/transcripts_conference_call_analysts_institutional_investors_20-01-2025.pdf"
+     },
+     {
+      "label": "Q4 FY25 investor presentation (May 2025)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97f7720c-481b-4ffc-b174-e87703eeb89f.pdf",
+      "locator": "Aluminium Knuckles"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Expands alloy capacity to 5 Mn wheels",
+    "detail": "Mehsana alloy capacity, raised to 3 Mn wheels in 2021, reached 5 Mn wheels, and knuckle capacity reached 5 lakh units.",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Our Journey"
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "category": "customers",
+    "title": "Supplies most Indian vehicle makers; no revenue concentration given",
+    "text": "The company does not disclose what share of revenue its largest customers take. It reports its share of each vehicle maker's steel-wheel buying instead: in passenger vehicles Maruti Suzuki 32%, Hyundai 22%, Mahindra 56%, Honda 86%, MG Motors 100% and Kia 23%; in trucks Ashok Leyland 65% and Tata Motors 60%. These are shares of each customer's requirement, not of SSWL's revenue.",
+    "period": "Oct 2026 (Q2 FY27 deck)",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Steel Wheels: key customers"
+     }
+    ]
+   },
+   {
+    "category": "geography",
+    "title": "Exports were 8.8% of revenue in FY26, down from 14.6% in FY24",
+    "text": "Export revenue was ₹293.5 Cr in FY23, ₹634.1 Cr in FY24, ₹561.2 Cr in FY25 and ₹453.5 Cr in FY26, against revenue from operations of ₹4,040.5 Cr, ₹4,357.1 Cr, ₹4,429.0 Cr and ₹5,182.8 Cr. Management put the FY26 drop of about ₹108 Cr down to US tariffs. Exports were ₹314 Cr in H1 FY27, up 16%, about 9.1% of H1 revenue of ₹3,439.7 Cr.",
+    "period": "FY23-H1 FY27",
+    "sources": [
+     {
+      "label": "Annual report FY2023-24",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_25889_SSWL_2023_2024_0509202419913.pdf",
+      "locator": "Note 30, revenue by geography"
+     },
+     {
+      "label": "Annual report FY2025-26",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31252_SSWL_2025_2026_A_4761769_03092026171458.pdf",
+      "locator": "Note 30, revenue by geography"
+     },
+     {
+      "label": "Q4 FY26 earnings call transcript (May 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7879b633-b65e-4aa7-8041-43e063e78703.pdf"
+     },
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Export Profile"
+     }
+    ],
+    "metrics": [
+     {
+      "label": "Exports, FY23",
+      "value": 7.3,
+      "unit": "% of revenue"
+     },
+     {
+      "label": "Exports, FY24",
+      "value": 14.6,
+      "unit": "% of revenue"
+     },
+     {
+      "label": "Exports, FY25",
+      "value": 12.7,
+      "unit": "% of revenue"
+     },
+     {
+      "label": "Exports, FY26",
+      "value": 8.8,
+      "unit": "% of revenue"
+     },
+     {
+      "label": "Exports, H1 FY27",
+      "value": 9.1,
+      "unit": "% of revenue"
+     }
+    ]
+   },
+   {
+    "category": "footprint",
+    "title": "About 26 Mn wheels a year of capacity across five wheel plants",
+    "text": "Operational capacity is 21 Mn steel wheels, 5.0 Mn alloy wheels and 0.5 Mn aluminium knuckles a year (Oct 2026). Steel wheels are made at Dappar (Punjab), Chennai and Jamshedpur, alloy wheels and knuckles at Mehsana (Gujarat), and a Saraikela (Jharkhand) unit processes truck wheels and backward-integrates steel. Steel-wheel utilisation was 85% in H1 FY27; the company employs 7,500+ people.",
+    "period": "Oct 2026",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Company Overview; Product Capacities & Utilization"
+     }
+    ]
+   },
+   {
+    "category": "business_model",
+    "title": "Steel wheels earn less per wheel than alloy",
+    "text": "Management says steel wheels are 'really not giving us that much margin', and confirmed that in the domestic car business an alloy wheel earns about twice the EBITDA of a steel wheel (Jan 2026). Raw material is passed through: metal-linked prices reset every three months, so margin percentages move with metal prices and management tracks EBITDA per wheel instead.",
+    "period": "Jan 2026",
+    "sources": [
+     {
+      "label": "Q3 FY26 earnings call transcript (Jan 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aedd4264-db69-4743-87fe-0dfc9a6b8c0b.pdf"
+     }
+    ]
+   },
+   {
+    "category": "business_model",
+    "title": "Leads Indian truck steel wheels with a 53% share",
+    "text": "The company puts its domestic steel-wheel market share at 33% in passenger vehicles, 53% in medium and heavy trucks, 45% in tractors, 32% in off-road and 30% in two- and three-wheelers (Oct 2026). In alloy wheels management put its industry share at about 34-35%, level with Minda, with four or five other makers holding the remaining ~30% (Jan 2025).",
+    "period": "Jan 2025-Oct 2026",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Steel Wheels: domestic market share"
+     },
+     {
+      "label": "Q3 FY25 earnings call transcript (Jan 2025)",
+      "url": "https://sswlindia.com/wp-content/themes/sswl/assets/docs/transcripts_conference_call_analysts_institutional_investors_20-01-2025.pdf"
+     }
+    ]
+   },
+   {
+    "category": "business_model",
+    "title": "Tata Steel and Nippon Steel hold strategic stakes",
+    "text": "Tata Steel holds 6.9% and Nippon Steel 5.4% of the company (30 Sep 2026) under strategic alliances signed in January 2008 and December 2010, which help on steel supply and grade development. AMW Autocomponent is a wholly owned subsidiary and Clean Max Astria (26%) an associate. The annual report treats the company as a single operating segment.",
+    "period": "FY26-Sep 2026",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Strategic Partnerships"
+     },
+     {
+      "label": "Annual report FY2025-26",
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31252_SSWL_2025_2026_A_4761769_03092026171458.pdf"
+     }
+    ]
+   },
+   {
+    "category": "expansion",
+    "title": "Board approves a ~₹1,400 Cr greenfield plant",
+    "text": "In October 2026 the board approved a greenfield plant at Chhatrapati Sambhajinagar (Aurangabad), Maharashtra, for alloy wheels, steel wheels for cars and off-road vehicles, and a hot-stamping line, at an estimated ~₹1,400 Cr over 60 months, subject to clearances. Separately the Bhuj (AMW) site is adding 1.2 Mn alloy wheels and 0.6 Mn knuckles, with alloy capacity planned at ~6.2 Mn for FY27. These are plans, not yet built.",
+    "period": "Oct 2026",
+    "sources": [
+     {
+      "label": "Q2 FY27 investor presentation (Oct 2026)",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+      "locator": "Q2 FY27 Financial Performance; State-of-the-Art Facilities"
+     }
+    ]
+   }
+  ],
+  "what_changed": {
+   "headline": "Alloy wheels rose from 28% of revenue in FY24 to 42% in H1 FY27",
+   "text": "Alloy wheel revenue grew from ₹1,226 Cr in FY24 to ₹1,865.8 Cr in FY26 and was ₹1,439 Cr in H1 FY27 alone, while steel wheels slipped from 72% of revenue to 56%. Aluminium knuckles, launched in late 2024, reached ₹74 Cr (~2%) in H1 FY27. H1 FY27 revenue includes ~₹183 Cr of supplementary sales from raw-material price revisions that the company does not split by product.",
+   "period": "FY24-H1 FY27",
+   "sources": [
+    {
+     "label": "Q4 FY24 investor presentation (May 2024)",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=62dacf21-119c-482a-86a0-c378fb293e01.pdf",
+     "locator": "Our Products"
+    },
+    {
+     "label": "Q4 FY26 investor presentation (May 2026)",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4619fc42-b5ee-45c7-934d-9a6fac95c27a.pdf",
+     "locator": "Our Products"
+    },
+    {
+     "label": "Q2 FY27 investor presentation (Oct 2026)",
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf",
+     "locator": "Our Products"
+    }
+   ]
+  }
+ },
+ "about_sources": [
+  {
+   "label": "source",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_25889_SSWL_2023_2024_0509202419913.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_31252_SSWL_2025_2026_A_4761769_03092026171458.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://sswlindia.com/wp-content/themes/sswl/assets/docs/transcripts_conference_call_analysts_institutional_investors_20-01-2025.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4619fc42-b5ee-45c7-934d-9a6fac95c27a.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=62dacf21-119c-482a-86a0-c378fb293e01.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7879b633-b65e-4aa7-8041-43e063e78703.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97f7720c-481b-4ffc-b174-e87703eeb89f.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9bf30c27-52ea-41da-b70a-85c963f76081.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aedd4264-db69-4743-87fe-0dfc9a6b8c0b.pdf"
+  },
+  {
+   "label": "source",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c4c6e629-49cc-41b5-abf5-751c4d155ded.pdf"
+  }
+ ]
+}

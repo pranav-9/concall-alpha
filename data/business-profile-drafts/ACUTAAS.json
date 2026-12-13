@@ -1,0 +1,427 @@
+{
+  "company": "ACUTAAS",
+  "company_name": "Acutaas Chemicals Limited",
+  "prepared_on": "2026-11-12",
+  "review_status": "draft",
+  "source_period": "FY26 annual report; Q2 FY27 results and earnings call",
+  "latest_source_date": "2026-11-02",
+  "about_company": {
+    "about_long": "Acutaas Chemicals, formerly Ami Organics, operates across two practical business verticals used in management disclosures: Advanced Pharmaceutical Intermediates and Specialty Chemicals. The pharma side serves innovator and generic pharma customers and is increasingly benefiting from CDMO/CMO work, while Specialty Chemicals is mostly commodity chemicals along with smaller battery and semiconductor chemistries. The semiconductor business sits in Baba Fine Chemicals (55% owned) and Indichem in South Korea (75% owned; its Gongju plant was inaugurated in August 2026 and was under trial runs at 30 September 2026), and the battery-chemicals subsidiary has been 90% owned since May 2026. From FY27 the company is phasing out its commodity chemicals and replacing them with newer products. Even though statutory reporting is effectively single-segment, the two-vertical management view is the most decision-useful way to understand the business snapshot.",
+    "about_short": "An R&D-led specialty chemicals company whose business is still primarily a pharma-intermediates engine, with smaller but strategic specialty-chemicals optionality in batteries and semiconductors.",
+    "what_changed": {
+      "text": "Pharma intermediates revenue was Rs 5,678 Mn of Rs 7,175 Mn in FY24 (79.1%) and Rs 11,741 Mn of Rs 13,394 Mn in FY26 (87.7%), both consolidated. The company attributes FY26 growth to a strong CDMO ramp-up alongside a steady non-CDMO business, and says improved CDMO contribution and cost efficiencies drove the EBITDA margin from 23.0% in FY25 to 35.9% in FY26. Specialty revenue grew more slowly, from Rs 1,497 Mn to Rs 1,652 Mn.",
+      "period": "FY24 to FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+          "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+          "locator": "Slide 15"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a64b98a0-07ec-40de-b2b3-1951a5268396.pdf",
+          "label": "Q4 FY26 earnings presentation (30 Apr 2026)",
+          "locator": "Slide 4"
+        }
+      ],
+      "headline": "Pharma intermediates rose from 79% of revenue in FY24 to 88% in FY26 as CDMO work scaled"
+    },
+    "business_facts": [
+      {
+        "text": "Of FY26 consolidated revenue from operations of Rs 13,394 Mn, pharmaceutical intermediates were 87.7%, commodity chemicals 11.2% and semiconductor chemicals 1.2%; battery chemicals had no commercial revenue. In rupees: pharma Rs 11,741 Mn, commodity Rs 1,495 Mn, semiconductor Rs 157 Mn.",
+        "title": "Pharma intermediates are almost nine-tenths of revenue",
+        "period": "FY26 (year to 31 Mar 2026)",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Pharma intermediates",
+            "value": 87.7
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Commodity chemicals",
+            "value": 11.2
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Semiconductor chemicals",
+            "value": 1.2
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 3, 5-8"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a64b98a0-07ec-40de-b2b3-1951a5268396.pdf",
+            "label": "Q4 FY26 earnings presentation (30 Apr 2026)",
+            "locator": "Slide 4"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "The pharma business has two models: intermediates whose process IP belongs to Acutaas, sold to generic and innovator customers, and CDMO work where the IP is shared with or belongs to the innovator. The company says CDMO drove FY26 growth but does not disclose a CDMO versus non-CDMO revenue split. Management said in October 2026 that all CDMO work is for originators and that the core (non-CDMO) pharma business grew more than 25% year on year in Q2 FY27.",
+        "title": "Own-IP intermediates and innovator CDMO work, not split out",
+        "period": "FY26; Q1-Q2 FY27 calls",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slide 5"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a64b98a0-07ec-40de-b2b3-1951a5268396.pdf",
+            "label": "Q4 FY26 earnings presentation (30 Apr 2026)",
+            "locator": "Slide 4"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ec819ec-0f78-49c7-941a-0dbf3e72979e.pdf",
+            "label": "Q2 FY27 earnings call (27 Oct 2026)"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Exports were about 77% of FY26 total revenue and the domestic business 23%, per the annual report. On consolidated sales of products, Rs 1,02,134 lakh of Rs 1,32,897 lakh was sold outside India in FY26 (about 76.9%). The pharma business serves customers in 25+ countries.",
+        "title": "About 77% of revenue comes from exports",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Exports, FY26",
+            "value": 77
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Domestic, FY26",
+            "value": 23
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+            "label": "FY26 annual report",
+            "locator": "Directors' report; note on geographies"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slide 5"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Top 10 customers were 57% of FY24 revenue in the FY24 annual report (top 5 46%, top 3 39%), against 58% in FY23; a later deck, for Q1 FY25, put FY24 at 56.8%. The company has not published the figure for any later year. Since inception it has made 610+ products for about 600 customers in about 55 countries. The pharma business has served 160+ customers, and about 95% of its products go into chronic therapies. The company says it holds a 50-90% global market share in its key intermediates; that is its own claim.",
+        "title": "Top 10 customers were about 57% of FY24 revenue",
+        "period": "FY23-FY24; customer counts as of 31 Mar 2026",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Top 10 customers, FY23",
+            "value": 58.0
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Top 10 customers, FY24",
+            "value": 57.0
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c7f86d8-3ef3-4550-aaff-df9fdc171b44.pdf",
+            "label": "FY24 annual report",
+            "locator": "Corporate overview, top customers chart"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ce93d03e-1487-46bd-b7f0-c72b40643311.pdf",
+            "label": "Q1 FY24 investor presentation (Aug 2023)",
+            "locator": "Slide 9 (key metrics)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7e221215-7ed8-461c-813e-7fbc90551879.pdf",
+            "label": "Q1 FY25 investor presentation (Aug 2024)",
+            "locator": "Slide 9 (key metrics)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 3, 5"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "Installed capacity at 31 March 2026 was about 1,100 KL: pharma 586 KL (Sachin 144 KL and Ankleshwar 442 KL) and specialty 514 KL (mainly Jhagadia, 512 KL). The Jhagadia battery plant adds 2,000 MTPA each of VC and FEC from Phase 1. The South Korea semiconductor plant (Indichem, Gongju) was inaugurated on 28 August 2026 and was under trial runs at 30 September 2026. In July 2026 management said Sachin is at its capacity limit. Ankleshwar, with Rs 330 crore invested, ran at 30% utilisation in Q2 FY27 (23% in Q1 FY27); management expects no more than about 40% by March 2027 and the plant largely full by FY28.",
+        "title": "About 1,100 KL of installed capacity at five plants",
+        "period": "31 Mar 2026; Q1-Q2 FY27 calls; Korea plant 30 Sep 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 4, 9"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f446bef-633c-464d-afae-d4ded763582a.pdf",
+            "label": "Q2 FY27 financial results (27 Oct 2026)",
+            "locator": "Notes to consolidated results, note 4"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ec819ec-0f78-49c7-941a-0dbf3e72979e.pdf",
+            "label": "Q2 FY27 earnings call (27 Oct 2026)"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The R&D team numbers 130+, including 30+ PhDs, out of 1,000+ employees. Its plants hold approvals such as USFDA inspections at Sachin and Japan PMDA GMP at the Sachin and Ankleshwar units.",
+        "title": "R&D team of 130+, including 30+ PhDs",
+        "period": "Data as of 31 Mar 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 4, 11, 12"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "Baba Fine Chemicals is a partnership in which the company holds 55%. Indichem Inc., the South Korean semiconductor-chemicals venture with J & Materials, is 75% owned through a wholly owned subsidiary, which has invested KRW 30 billion (about Rs 200 crore) in it, Rs 190 crore of it in FY26; its Gongju plant was inaugurated on 28 August 2026 and was under trial runs at 30 September 2026. The battery-chemicals subsidiary (ACEPL) was 100% owned until 19 May 2026, when a share issue to a business partner cut the holding to 90%.",
+        "title": "Semiconductor and battery units are part-owned",
+        "period": "FY26; ownership May 2026; Korea plant at 30 Sep 2026",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+            "label": "FY26 annual report",
+            "locator": "Directors' report; notice, items 8-9"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ece102cb-b471-400c-949b-4a85748eb1a1.pdf",
+            "label": "Q4 FY26 earnings call (30 Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f446bef-633c-464d-afae-d4ded763582a.pdf",
+            "label": "Q2 FY27 financial results (27 Oct 2026)",
+            "locator": "Notes to consolidated results, note 4"
+          }
+        ],
+        "category": "expansion"
+      },
+      {
+        "text": "From FY27 the company is replacing its commodity chemicals (parabens and methyl salicylate) with newer, higher-margin products. In October 2026 it said the run-down would take about 1 to 1.5 years, longer for methyl salicylate, and tied the replacement to a newly announced bulk electronic-grade chemicals project: about Rs 1,000 Mn of capex for it is planned in H2 FY27 and production should start in H1 FY29. Specialty revenue fell 10.6% year on year in Q1 FY27 and 20.0% in Q2 FY27 (Rs 349 Mn against Rs 436 Mn) as commodity sales were run down and Baba Fine Chemicals' shipments paused after its US customer was acquired; supplies have since resumed.",
+        "title": "Commodity chemicals are being phased out from FY27",
+        "period": "FY27 (H1 to 30 Sep 2026; Q2 call 27 Oct 2026)",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ece102cb-b471-400c-949b-4a85748eb1a1.pdf",
+            "label": "Q4 FY26 earnings call (30 Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85aa424f-711e-4dba-90c3-52c337db279c.pdf",
+            "label": "Q2 FY27 earnings presentation (27 Oct 2026)",
+            "locator": "Slide 3"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ec819ec-0f78-49c7-941a-0dbf3e72979e.pdf",
+            "label": "Q2 FY27 earnings call (27 Oct 2026)"
+          }
+        ],
+        "category": "business_model"
+      }
+    ],
+    "business_intro": "Acutaas makes advanced pharmaceutical intermediates, the chemical building blocks used to make active drug ingredients, for generic drug makers and, under contract (CDMO), for innovator companies; this pharma business was 87.7% of FY26 revenue. The rest is specialty chemicals: mainly commodity parabens and methyl salicylate that are being phased out, photoresist chemicals for chipmakers through Baba Fine Chemicals, and battery electrolyte additives whose first quarter of commercial revenue was Q2 FY27. It earns its revenue by selling these products, mostly to customers outside India.",
+    "company_timeline": [
+      {
+        "year": 2004,
+        "title": "Starts as a partnership firm, Ami Organics",
+        "detail": "The business began as a partnership firm and was later converted into a private limited company; it listed on NSE and BSE as Ami Organics on 14 September 2021, after its IPO, and was renamed Acutaas Chemicals in May 2025.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/747620c2-48be-43f8-8669-8b57bff19c17.pdf",
+            "label": "Corporate presentation (May 2024, Q4 FY24)",
+            "locator": "Timeline slide (2004)"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+            "label": "FY26 annual report",
+            "locator": "Milestones page"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/bac2eb1b-c4a4-496a-8ed9-e937426750d3.pdf",
+            "label": "FY25 annual report",
+            "locator": "General shareholder information"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slide 4"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Buys the Ankleshwar and Jhagadia units of Gujarat Organics",
+        "detail": "The acquisition completed in March 2021 and added specialty chemicals to the product portfolio; the Jhagadia unit now makes the commodity lines (parabens, methyl salicylate). The Ankleshwar site was later rebuilt as a pharma-intermediates plant.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ce93d03e-1487-46bd-b7f0-c72b40643311.pdf",
+            "label": "Q1 FY24 investor presentation (Aug 2023)",
+            "locator": "Key metrics slide, footnote"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c7f86d8-3ef3-4550-aaff-df9fdc171b44.pdf",
+            "label": "FY24 annual report",
+            "locator": "Business segments pages"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 4, 8, 10"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Acquires 55% of Baba Fine Chemicals",
+        "detail": "The stake in Baba Fine Chemicals (BFC), a partnership firm making photoresist chemicals for the semiconductor industry, took effect from 1 April 2023 and brought the company into semiconductor chemicals.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c7f86d8-3ef3-4550-aaff-df9fdc171b44.pdf",
+            "label": "FY24 annual report",
+            "locator": "Directors' report, key business highlights"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Inaugurates the new Ankleshwar pharma-intermediates plant",
+        "detail": "Inaugurated in December 2023 with 442 KL of installed capacity; with the Sachin plant it makes up the 586 KL pharma footprint at 31 March 2026.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slide 9"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Inaugurates Phase 1 of the Jhagadia battery-chemicals plant",
+        "detail": "Phase 1, for vinylene carbonate and fluoroethylene carbonate at 2,000 MTPA each, was inaugurated on 19 January 2026. Battery chemicals earned no commercial revenue in FY26. Management said in July 2026 that commercial supply had started; on the October 2026 call it called Q2 FY27 the first quarter of commercial revenue and said a third product's first commercial shipments had gone out.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+            "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)",
+            "locator": "Slides 3, 9"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ece102cb-b471-400c-949b-4a85748eb1a1.pdf",
+            "label": "Q4 FY26 earnings call (30 Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ec819ec-0f78-49c7-941a-0dbf3e72979e.pdf",
+            "label": "Q2 FY27 earnings call (27 Oct 2026)"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Inaugurates the Gongju, South Korea semiconductor plant",
+        "detail": "Indichem Inc., 75% held through Acutaas Advance Material, inaugurated the plant on 28 August 2026; Acutaas Advance Material has invested KRW 30 billion (about Rs 200 crore) in it. The plant was under trial runs at 30 September 2026, and in July 2026 management said revenue may start from FY28.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f446bef-633c-464d-afae-d4ded763582a.pdf",
+            "label": "Q2 FY27 financial results (27 Oct 2026)",
+            "locator": "Notes to consolidated results, note 4"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85aa424f-711e-4dba-90c3-52c337db279c.pdf",
+            "label": "Q2 FY27 earnings presentation (27 Oct 2026)",
+            "locator": "Slide 2"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+            "label": "Q1 FY27 earnings call (24 Jul 2026)"
+          }
+        ]
+      }
+    ]
+  },
+  "about_sources": [
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f01fe607-5d15-45c1-a630-ad9b4ef4809b.pdf",
+      "label": "Corporate presentation (16 May 2026, data as of 31 Mar 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a64b98a0-07ec-40de-b2b3-1951a5268396.pdf",
+      "label": "Q4 FY26 earnings presentation (30 Apr 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fe97c4c1-571f-4e47-bc3c-0980da36d7bb.pdf",
+      "label": "Q1 FY27 earnings call (24 Jul 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ece102cb-b471-400c-949b-4a85748eb1a1.pdf",
+      "label": "Q4 FY26 earnings call (30 Apr 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/747620c2-48be-43f8-8669-8b57bff19c17.pdf",
+      "label": "Corporate presentation (May 2024, Q4 FY24)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ce93d03e-1487-46bd-b7f0-c72b40643311.pdf",
+      "label": "Q1 FY24 investor presentation (Aug 2023)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6c7f86d8-3ef3-4550-aaff-df9fdc171b44.pdf",
+      "label": "FY24 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/bac2eb1b-c4a4-496a-8ed9-e937426750d3.pdf",
+      "label": "FY25 annual report"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+      "label": "FY26 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f446bef-633c-464d-afae-d4ded763582a.pdf",
+      "label": "Q2 FY27 financial results (27 Oct 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85aa424f-711e-4dba-90c3-52c337db279c.pdf",
+      "label": "Q2 FY27 earnings presentation (27 Oct 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7e221215-7ed8-461c-813e-7fbc90551879.pdf",
+      "label": "Q1 FY25 investor presentation (Aug 2024)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ec819ec-0f78-49c7-941a-0dbf3e72979e.pdf",
+      "label": "Q2 FY27 earnings call (27 Oct 2026)"
+    }
+  ]
+}

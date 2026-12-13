@@ -1,0 +1,347 @@
+{
+ "company": "SAMHI",
+ "company_name": "SAMHI Hotels Limited",
+ "prepared_on": "2026-11-13",
+ "review_status": "pending_user_review",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-11-12",
+ "about_company": {
+  "about_short": "Owns business hotels in Indian office hubs, run under Marriott, IHG and Hyatt brands, plus a leisure fee platform.",
+  "about_long": "SAMHI Hotels owns hotels in India's busiest office markets and has global brands run them, mostly Marriott, with IHG and Hyatt. In September 2026 it had 31 operating hotels with 4,899 rooms, split into Upper Upscale & Upscale, Upper Mid-scale and Mid-scale, which earned ₹5,270mn, ₹5,235mn and ₹1,994mn of revenue in FY26. Its way of growing is to buy hotels below what they would cost to build, then renovate, rebrand and run them in city clusters. Seven more hotels with 1,669 rooms are under development. In April 2026 it took control of RARE India (55% held of the 70% agreed), which earns fees from about 70 resorts and heritage hotels it does not own. GIC holds 35% of four of its hotels, so part of the group's profit belongs to that minority partner.",
+  "business_intro": "SAMHI buys and builds hotels in India's main business districts, renovates them and signs global brands, mostly Marriott, plus IHG and Hyatt, to run them. It earns from rooms, food and events at hotels it owns; 79% of FY25 income came from domestic guests. Since April 2026 it also earns fees through RARE India, a leisure platform of partner-owned resorts.",
+  "company_timeline": [
+   {
+    "year": 2010,
+    "title": "Incorporated as SAMHI Hotels",
+    "detail": "The company was incorporated on 28 December 2010.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c36102be-d059-44fc-a4c5-5e7e0a71e650.pdf",
+      "label": "SAMHI annual report FY2023-24"
+     }
+    ]
+   },
+   {
+    "year": 2017,
+    "title": "Acquires the Premier Inn portfolio from Whitbread UK",
+    "detail": "The hotels were renovated and relaunched in 2018 as three Fairfield by Marriott hotels and one Four Points by Sheraton.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8f39dcd1-8999-43b3-a009-6998b59c8555.pdf",
+      "label": "SAMHI annual report FY2024-25"
+     },
+     {
+      "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+      "label": "SAMHI annual report FY2025-26"
+     }
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "Buys the ACIC portfolio and lists on NSE and BSE",
+    "detail": "In August 2023 it bought the ACIC portfolio: 962 rooms across six hotels plus a land parcel in Navi Mumbai. Shares listed on 22 September 2023 with a ₹12,000mn primary raise.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c36102be-d059-44fc-a4c5-5e7e0a71e650.pdf",
+      "label": "SAMHI annual report FY2023-24"
+     },
+     {
+      "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+      "label": "SAMHI annual report FY2025-26"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Acquires Trinity, a 142-room hotel in Whitefield, Bengaluru",
+    "detail": "Bought in October 2024; it is being renovated and expanded into a 360-room Westin and Tribute Portfolio hotel, and sits in Upper Mid-scale until then.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+      "label": "SAMHI Q4 FY26 investor presentation",
+      "locator": "Page 10"
+     },
+     {
+      "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+      "label": "SAMHI annual report FY2025-26"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Brings in GIC as a 35% partner in four hotels",
+    "detail": "GIC committed about ₹7,500mn for 35% of the subsidiaries holding Courtyard and Fairfield Bangalore ORR, Hyatt Regency Pune and Westin-Tribute Bangalore; about ₹1,500mn of it, for the Westin-Tribute build, is still to come. SAMHI also sold Four Points Chennai OMR (February 2025) and Caspia Delhi (August 2025).",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+      "label": "SAMHI Q4 FY26 investor presentation",
+      "locator": "Page 10"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/48859b80-90f0-4678-8d4e-ce7e763044ef.pdf",
+      "label": "SAMHI Q1 FY26 investor presentation"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Acquires 55% of RARE India, a leisure hotel platform",
+    "detail": "The board approved buying 70% of RARE India for ₹473.9mn on 5 March 2026; SAMHI took 55% and control on 22 April 2026, with 15% to follow. RARE earns fees from partner-owned resorts and lodges: about 70 hotels and 900 rooms in Q2 FY27. Its first hotels are targeted to join Marriott Bonvoy's Outdoor Collection in December 2026. In August 2026 SAMHI also bought all of Itmenaan Lodges for ₹120mn.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+      "label": "SAMHI Q4 FY26 investor presentation",
+      "locator": "Page 10"
+     },
+     {
+      "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+      "label": "SAMHI annual report FY2025-26"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d511b889-a5a6-4cdb-8a8f-d88c6e539f6f.pdf",
+      "label": "SAMHI Q2 FY27 financial results",
+      "locator": "Page 14, notes 6 and 8"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+      "label": "SAMHI Q2 FY27 investor presentation",
+      "locator": "Slides 39, 45"
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "text": "The FY26 annual report says no single customer accounts for 10% or more of group revenue. By booking source, FY25 room income was 50% non-negotiated (unqualified) rates, 32% negotiated corporate contracts, 13% groups and conferences, and 5% other.",
+    "title": "No customer reaches 10% of revenue",
+    "period": "FY25 (room income); FY26 (customer note)",
+    "metrics": [
+     {
+      "unit": "% of room income",
+      "label": "Non-negotiated rates",
+      "value": 50
+     },
+     {
+      "unit": "% of room income",
+      "label": "Negotiated contracts",
+      "value": 32
+     },
+     {
+      "unit": "% of room income",
+      "label": "Groups and conferences",
+      "value": 13
+     },
+     {
+      "unit": "% of room income",
+      "label": "Other",
+      "value": 5
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+      "label": "SAMHI annual report FY2025-26",
+      "locator": "Note 38"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0ee07bcc-8f9e-4064-bb26-33a65dbf8861.pdf",
+      "label": "SAMHI investor presentation, September 2025",
+      "locator": "Page 32"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "In FY25, 79% of total income came from domestic travellers and 21% from international ones; Mid-scale was the most domestic (94% of volume) and Upper Upscale & Upscale the least (65%). In Q1 FY27 domestic travellers were 81% of room nights sold according to the deck and 82% according to the call, up from 78% a year earlier; the Q2 FY27 deck put it at about 80%.",
+    "title": "79% of FY25 income came from domestic guests",
+    "period": "FY25 (income); Q1 and Q2 FY27 (room nights)",
+    "metrics": [
+     {
+      "unit": "% of total income",
+      "label": "Domestic",
+      "value": 79
+     },
+     {
+      "unit": "% of total income",
+      "label": "International",
+      "value": 21
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0ee07bcc-8f9e-4064-bb26-33a65dbf8861.pdf",
+      "label": "SAMHI investor presentation, September 2025",
+      "locator": "Page 35"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ffde73b-5887-4aa0-9d22-af31e18f2b9f.pdf",
+      "label": "SAMHI Q1 FY27 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2318561a-e1f8-4503-92ba-b659eab674da.pdf",
+      "label": "SAMHI Q1 FY27 earnings-call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+      "label": "SAMHI Q2 FY27 investor presentation",
+      "locator": "Slide 11"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "At September 2026: Upper Upscale & Upscale 5 hotels and 1,123 rooms, Upper Mid-scale 14 hotels and 2,047 rooms (473 of them being rebranded upward), Mid-scale 12 hotels and 1,729 rooms. Revenue per key in FY26 ranged from ₹4.7mn in the top segment to ₹2.6mn and ₹1.2mn in the other two.",
+    "title": "31 operating hotels with 4,899 rooms",
+    "period": "September 2026; FY26 (revenue per key)",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+      "label": "SAMHI Q2 FY27 investor presentation",
+      "locator": "Slides 9, 27"
+     }
+    ],
+    "category": "footprint"
+   },
+   {
+    "text": "SAMHI owns the hotels and global operators run them under their brands, which brings their loyalty programmes and booking channels. In Q2 FY27, Marriott-branded hotels earned 67% of asset income (₹2,263mn), IHG 17% (₹582mn) and Hyatt 16% (₹520mn).",
+    "title": "Marriott brands earn 67% of hotel income",
+    "period": "Q2 FY27",
+    "metrics": [
+     {
+      "unit": "% of asset income",
+      "label": "Marriott",
+      "value": 67
+     },
+     {
+      "unit": "% of asset income",
+      "label": "IHG",
+      "value": 17
+     },
+     {
+      "unit": "% of asset income",
+      "label": "Hyatt",
+      "value": 16
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+      "label": "SAMHI Q2 FY27 investor presentation",
+      "locator": "Slide 46"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "SAMHI agreed in March 2026 to buy 70% of RARE India for ₹473.9mn; it holds 55% and has consolidated RARE since 22 April 2026, with 15% still to buy. RARE is a platform of about 70 boutique, heritage and wildlife hotels with about 900 rooms (September 2026; 75 hotels in June) owned by others. It earns fees on the business it brings these hotels, incentive fees at some, and may invest selectively. RARE's own FY26 revenue was ₹36mn, none of it in SAMHI's FY26 accounts. Its first hotels are targeted to go live on Marriott Bonvoy's Outdoor Collection in December 2026. In August 2026 SAMHI also bought all of Itmenaan Lodges, owner of the 8-room Itmenaan Estate in Uttarakhand, for ₹120mn.",
+    "title": "RARE India adds fee income without owning rooms",
+    "period": "September 2026; FY26 (RARE revenue)",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+      "label": "SAMHI Q2 FY27 investor presentation",
+      "locator": "Slides 8, 39"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d511b889-a5a6-4cdb-8a8f-d88c6e539f6f.pdf",
+      "label": "SAMHI Q2 FY27 financial results",
+      "locator": "Page 14, notes 6 and 8"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+      "label": "SAMHI Q4 FY26 investor presentation",
+      "locator": "Page 48"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ffde73b-5887-4aa0-9d22-af31e18f2b9f.pdf",
+      "label": "SAMHI Q1 FY27 investor presentation"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "The pipeline includes a ~700-room Westin and Fairfield in Navi Mumbai, a W in HITEC City Hyderabad, a ~162-room upper-upscale hotel in Noida and a ~260-room Mid-scale hotel in Hyderabad's Financial District; several are on long-term variable leases. Rebranding is meant to lift the upscale share of revenue from ~41% to ~60% by FY2030, a goal the company set for FY2029 a year earlier.",
+    "title": "Seven hotels with 1,669 rooms under development",
+    "period": "As of August 2026",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ffde73b-5887-4aa0-9d22-af31e18f2b9f.pdf",
+      "label": "SAMHI Q1 FY27 investor presentation",
+      "locator": "Slide 24"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+      "label": "SAMHI Q4 FY26 investor presentation",
+      "locator": "Page 10"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/48859b80-90f0-4678-8d4e-ce7e763044ef.pdf",
+      "label": "SAMHI Q1 FY26 investor presentation"
+     }
+    ],
+    "category": "expansion"
+   }
+  ],
+  "what_changed": {
+   "text": "Since 2023, SAMHI has sold four non-core hotels (about 470 rooms) for ₹2,100mn, plus Hosur land in Q2 FY27 (a ₹39mn gain), and took a ~₹7,500mn commitment from GIC for 35% of four hotels; the company counts ₹9.6bn of proceeds and says about ₹6.5bn went to cut debt. Net debt to EBITDA was about 3.0x at March 2026, against 5.3x after the IPO in September 2023, then 3.2x at June and 3.1x at September 2026 (2.2x on operating assets). About ₹1,500mn of GIC's money is still to come. The August 2026 AGM was asked to approve an equity raise and lift authorised capital from ₹25 crore to ₹29 crore; on the Q2 FY27 call management said projects to FY31 will be funded from internal accruals and GIC.",
+   "period": "2023 to September 2026",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+     "label": "SAMHI Q4 FY26 investor presentation",
+     "locator": "Pages 8, 10"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+     "label": "SAMHI Q2 FY27 investor presentation",
+     "locator": "Slides 15, 17"
+    },
+    {
+     "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+     "label": "SAMHI annual report FY2025-26",
+     "locator": "AGM notice"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/170d9448-21af-4bbf-ae8e-dd4f44c9a726.pdf",
+     "label": "SAMHI Q2 FY27 earnings-call transcript"
+    }
+   ],
+   "headline": "Net debt fell from 5.3x to about 3.0x EBITDA as SAMHI sold hotels and brought in GIC"
+  }
+ },
+ "about_sources": [
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e9ecde2d-8e99-4102-84b6-1d0c6724436c.pdf",
+   "label": "SAMHI Q2 FY27 investor presentation",
+   "locator": "Slides 8, 9, 11, 15, 17, 26, 27, 39, 45, 46"
+  },
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d511b889-a5a6-4cdb-8a8f-d88c6e539f6f.pdf",
+   "label": "SAMHI Q2 FY27 financial results",
+   "locator": "Page 14, notes 6 and 8"
+  },
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/170d9448-21af-4bbf-ae8e-dd4f44c9a726.pdf",
+   "label": "SAMHI Q2 FY27 earnings-call transcript"
+  },
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dca061e6-dbb5-43a5-aa8a-afffe5a162aa.pdf",
+   "label": "SAMHI Q4 FY26 investor presentation",
+   "locator": "Pages 8, 10, 48"
+  },
+  {
+   "url": "https://samhi.co.in/wp-content/uploads/2026/08/Annual-Report_FY-2025-26.pdf",
+   "label": "SAMHI annual report FY2025-26",
+   "locator": "Corporate overview, Note 38, AGM notice"
+  },
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0ee07bcc-8f9e-4064-bb26-33a65dbf8861.pdf",
+   "label": "SAMHI investor presentation, September 2025",
+   "locator": "Pages 32, 35"
+  },
+  {
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ffde73b-5887-4aa0-9d22-af31e18f2b9f.pdf",
+   "label": "SAMHI Q1 FY27 investor presentation"
+  }
+ ]
+}

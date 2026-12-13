@@ -1,0 +1,285 @@
+{
+  "company": "GRWRHITECH",
+  "company_name": "Garware Hi-Tech Films",
+  "prepared_on": "2026-10-23",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-22",
+  "about_company": {
+    "about_long": "Garware Hi-Tech Films Limited is a leading global manufacturer of hi-tech, value-added specialty films. The company produces sun control window films (automotive and architectural), paint protection films (PPF), and industrial films (shrink, insulation, release liners). It sells to automotive, architectural, FMCG, and industrial end-markets across 90+ countries; exports were 75% of FY26 consolidated revenue. Revenue is generated through a diverse portfolio of 3,000+ SKUs, with value-added products at 87% of FY26 revenue (86% in H1 FY27). The company is fully vertically integrated from chips to film, operating two manufacturing locations in Maharashtra, India (Waluj and Chikalthana). Planned next: a TPU extrusion line due in Q3 FY27, a ₹191 Cr sun control line due in H1 FY28 adding about 1,200 LSF, an MoU with Lubrizol on TPU-based films, and a Dubai subsidiary that is being incorporated.",
+    "about_short": "Hi-tech specialty films manufacturer: sun control, PPF, industrial films.",
+    "what_changed": {
+      "text": "The consumer division (sun control and paint protection films) rose from 45% of consolidated revenue in FY22 to 71% in FY26, by the investor decks' annual revenue mix, while the industrial division fell from 55% to 29%. In H1 FY27 the consumer share was 73%.",
+      "period": "FY22-FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddd03cf4-bc0a-4b08-87cf-f5f8c8957cd1.pdf",
+          "label": "Q2 FY25 investor presentation (Nov 2024)"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4d4c219-31ce-4aef-b0ab-cfa9de17a23a.pdf",
+          "label": "Q4 FY26 investor presentation (May 2026)"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3476bd5c-d717-461f-9d58-503c2d9b3ee2.pdf",
+          "label": "Q2 FY27 investor presentation (Oct 2026)"
+        }
+      ],
+      "headline": "Consumer films went from 45% to 71% of revenue"
+    },
+    "business_facts": [
+      {
+        "text": "Exports were 75% of FY26 consolidated revenue; India was the remaining 25%. On the Q3 FY26 call management said the US was about 40% of sales that quarter, and that over 9M FY26 the Middle East had crossed 8%, Europe was about 10% to 11% and India about 25%.",
+        "title": "Exports were 75% of FY26 revenue",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Exports, FY26",
+            "value": 75
+          },
+          {
+            "unit": "% of revenue",
+            "label": "India, FY26",
+            "value": 25
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4d4c219-31ce-4aef-b0ab-cfa9de17a23a.pdf",
+            "label": "Q4 FY26 investor presentation (May 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1450fc26-1446-4cd3-aceb-2f190946d0e5.pdf",
+            "label": "Q3 FY26 earnings call transcript (Feb 2026)"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Value-added products (sun control, paint protection and specialty industrial films) were 87% of FY26 revenue and 86% in H1 FY27. The consumer division was 71% of FY26 revenue and 73% in H1 FY27; the industrial division 29% and 27%. These divisional shares come from the investor deck; in its results the company reports one segment, polyester films.",
+        "title": "Value-added products were 87% of FY26 revenue",
+        "period": "FY26; H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4d4c219-31ce-4aef-b0ab-cfa9de17a23a.pdf",
+            "label": "Q4 FY26 investor presentation (May 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3476bd5c-d717-461f-9d58-503c2d9b3ee2.pdf",
+            "label": "Q2 FY27 investor presentation (Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/55cfe0f2-dd27-4002-9ff0-714c52d7fd2b.pdf",
+            "label": "Q2 FY27 financial results (Oct 2026)"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Two manufacturing locations in Maharashtra, Waluj and Chikalthana. Installed capacity as on H1 FY27: industrial films 42,000 MT, sun control films 4,200 LSF, paint protection films 600 LSF and a 66,000 MT chips plant.",
+        "title": "Two plants, integrated from chips to film",
+        "period": "As on H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c3cbd89c-a474-4f45-bd21-ed16e09bc700.pdf",
+            "label": "Q1 FY26 investor presentation (Aug 2025)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3476bd5c-d717-461f-9d58-503c2d9b3ee2.pdf",
+            "label": "Q2 FY27 investor presentation (Oct 2026)"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The Garware Application Studios network passed 250 locations, and 1,000+ applicators had been trained in India as on 30 September 2026. Garware Home Solutions, a direct-to-consumer business for households, had 6 studios operating at the Q4 FY26 call.",
+        "title": "250+ application studios and 1,000+ trained applicators",
+        "period": "As on 30 Sep 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3476bd5c-d717-461f-9d58-503c2d9b3ee2.pdf",
+            "label": "Q2 FY27 investor presentation (Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee34c558-2648-4791-9b38-10dc6acdba8e.pdf",
+            "label": "Q4 FY26 earnings call transcript (May 2026)"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "The company states it holds about 90% of India's shrink film segment (company claim, FY26 annual report).",
+        "title": "About 90% share of India's shrink film segment",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Garware at a Glance"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "Garware Hi-Tech Films International Limited is a wholly owned subsidiary and Global Hi-Tech Films Inc. (USA) a step-down wholly owned subsidiary. In January 2026 the board approved a wholly owned subsidiary in Dubai, with up to AED 40 million of investment; it was still being incorporated at the FY26 annual report.",
+        "title": "Two subsidiaries; a Dubai subsidiary being formed",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "Planned, not yet operating: the TPU line is on track to be commissioned in Q3 FY27; a ₹191 Cr sun control line is expected to start commercial production in H1 FY28, adding about 1,200 LSF of capacity. The company also signed an MoU with Lubrizol to develop TPU-based film solutions in India.",
+        "title": "Planned: TPU line, a new sun control line, Lubrizol MoU",
+        "period": "As of Oct 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2aaa283-e954-41f4-8f61-b6cf17bf2172.pdf",
+            "label": "Q2 FY27 results press release (Oct 2026)"
+          }
+        ],
+        "category": "expansion"
+      }
+    ],
+    "business_intro": "Garware Hi-Tech Films makes polyester films in Maharashtra, from its own polyester chips through to finished film. Its consumer division sells sun control window films for cars and buildings and paint protection films for cars, including through a network of Garware Application Studios; it was 71% of FY26 revenue. Its industrial division sells shrink, electrical-insulation and release-liner films. Exports were 75% of FY26 revenue.",
+    "company_timeline": [
+      {
+        "year": 1957,
+        "title": "Company incorporated",
+        "detail": null,
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey; BRSR Section A"
+          }
+        ]
+      },
+      {
+        "year": 1982,
+        "title": "Lists on the BSE",
+        "detail": "The public issue was oversubscribed 21 times. The same year the company introduced films for cable applications.",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 1983,
+        "title": "Launches sun control films; commissions chips plant",
+        "detail": "Sun control films went to commercial scale, and the company commissioned its own polyester chips plant.",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "title": "Launches paint protection films",
+        "detail": "Entered paint protection films with in-house developed technology and a new PPF unit.",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Expands sun control capacity to 4,200 LSF",
+        "detail": "A new 1,800 LSF lamination facility took sun control film capacity from 2,400 LSF to 4,200 LSF.",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Commissions second PPF line",
+        "detail": "Paint protection film capacity went from 300 LSF (June 2025 deck) to 600 LSF (November 2025 deck).",
+        "sources": [
+          {
+            "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+            "label": "Annual report 2025-26",
+            "locator": "Our journey"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c3cbd89c-a474-4f45-bd21-ed16e09bc700.pdf",
+            "label": "Q1 FY26 investor presentation (Aug 2025)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8aea21d3-6109-4d77-9de8-7e316e4cd353.pdf",
+            "label": "Q2 FY26 investor presentation (Nov 2025)"
+          }
+        ]
+      }
+    ]
+  },
+  "about_sources": [
+    {
+      "label": "Garware Hi-Tech Films Q4 FY26 earnings-call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ee34c558-2648-4791-9b38-10dc6acdba8e.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q3 FY26 earnings-call transcript",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1450fc26-1446-4cd3-aceb-2f190946d0e5.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q2 FY26 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8aea21d3-6109-4d77-9de8-7e316e4cd353.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q1 FY26 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c3cbd89c-a474-4f45-bd21-ed16e09bc700.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q2 FY25 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ddd03cf4-bc0a-4b08-87cf-f5f8c8957cd1.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3476bd5c-d717-461f-9d58-503c2d9b3ee2.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q2 FY27 results filing",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/55cfe0f2-dd27-4002-9ff0-714c52d7fd2b.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q2 FY27 results filing",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c2aaa283-e954-41f4-8f61-b6cf17bf2172.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4d4c219-31ce-4aef-b0ab-cfa9de17a23a.pdf",
+      "locator": "as cited per entry"
+    },
+    {
+      "label": "Garware Hi-Tech Films FY2026 annual report",
+      "url": "https://www.garwarehitechfilms.com/public/storage/files/pdf_file/Annual-Report-2025-26.pdf",
+      "locator": "as cited per entry"
+    }
+  ]
+}

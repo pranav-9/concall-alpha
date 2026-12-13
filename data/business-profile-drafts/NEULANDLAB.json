@@ -1,10 +1,10 @@
 {
   "company": "NEULANDLAB",
   "company_name": "Neuland Laboratories",
-  "prepared_on": "2026-09-16",
+  "prepared_on": "2026-11-12",
   "review_status": "draft",
-  "source_period": "Q1 FY27",
-  "latest_source_date": "2026-08-10",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-06",
   "about_company": {
     "about_short": "Makes drug ingredients for generic medicines and develops and manufactures them for drug innovators.",
     "business_intro": "Neuland manufactures active pharmaceutical ingredients (APIs), the substances that give medicines their therapeutic effect. It sells generic APIs and provides custom development and manufacturing for pharmaceutical and biotech companies, from development-stage projects to commercial supply.",
@@ -16,8 +16,8 @@
         "detail": null,
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+            "label": "Neuland Q1 FY27 investor presentation",
             "locator": "Slide 15"
           }
         ]
@@ -28,8 +28,8 @@
         "detail": null,
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+            "label": "Neuland Q1 FY27 investor presentation",
             "locator": "Slide 15"
           }
         ]
@@ -40,21 +40,26 @@
         "detail": null,
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+            "label": "Neuland Q1 FY27 investor presentation",
             "locator": "Slide 15"
           }
         ]
       },
       {
-        "year": 2018,
+        "year": 2017,
         "title": "Acquires the Unit III API facility",
-        "detail": null,
+        "detail": "The FY25 annual report dates the acquisition to 2017, and the November 2026 deck gives 2017 as Unit III's year of establishment; the decks' notes call it the FY2018 acquisition (the fiscal year from April 2017).",
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 15"
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e4e8106f-3a3a-440a-9f62-5c0d15714985.pdf",
+            "label": "Neuland Annual Report 2024-25",
+            "locator": "Page 72"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 18"
           }
         ]
       },
@@ -64,138 +69,212 @@
         "detail": null,
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+            "label": "Neuland Q1 FY27 investor presentation",
             "locator": "Slide 15"
           }
         ]
       },
       {
-        "year": 2025,
-        "title": "Breaks ground on a new peptide facility",
-        "detail": "Groundbreaking is a construction milestone; it does not mean the facility is operating.",
+        "year": 2026,
+        "title": "Opens its new peptide facility",
+        "detail": "The 3 November 2026 press release reports the inauguration of the new peptide manufacturing facility; the Q2 FY27 deck lists it as operational, with Peptide Module 1 at 6.3 kL.",
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 15"
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/58982552-72bb-4185-9b0a-15a3dcf74f85.pdf",
+            "label": "Neuland Q2 FY27 press release · 3 Nov 2026",
+            "locator": "Business Highlights"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slides 16, 18"
           }
         ]
       }
     ],
     "business_facts": [
       {
-        "category": "customers",
-        "title": "Customers & concentration",
-        "text": "The top five customers contribute 70% of overall company revenue; the top ten contribute 77%. Within CMS, the top five account for 96% of that business’s revenue. CMS supplies innovator customers on an exclusive basis.",
-        "period": "Q1 FY27",
-        "sources": [
+        "text": "In Q2 FY27 the top five customers brought 68% of company revenue and the top ten 82%; within CMS the top five were 96%. In the audited FY26 accounts, three customer groups each above 10% of revenue together brought ₹1,087.8 crore, about 54% of consolidated revenue from operations (FY25: two groups, ₹504.3 crore, about 34%). CMS supplies innovator customers on an exclusive basis.",
+        "title": "Top five customers brought 68% of Q2 FY27 revenue",
+        "period": "Q2 FY27; FY26 annual report",
+        "metrics": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 9"
-          }
-        ]
-      },
-      {
-        "category": "geography",
-        "title": "Exports & end markets",
-        "text": "The company reports 92% of revenue from exports and serves more than 80 countries. Its separate end-market revenue disclosure for Q1 FY27 puts Europe at 50% and North America at 42%; this is a different basis from the export share.",
-        "period": "Q1 FY27",
-        "sources": [
-          {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 13"
+            "unit": "% of revenue",
+            "label": "Top 5",
+            "value": 68
           },
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 16"
+            "unit": "% of revenue",
+            "label": "6-10",
+            "value": 14
           }
-        ]
-      },
-      {
-        "category": "footprint",
-        "title": "Manufacturing footprint",
-        "text": "Three cGMP facilities around Hyderabad provide 1,226 kL of API manufacturing capacity: Unit I, 256 kL; Unit II, 389 kL; and Unit III, 581 kL. These are capacity figures, not utilisation rates.",
-        "period": "Q1 FY27",
+        ],
         "sources": [
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 12"
-          },
-          {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 17"
-          }
-        ]
-      },
-      {
-        "category": "capabilities",
-        "title": "Research & development",
-        "text": "The R&D team comprises 406 people, supported by 15 development labs and dedicated peptide and scale-up facilities. The company reports more than 1,010 drug master filings worldwide and 75 active US DMFs; filings are not the same as product approvals.",
-        "period": "Q1 FY27",
-        "sources": [
-          {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 13"
-          },
-          {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 18"
-          }
-        ]
-      },
-      {
-        "category": "business_model",
-        "title": "CMS project portfolio",
-        "text": "The CMS portfolio has 99 active projects, including 19 at the commercial stage. These are API and intermediate projects across development stages, not 99 approved drugs.",
-        "period": "Q1 FY27",
-        "sources": [
-          {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
             "locator": "Slide 10"
-          }
-        ]
-      },
-      {
-        "category": "expansion",
-        "title": "Peptide and R&D expansion",
-        "text": "On the 5 August 2026 call, management expected the peptide plant to be commissioned the following month. The Q1 presentation also describes a forthcoming 140,000 sq ft R&D centre at Genome Valley. These disclosures describe planned openings, not confirmed commissioning.",
-        "period": "As disclosed in August 2026",
-        "sources": [
-          {
-            "label": "Neuland Q1 FY27 earnings call · 5 Aug 2026",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2741a4de-4965-4ee5-bea1-d9e45ab8d7c0.pdf",
-            "locator": "Transcript p. 7"
           },
           {
-            "label": "Neuland Q1 FY27 investor presentation",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-            "locator": "Slide 18"
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_29686_NEULANDLAB_2025_2026_A_23292574_09072026192630.pdf",
+            "label": "Neuland Annual Report 2025-26",
+            "locator": "Page 387, note 38"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e4e8106f-3a3a-440a-9f62-5c0d15714985.pdf",
+            "label": "Neuland Annual Report 2024-25",
+            "locator": "Page 358, note 38"
           }
-        ]
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "By customer location, the FY26 annual report puts USA and North America at 35% of consolidated revenue, Europe at 33%, India at 24% and the rest of the world at 7%. The investor deck counts on a different basis: 92% of revenue from exports (period not stated), customers in more than 80 countries, and by end market Europe at 63% and North America at 31% of FY26 revenue.",
+        "title": "Most revenue comes from customers in Europe and North America",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of FY26 revenue",
+            "label": "USA & North America",
+            "value": 35.3
+          },
+          {
+            "unit": "% of FY26 revenue",
+            "label": "Europe",
+            "value": 33.4
+          },
+          {
+            "unit": "% of FY26 revenue",
+            "label": "India",
+            "value": 23.9
+          },
+          {
+            "unit": "% of FY26 revenue",
+            "label": "Rest of world",
+            "value": 7.4
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_29686_NEULANDLAB_2025_2026_A_23292574_09072026192630.pdf",
+            "label": "Neuland Annual Report 2025-26",
+            "locator": "Page 386, note 38"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slides 14, 17"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Three cGMP facilities around Hyderabad provide 1,232 kL of API manufacturing capacity: Unit I (Bonthapally), 262 kL; Unit II (Pashamylaram), 389 kL; and Unit III (Gaddapotharam), 581 kL. The deck also lists Peptide Module 1, 6.3 kL, under Unit I. Units I-III sit on about 60 acres together. These are capacity figures, not utilisation rates. USFDA inspected Unit III in August 2026; the outcome is not stated.",
+        "title": "Manufacturing footprint",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 14"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 18"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/abfcdee9-1e06-45b7-a6ab-8d7490dfebef.pdf",
+            "label": "Neuland Q2 FY27 earnings call transcript · 3 Nov 2026",
+            "locator": "Page 18"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The R&D team comprises 479 people, with 15 development labs, a dedicated kilo lab for scale-up and dedicated labs for peptides. The company reports more than 1,016 drug master filings worldwide and 77 active US DMFs; filings are not the same as product approvals.",
+        "title": "Research & development",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 14"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 19"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "The CMS portfolio has 99 active projects, including 19 at the commercial stage. These are API and intermediate projects across development stages, not 99 approved drugs. Revenue rests on a few of them: management said Q2 FY27 commercial revenue came from about five or six molecules, and the MD said ten years ago the biggest product was ₹40 crore of a ₹100 crore CMS business.",
+        "title": "CMS project portfolio",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slide 11"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/abfcdee9-1e06-45b7-a6ab-8d7490dfebef.pdf",
+            "label": "Neuland Q2 FY27 earnings call transcript · 3 Nov 2026",
+            "locator": "Pages 8, 13"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "With its Q2 FY27 results (3 November 2026), Neuland reported the inauguration of its new peptide manufacturing facility; the deck lists Peptide Module 1 at 6.3 kL. It also reported acquiring about 134 acres of land at Kakinada, Andhra Pradesh, for long-term capacity (no cost disclosed), and its board approved about ₹47.1 crore, from internal accruals, for a 6-acre parcel at Domadugu, Telangana, for future capacity expansion. A 140,000 sq ft R&D centre in Genome Valley is still described as about to open. On the Q2 FY27 call the MD said about ₹250 crore had been spent on Module 1 so far, and that peptide revenue billed so far comes from development work and is 'not substantial'.",
+        "title": "Peptide plant opened; land bought for future capacity",
+        "period": "Q2 FY27 (November 2026)",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/58982552-72bb-4185-9b0a-15a3dcf74f85.pdf",
+            "label": "Neuland Q2 FY27 press release · 3 Nov 2026",
+            "locator": "Business Highlights"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ceed4097-94fe-41f4-8495-8561488b83d5.pdf",
+            "label": "Neuland board outcome and Q2 FY27 results · 3 Nov 2026",
+            "locator": "Item B"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+            "label": "Neuland Q2 FY27 investor presentation",
+            "locator": "Slides 18, 19"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/abfcdee9-1e06-45b7-a6ab-8d7490dfebef.pdf",
+            "label": "Neuland Q2 FY27 earnings call transcript · 3 Nov 2026",
+            "locator": "Pages 7, 17"
+          }
+        ],
+        "category": "expansion"
       }
     ],
     "what_changed": {
-      "headline": "Custom manufacturing now contributes about two-thirds of revenue.",
-      "text": "CMS grew from 44% of company revenue in Q1 FY26 to 67% in Q1 FY27. Commercial CMS revenue increased from ₹120 crore to ₹418 crore over the same comparison. The shift is towards commercial supply for innovator programmes, alongside substantial customer concentration.",
-      "period": "Q1 FY26 → Q1 FY27",
+      "headline": "Custom manufacturing became about three-fifths of revenue in FY26.",
+      "text": "CMS rose from 43% of revenue in FY25 to 61% in FY26, as its revenue went from ₹637 crore to ₹1,244 crore; commercial supply alone grew from ₹511 crore to ₹1,146 crore. The quarterly share is volatile: 67% in Q1 FY27 and 53% in Q2 FY27.",
+      "period": "FY25 → FY26; quarters to Q2 FY27",
       "sources": [
         {
-          "label": "Neuland Q1 FY27 investor presentation",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-          "locator": "Slide 9"
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db0a56d6-195c-4f1a-ad15-587ec87b25f4.pdf",
+          "label": "Neuland Q4 FY26 investor presentation",
+          "locator": "Slide 11"
         },
         {
-          "label": "Neuland Q1 FY27 investor presentation",
-          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db0a56d6-195c-4f1a-ad15-587ec87b25f4.pdf",
+          "label": "Neuland Q4 FY26 investor presentation",
+          "locator": "Slide 12"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+          "label": "Neuland Q2 FY27 investor presentation",
           "locator": "Slide 10"
         }
       ]
@@ -203,19 +282,24 @@
   },
   "about_sources": [
     {
-      "label": "Neuland Q1 FY27 investor presentation",
-      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-      "locator": "Slide 9"
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+      "label": "Neuland Q2 FY27 investor presentation",
+      "locator": "Slide 10"
     },
     {
-      "label": "Neuland Q1 FY27 investor presentation",
-      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-      "locator": "Slide 12"
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+      "label": "Neuland Q2 FY27 investor presentation",
+      "locator": "Slide 14"
     },
     {
-      "label": "Neuland Q1 FY27 investor presentation",
-      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/40129e92-e9b5-4fd8-8f9a-49885d22f81a.pdf",
-      "locator": "Slide 13"
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e485402-d792-49dd-810e-4e0141fd33ed.pdf",
+      "label": "Neuland Q2 FY27 investor presentation",
+      "locator": "Slide 18"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db0a56d6-195c-4f1a-ad15-587ec87b25f4.pdf",
+      "label": "Neuland Q4 FY26 investor presentation",
+      "locator": "Slide 11"
     }
   ]
 }
