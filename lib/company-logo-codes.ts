@@ -31,6 +31,7 @@ export const COMPANY_LOGO_CODES: ReadonlySet<string> = new Set([
   "BLUEJET",
   "CARYSIL",
   "COFORGE",
+  "COHANCE",
   "CONCORDBIO",
   "CORONA",
   "CRAFTSMAN",
