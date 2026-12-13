@@ -1,0 +1,372 @@
+{
+  "company": "MSUMI",
+  "company_name": "Motherson Sumi Wiring India Limited",
+  "prepared_on": "2026-12-13",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-13",
+  "about_company": {
+    "about_short": "Wiring harness maker for Indian vehicle makers; a joint venture of Samvardhana Motherson and Sumitomo Wiring Systems.",
+    "about_long": "Motherson Sumi Wiring India (MSWIL) designs and assembles wiring harnesses, the copper-wire networks that carry power and signals through a vehicle, for Indian vehicle makers. It sells to passenger-vehicle, commercial-vehicle, two-wheeler and off-road/tractor OEMs, with passenger vehicles 64% of FY26 revenue. Harnesses are engineered with each OEM from the design stage and supplied from about 30 facilities placed near OEM clusters. Revenue is earned per harness; copper, the main raw material, is passed through to customers with a lag of a quarter or half-year. The company was demerged from Samvardhana Motherson International (SAMIL) and listed in March 2022; SAMIL and Sumitomo Wiring Systems (SWS) of Japan are its joint-venture promoters, with SWS providing technology for a royalty.",
+    "business_intro": "MSWIL makes wiring harnesses, low-voltage and high-voltage, for petrol, diesel, CNG, hybrid and electric vehicles, and sells them to Indian vehicle makers almost entirely within India. Each harness is engineered with the OEM for a specific model and paid for per piece, with copper costs passed through to the customer after a lag.",
+    "company_timeline": [
+      {
+        "year": 2020,
+        "title": "Incorporated on demerger from SAMIL",
+        "detail": "Incorporated on 2 July 2020; the domestic wiring harness business of Samvardhana Motherson International (then Motherson Sumi Systems) was transferred to it.",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Notes to accounts, 1. Corporate Information"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Lists on BSE and NSE",
+        "detail": "Shares listed on 28 March 2022 after the demerger.",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Management Discussion and Analysis"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Issues 1:2 bonus shares",
+        "detail": "One bonus share for every two held, allotted on 21 July 2025.",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Secretarial audit report"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Starts EV+ICE production at Navagam, Gujarat",
+        "detail": "Start of production in Q4 FY26 at the Navagam greenfield, one of three new plants with Kharkhoda (Haryana) and Pune; ramping up as of April 2026.",
+        "sources": [
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Greenfield status update"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Crosses ₹10,000 Cr annual revenue",
+        "detail": "FY26 revenue of ₹11,478 Cr, up 23.2% from ₹9,320 Cr in FY25.",
+        "sources": [
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Key Highlights"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "Largest customer is 41% of revenue; top two are 57% (FY26)",
+        "text": "Two customers each bought 10% or more of revenue in FY26: the largest ₹4,714 Cr (41.1% of revenue from operations, up from 39.1% in FY25) and the second ₹1,837 Cr (16.0%, up from 12.3%). The annual report does not name them. MSWIL says it supplies 9 of the top 10 selling passenger-vehicle models in India; Hyundai and Kia are served by a separate SAMIL joint-venture company.",
+        "period": "FY26 (year to 31 Mar 2026)",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Note 37 Segment Information"
+          },
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Proud to be part of our customers' success"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Largest customer",
+            "value": 41.1,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Second-largest customer",
+            "value": 16.0,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Domestic: exports are negligible (FY26)",
+        "text": "Of FY26 revenue from operations of ₹11,478 Cr, ₹11,475 Cr came from India and ₹3 Cr from outside India; the company describes exports as negligible.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Note 37 Segment Information"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "India",
+            "value": 99.97,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Outside India",
+            "value": 0.03,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Revenue by vehicle segment (FY26)",
+        "text": "Of FY26 revenue of ₹11,478 Cr: passenger vehicles 64%, two-wheelers 12%, commercial vehicles 10%, off-road and agricultural vehicles 6%, others including tier 1/2 suppliers 8%. The company reports a single operating segment; this is its end-market split.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Management Discussion and Analysis"
+          },
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Segment-wise revenue split"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Passenger vehicles",
+            "value": 64,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Two-wheelers",
+            "value": 12,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Commercial vehicles",
+            "value": 10,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Off-road & agriculture",
+            "value": 6,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Others incl. tier 1/2",
+            "value": 8,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Copper is passed through to customers with a lag",
+        "text": "Cost of materials was 67.5% of revenue in FY26 (65.2% in FY25). Copper, priced off the LME, is about 24-28% of raw-material cost and is passed through to customers at cost, with a lag of about three months for most customers and up to six months for a few; a copper spike therefore hits margins until the reset.",
+        "period": "FY26; lag terms as of Q2 FY27",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Management Discussion and Analysis"
+          },
+          {
+            "label": "MSWIL Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=35305e2f-c4e1-490f-b253-a50e14e34606.pdf"
+          },
+          {
+            "label": "MSWIL Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01fa4b30-3992-4cbd-9473-73ed3affafad.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Material cost, FY25",
+            "value": 65.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Material cost, FY26",
+            "value": 67.5,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Joint venture of SAMIL and Sumitomo Wiring Systems",
+        "text": "SAMIL holds 33.43% and Sumitomo Wiring Systems of Japan, with affiliates, 25.34% (as of 31 Mar 2026). MSWIL buys wires, terminals, connectors and tubes from SAMIL and child parts from SWS, shares a central team with SAMIL, leases its land and premises from SAMIL, and paid SAMIL a management fee of ₹61 Cr in FY26 equal to the royalty owed to SWS.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Management Discussion and Analysis"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "EV programmes are a rising share of revenue",
+        "text": "MSWIL makes low- and high-voltage harnesses for ICE, EV, hybrid and CNG vehicles and calls itself powertrain-agnostic. Revenue from EV vehicle programmes was 6.6% of FY26 revenue, 9.3% in H1 FY27 and 10% in Q2 FY27.",
+        "period": "FY26 to Q2 FY27",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Management Discussion and Analysis"
+          },
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf"
+          },
+          {
+            "label": "MSWIL Q2 FY27 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dfd283f5-b207-46b3-a5c8-e352defc1791.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "EV share, FY26",
+            "value": 6.6,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "EV share, H1 FY27",
+            "value": 9.3,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "EV share, Q2 FY27",
+            "value": 10,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "30 facilities near OEM clusters, 63,000+ people",
+        "text": "About 30 facilities clustered around OEM hubs in the NCR region, Pune and Chennai, with more than 63,000 people (FY26 annual report).",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf"
+          },
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Strategically located pan-India presence"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Facilities",
+            "value": 30,
+            "unit": "count"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Three greenfield plants ramped up in FY26-H1 FY27",
+        "text": "Greenfields at Kharkhoda (Haryana, ICE), Navagam (Gujarat, EV and EV+ICE) and Pune (EV and EV+ICE) brought ₹1,040 Cr of FY26 revenue (₹258 Cr in FY25) at a net start-up cost of ₹127 Cr. By Q2 FY27 management said the plants run at optimal utilisation. Capital spending was ₹201 Cr in FY26 (₹172 Cr in FY25); new plants are built only against firm customer orders.",
+        "period": "FY25 to Q2 FY27",
+        "sources": [
+          {
+            "label": "MSWIL Q4 FY26 results presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+            "locator": "Financial performance: 12M FY26 vs 12M FY25"
+          },
+          {
+            "label": "MSWIL Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+            "locator": "Note 37"
+          },
+          {
+            "label": "MSWIL Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01fa4b30-3992-4cbd-9473-73ed3affafad.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Greenfield revenue, FY25",
+            "value": 258,
+            "unit": "₹ Cr"
+          },
+          {
+            "label": "Greenfield revenue, FY26",
+            "value": 1040,
+            "unit": "₹ Cr"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Greenfield ramp and copper squeezed FY26 margins; growth then sped up to 42% in H1 FY27",
+      "text": "FY26 revenue rose 23.2% to ₹11,478 Cr while EBITDA rose only 6.4% to ₹1,061 Cr, as three new plants carried ₹127 Cr of net start-up cost and copper, up 18% in Q4 alone, was recovered from customers only after a lag. In H1 FY27 revenue grew 42% to ₹7,461 Cr, but EBITDA margin was 8.5% against 10.0% a year earlier, with minimum-wage increases adding to the copper lag.",
+      "period": "FY26 to H1 FY27",
+      "sources": [
+        {
+          "label": "MSWIL Q4 FY26 results presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+          "locator": "Key Highlights"
+        },
+        {
+          "label": "MSWIL Q2 FY27 results presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dfd283f5-b207-46b3-a5c8-e352defc1791.pdf",
+          "locator": "Key highlights"
+        },
+        {
+          "label": "MSWIL Q1 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e2b98ddb-7eb1-4a1c-b581-49ec964acec7.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "MSWIL Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/905286ab-7163-43c0-b019-ba916b0dda5a.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "MSWIL Q4 FY26 results presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cece4ec2-1052-428c-b5cb-62b8146d1861.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "MSWIL Q4 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=35305e2f-c4e1-490f-b253-a50e14e34606.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "MSWIL Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01fa4b30-3992-4cbd-9473-73ed3affafad.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "MSWIL Q2 FY27 results presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dfd283f5-b207-46b3-a5c8-e352defc1791.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "MSWIL Q1 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e2b98ddb-7eb1-4a1c-b581-49ec964acec7.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

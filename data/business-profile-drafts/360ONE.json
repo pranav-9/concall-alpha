@@ -1,0 +1,332 @@
+{
+  "company": "360ONE",
+  "company_name": "360 ONE WAM",
+  "prepared_on": "2026-12-04",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-15",
+  "about_company": {
+    "about_short": "UHNI-focused wealth and alternates manager that earns mostly recurring fees on the assets it advises and manages.",
+    "about_long": "360 ONE WAM advises and manages money for India's ultra-high-net-worth families and corporates through two reported segments, Wealth Management and Asset Management. Wealth Management, about three quarters of FY26 net operating revenue, earns advisory fees on 360 ONE Plus mandates, trail fees on distributed funds, brokerage, and net interest on loans against securities made by its NBFC, 360 ONE Prime. Asset Management runs alternative funds (private equity, private credit, real assets), portfolio management services and mutual funds for management fees and carried interest. Annual Recurring Revenue (ARR), the fees and lending income tied to assets, was ₹2,289 Cr, or 75% of FY26 revenue from operations of ₹3,066 Cr; the rest is transactional and brokerage revenue. Three businesses bought in 2025, ET Money (6 Feb), B&K Securities (27 May) and UBS's India wealth business (29 Sep), are reported inside Wealth Management from those dates.",
+    "business_intro": "360 ONE is one of India's largest wealth and alternates managers, serving 8,500+ client families at March 2026 with ₹6.74 lakh Cr of total AUM. Families pay it mostly as a share of assets: advisory and trail fees, fund management fees and carried interest, and interest on loans against their portfolios, with brokerage and investment banking on top. Its alternates arm, 360 ONE Alternates Asset Management, is one of India's largest alternative asset managers.",
+    "company_timeline": [
+      {
+        "year": 2008,
+        "title": "Founded as a wealth manager",
+        "detail": "The company was established in 2008. It was known as IIFL Wealth before rebranding to 360 ONE in 2022.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5d6db713-b2a7-45b5-9ba4-b64884457a11.pdf",
+            "label": "360 ONE WAM Annual Report FY2024-25"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "title": "Acquires an NBFC, today's 360 ONE Prime",
+        "detail": "The lending arm, 360 ONE Prime, lends to wealth clients mainly against securities and other financial collateral.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Lists on NSE and BSE",
+        "detail": "Listed after a composite scheme of arrangement with IIFL Holdings, under which the company's shares were allotted and the wealth business undertaking was transferred.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires ET Money",
+        "detail": "Bought Moneygoals Solutions (ET Money) from Times Internet, consummated 6 Feb 2025 (Q4 FY25), for ₹365.83 Cr: ₹85.83 Cr cash plus 35,90,000 shares. Consolidated from that date, inside Wealth Management.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5d6db713-b2a7-45b5-9ba4-b64884457a11.pdf",
+            "label": "360 ONE WAM Annual Report FY2024-25"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires B&K Securities",
+        "detail": "Bought Batlivala & Karani Securities and B&K Finserv (institutional broking, research, investment banking), consummated 27 May 2025 (Q1 FY26), for ₹1,973.66 Cr: ₹798.90 Cr cash plus 1 crore shares at ₹1,174.76. Renamed 360 ONE Capital; inside Wealth Management.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Takes over UBS's India wealth business",
+        "detail": "Bought UBS's India loan book (₹943.52 Cr, 18 Aug 2025) and the broking, distribution and PMS businesses of Credit Suisse Securities (India) (29 Sep 2025, Q2 FY26), bringing over ₹5,200 Cr of relevant AUM from 80+ UHNI families.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a9f3d43-86c2-4f64-93a3-f1a5b46744bf.pdf",
+            "label": "Earnings call transcript, Q2 FY26 (Oct 2025)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=418b214d-1ce6-4ada-898d-cbcccd5821c4.pdf",
+            "label": "Investor presentation, Q2 FY26 (Oct 2025)"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "Wealth assets are concentrated in large relationships: over 4,100 clients with more than ₹10 Cr of AUM held 95% of ex-custody wealth AUM in Q2 FY27, against 3,777 such clients and 96% at March 2026. The wealth arm served 8,500+ relevant clients at March 2026.",
+        "title": "Clients with ₹10 Cr+ hold 95% of wealth AUM",
+        "period": "FY26 and Q2 FY27",
+        "metrics": [
+          {
+            "unit": "% of wealth AUM",
+            "label": "₹10 Cr+ clients' share, FY26",
+            "value": 96
+          },
+          {
+            "unit": "% of wealth AUM",
+            "label": "₹10 Cr+ clients' share, Q2 FY27",
+            "value": 95
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f2076b5-bfcf-41d6-a215-abae55aacba1.pdf",
+            "label": "Earnings call transcript, Q2 FY27 (Oct 2026)"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "At March 2026 the group had 32 offices across 5 countries. Overseas wholly owned subsidiaries include 360 ONE Private Wealth (Dubai) and 360 ONE Asset Management (Mauritius), and a GIFT City fund-management subsidiary was incorporated on 23 Dec 2025. The documents give no revenue split by geography.",
+        "title": "32 offices in 5 countries",
+        "period": "March 2026",
+        "metrics": [
+          {
+            "unit": "offices",
+            "label": "Offices",
+            "value": 32
+          },
+          {
+            "unit": "countries",
+            "label": "Countries",
+            "value": 5
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "ARR (advisory and trail fees, fund management fees, carried interest and the lending arm's net interest) was ₹2,289 Cr of ₹3,066 Cr FY26 revenue from operations, including ₹313 Cr of carried interest; transactional and brokerage income was ₹777 Cr. The ARR share rose from 63% in FY21 to 75% in FY26 and 79% in Q2 FY27.",
+        "title": "ARR is 75% of revenue from operations",
+        "period": "FY21 to Q2 FY27",
+        "metrics": [
+          {
+            "unit": "% of operating revenue",
+            "label": "ARR share, FY21",
+            "value": 63
+          },
+          {
+            "unit": "% of operating revenue",
+            "label": "ARR share, FY26",
+            "value": 75
+          },
+          {
+            "unit": "% of operating revenue",
+            "label": "ARR share, Q2 FY27",
+            "value": 79
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f69cd54c-9a0a-4d2c-8a94-dd1273a0fa62.pdf",
+            "label": "Investor presentation, Q1 FY27 (Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f2076b5-bfcf-41d6-a215-abae55aacba1.pdf",
+            "label": "Earnings call transcript, Q2 FY27 (Oct 2026)"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Among wealth clients with AUM above ₹5 Cr, client attrition was 1.9% by count and AUM loss 0.8% in FY26. In the UHNI segment, 81% of AUM comes from clients who have been with the firm for 5+ years.",
+        "title": "Client AUM loss of 0.8% in FY26",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "360 ONE Prime's loan book, mainly loans against securities to wealth clients, was ₹12,028 Cr at March 2026 (+37.1% YoY) across 1,000+ customers; in Q1 FY27 it earned ₹161 Cr at a 5.07% retention. Net loan disbursals of ₹2,646.94 Cr sit in FY26 operating cash flow, which was negative at ₹2,921.06 Cr, and are funded by borrowings.",
+        "title": "Lending book of ₹12,028 Cr inside Wealth",
+        "period": "FY26 and Q1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f69cd54c-9a0a-4d2c-8a94-dd1273a0fa62.pdf",
+            "label": "Investor presentation, Q1 FY27 (Jul 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "360 ONE Asset runs private equity, private credit and real-asset funds beside PMS and mutual funds: AIF AUM was ₹52,533 Cr of ₹95,206 Cr asset-management AUM at March 2026 and ₹58,139 Cr in Q2 FY27. Private equity manages ~₹30,000 Cr and has distributed ~₹19,000 Cr; 80+ investment professionals.",
+        "title": "Alternates: AIF AUM ₹58,139 Cr",
+        "period": "FY26 and Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f2076b5-bfcf-41d6-a215-abae55aacba1.pdf",
+            "label": "Earnings call transcript, Q2 FY27 (Oct 2026)"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "The HNI business (clients with ₹10-50 Cr) managed over ₹8,000 Cr for over 1,500 clients with about 60 relationship managers in Q2 FY27 and is expected to break even on direct costs soon. ET Money has 5.5 lakh+ active users.",
+        "title": "HNI and mass-affluent arms still scaling",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f2076b5-bfcf-41d6-a215-abae55aacba1.pdf",
+            "label": "Earnings call transcript, Q2 FY27 (Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          }
+        ],
+        "category": "expansion"
+      },
+      {
+        "text": "360 ONE Capital, formerly B&K Securities, offers institutional and non-institutional broking, investment banking and equity research; it serves 300+ domestic and global institutions and covers 500+ stocks.",
+        "title": "360 ONE Capital serves 300+ institutions",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+            "label": "360 ONE WAM Annual Report FY2025-26"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+            "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+          }
+        ],
+        "category": "capabilities"
+      }
+    ],
+    "what_changed": {
+      "text": "Between February and September 2025 360 ONE closed ET Money (mass-affluent digital), B&K Securities (institutional broking and banking) and UBS's India wealth business, all reported inside Wealth Management. FY26 ARR net flows were ₹55,875 Cr, ₹35,199 Cr excluding inorganic. Shares issued for the deals, the October 2024 QIP and UBS's warrant money lifted average net worth to ₹8,450 Cr from ₹5,257 Cr, and ROE fell to 13.6% from 20.7%.",
+      "period": "FY25-FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+          "label": "360 ONE WAM Annual Report FY2025-26"
+        },
+        {
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+          "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)"
+        }
+      ],
+      "headline": "Three 2025 acquisitions widened the platform beyond UHNI wealth, and diluted returns"
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Investor presentation, Q4 and full year FY26 (Apr 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e833a539-a42d-4f0c-8e67-53ec7ade0945.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "360 ONE WAM Annual Report FY2024-25",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5d6db713-b2a7-45b5-9ba4-b64884457a11.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "360 ONE WAM Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c992fad1-1e9c-4226-a1d0-6d22d7cfdc16.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY26 (Oct 2025)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a9f3d43-86c2-4f64-93a3-f1a5b46744bf.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q2 FY26 (Oct 2025)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=418b214d-1ce6-4ada-898d-cbcccd5821c4.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY27 (Oct 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8f2076b5-bfcf-41d6-a215-abae55aacba1.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Investor presentation, Q1 FY27 (Jul 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f69cd54c-9a0a-4d2c-8a94-dd1273a0fa62.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

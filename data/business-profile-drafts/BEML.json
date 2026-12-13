@@ -1,0 +1,364 @@
+{
+ "company": "BEML",
+ "company_name": "BEML",
+ "prepared_on": "2026-12-04",
+ "review_status": "user_approved",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-12-04",
+ "about_company": {
+  "about_long": "BEML Limited is a Schedule 'A' public sector company under the Ministry of Defence; the Government of India owns 54.03%. It works in three verticals: Mining & Construction (dump trucks, dozers and excavators, mostly for Coal India), Defence & Aerospace (high-mobility trucks for missile and radar systems, recovery vehicles, mine ploughs and aerospace structures) and Rail & Metro (metro cars, Vande Bharat sleeper trains, coaches, EMUs and high-speed trains). In FY26 they made up 41%, 35% and 24% of revenue of ₹4,351 Cr. Most orders are won in open tenders against firms such as Caterpillar, Komatsu and Alstom, so revenue follows order wins and delivery timing, and the fourth quarter carried 41% of FY26 revenue. The order book stood at a record ₹21,388 Cr at the end of September 2026, about five times FY26 revenue.",
+  "about_short": "Ministry of Defence PSU making mining machines, military vehicles and metro and rail coaches",
+  "what_changed": {
+   "text": "Mining & Construction was 54% of FY25 revenue, 41% in FY26 and 26% in H1 FY27. Defence & Aerospace rose from 27% to 35% in FY26 on record defence revenue of ₹1,522 Cr, and Rail & Metro was 45% of H1 FY27 revenue (₹899 Cr against ₹253 Cr a year earlier). Half-year shares swing with delivery timing, since the fourth quarter alone carried 41% of FY26 revenue.",
+   "period": "FY25 to H1 FY27",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+     "label": "BEML Investors Meet presentation, 4 Dec 2026",
+     "locator": "Slides 3 and 20"
+    },
+    {
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9a50370d-8d7d-4e83-a4bb-a4b7d9e64d8c.pdf",
+     "label": "BEML Q4 FY26 investor presentation",
+     "locator": "Slide 17"
+    }
+   ],
+   "headline": "Mining & Construction lost its majority as Defence and Rail & Metro took over"
+  },
+  "business_facts": [
+   {
+    "text": "Management said in August 2026 that about 80% of BEML's mining equipment goes to Coal India and its subsidiaries, and the FY26 annual report lists heavy dependence on Coal India and government contracts as a risk. Other domestic customers are the Ministry of Defence, the Ministry of Railways, defence PSUs, ISRO, DRDO and metro rail corporations in Delhi, Bengaluru, Jaipur, Mumbai and Chennai; overseas buyers are mainly national governments and state-owned companies.",
+    "title": "Coal India group takes about 80% of BEML's mining equipment",
+    "period": "FY26 to Aug 2026",
+    "metrics": [
+     {
+      "unit": "% of mining equipment",
+      "label": "Coal India group (about 80%)",
+      "value": 80
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bemlindia.in/wp-content/uploads/2026/08/InvestorsCall-ElaraSec-BEML-Aug13-2026.pdf",
+      "label": "BEML investor call transcript, 13 Aug 2026"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "BRSR, types of customers"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "Exports were ₹176.50 Cr in FY26 (₹75.53 Cr shipped abroad plus ₹100.98 Cr of deemed exports), 4.25% of turnover, against ₹298.82 Cr in FY25. The export order book reached a record $115.1 million at 30 September 2026, about 60% from Africa (led by a $59.7 million metro order) and 36% from West Asia. BEML has exported over 1,400 machines to 73 countries.",
+    "title": "Exports were 4.25% of FY26 turnover",
+    "period": "FY26; export order book at 30 Sep 2026",
+    "metrics": [
+     {
+      "unit": "% of turnover",
+      "label": "Exports incl. deemed, FY26",
+      "value": 4.25
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "Directors' Report, Exports; BRSR"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slides 6 and 14"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "BEML builds at four complexes: Bengaluru (rail and metro coaches), Kolar Gold Fields (earth movers, hydraulics and powerline, heavy fabrication), Mysuru (trucks, engines and aerospace) and Palakkad (high-mobility trucks and bridge systems). Sales and service run through 3 zonal, 12 regional and 16 district offices and 7 activity centres.",
+    "title": "Four manufacturing complexes and a national service network",
+    "period": "FY26",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "Management Discussion & Analysis"
+     }
+    ],
+    "category": "footprint"
+   },
+   {
+    "text": "By December 2026 BEML had delivered more than 34,100 mining and construction machines, 18,100 rail coaches and 900 EMUs, 2,190 metro cars, 9,720 high-mobility vehicles and 29,480 engines. Management says spares and service for this fleet earn the highest margins in every vertical, followed by exports.",
+    "title": "Delivered 2,190+ metro cars and 9,720+ high-mobility vehicles",
+    "period": "Cumulative to Dec 2026",
+    "metrics": [
+     {
+      "unit": "units delivered",
+      "label": "M&C machines (34,100+)",
+      "value": 34100
+     },
+     {
+      "unit": "units delivered",
+      "label": "Rail coaches (18,100+)",
+      "value": 18100
+     },
+     {
+      "unit": "units delivered",
+      "label": "High-mobility vehicles (9,720+)",
+      "value": 9720
+     },
+     {
+      "unit": "units delivered",
+      "label": "Metro cars (2,190+)",
+      "value": 2190
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 8"
+     },
+     {
+      "url": "https://www.bemlindia.in/wp-content/uploads/2026/08/InvestorsCall-ElaraSec-BEML-Aug13-2026.pdf",
+      "label": "BEML investor call transcript, 13 Aug 2026"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "Coach capacity was about 200-250 a year in February 2026. The ADITYA high-speed train facility, about ₹250 Cr, has been inaugurated and adds about 100 metro coaches a year, or 50-70 high-speed coaches. The BRAHMA rolling-stock plant at Bhopal (₹1,500 Cr in two phases, 148 acres) had its foundation stone laid, but construction had not started by August 2026; management expects 300-350 coaches a year once it runs.",
+    "title": "New rail plants: ADITYA running, BRAHMA at Bhopal not yet built",
+    "period": "Feb 2026 to Aug 2026",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=af7b929a-d4df-4e23-9112-8838e511ec9c.pdf",
+      "label": "BEML Q3 FY26 earnings call transcript, 12 Feb 2026"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65efdcc5-1d39-4b8d-ae3c-10781cafefb5.pdf",
+      "label": "BEML Q4 FY26 earnings call transcript, June 2026"
+     },
+     {
+      "url": "https://www.bemlindia.in/wp-content/uploads/2026/08/InvestorsCall-ElaraSec-BEML-Aug13-2026.pdf",
+      "label": "BEML investor call transcript, 13 Aug 2026"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 5"
+     }
+    ],
+    "category": "expansion"
+   },
+   {
+    "text": "BEML has no assured orders from the Government, unlike some other defence PSUs. The FY26 annual report puts sales won in competition at 60% in the chairman's message and over 73% in its strengths list; in June 2025 the CMD put it at 87% of orders. Named rivals are Caterpillar, Komatsu and Tata Hitachi in mining, Alstom and CAF in metro, and Mahindra and Bharat Forge in defence.",
+    "title": "Most orders are won in open competition",
+    "period": "FY25 to FY26",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "Chairman's message; MD&A strengths and weaknesses"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "The order book rose from ₹15,896 Cr at the end of FY26 to ₹21,388 Cr at 30 September 2026, about 4.9 times FY26 revenue, helped by NHSRCL's ₹5,432 Cr high-speed train order.",
+    "title": "Order book reached a record ₹21,388 Cr in September 2026",
+    "period": "Mar 2026 to Sep 2026",
+    "metrics": [
+     {
+      "unit": "₹ Cr",
+      "label": "Order book, Mar 2026",
+      "value": 15896
+     },
+     {
+      "unit": "₹ Cr",
+      "label": "Order book, Sep 2026",
+      "value": 21388
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9a50370d-8d7d-4e83-a4bb-a4b7d9e64d8c.pdf",
+      "label": "BEML Q4 FY26 investor presentation",
+      "locator": "Slide 12"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slides 13 and 25"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "Deliveries bunch at the year end: the fourth quarter carried 39%, 36%, 37%, 41% and 41% of revenue in FY22 to FY26, and the first quarter is the smallest (₹634 Cr of ₹4,351 Cr in FY26). A quarter is best compared with the same quarter a year earlier.",
+    "title": "Revenue is back-ended: Q4 was 41% of FY26",
+    "period": "FY22 to FY26",
+    "metrics": [
+     {
+      "unit": "% of annual revenue",
+      "label": "Q4 share, FY22",
+      "value": 39
+     },
+     {
+      "unit": "% of annual revenue",
+      "label": "Q4 share, FY23",
+      "value": 36
+     },
+     {
+      "unit": "% of annual revenue",
+      "label": "Q4 share, FY24",
+      "value": 37
+     },
+     {
+      "unit": "% of annual revenue",
+      "label": "Q4 share, FY25",
+      "value": 41
+     },
+     {
+      "unit": "% of annual revenue",
+      "label": "Q4 share, FY26",
+      "value": 41
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 21"
+     }
+    ],
+    "category": "business_model"
+   }
+  ],
+  "business_intro": "BEML designs and builds heavy equipment for government-led buyers: mining machines such as dump trucks, dozers and excavators, mostly for Coal India; defence vehicles and aerospace parts for the Ministry of Defence, DRDO and defence PSUs; and rolling stock such as metro cars and sleeper and high-speed trains for the railways and metro corporations. It earns revenue by winning tenders, building in four factory complexes at Bengaluru, Kolar Gold Fields, Mysuru and Palakkad, and selling spares and service to the fleet it has delivered.",
+  "company_timeline": [
+   {
+    "year": 1964,
+    "title": "Founded on 11 May 1964",
+    "detail": "BEML was established on 11 May 1964. It is a Schedule 'A' public sector company under the Ministry of Defence.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 3"
+     }
+    ]
+   },
+   {
+    "year": 2022,
+    "title": "Demerges surplus land into BEML Land Assets",
+    "detail": "The Ministry of Corporate Affairs approved the scheme on 28 July 2022, with an appointed date of 25 August 2022, moving surplus and non-core assets out ahead of the Government's planned sale of a 26% stake. The Government still held 54.03% on 30 November 2026.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "Directors' Report, Strategic Disinvestment"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 17"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Commissions India's first 21 cu.m electric rope shovel",
+    "detail": "Designed from scratch in about three years, the 750-tonne rope shovel for Coal India was assembled at site and opened for production on 29 April 2025.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65efdcc5-1d39-4b8d-ae3c-10781cafefb5.pdf",
+      "label": "BEML Q4 FY26 earnings call transcript, June 2026"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9a50370d-8d7d-4e83-a4bb-a4b7d9e64d8c.pdf",
+      "label": "BEML Q4 FY26 investor presentation",
+      "locator": "Slide 12"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Rolls out its first indigenous HMV 12x12",
+    "detail": "BEML earlier assembled the 12x12 truck, which carries missile and radar systems, from imported kits. The indigenous version passed testing at DRDO's VRDE and was cleared for bulk production.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65efdcc5-1d39-4b8d-ae3c-10781cafefb5.pdf",
+      "label": "BEML Q4 FY26 earnings call transcript, June 2026"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Launches the Vande Bharat Sleeper train",
+    "detail": "The BEML-designed train was dedicated to the nation by the Prime Minister on 17 January 2026 at Malda, West Bengal.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9a50370d-8d7d-4e83-a4bb-a4b7d9e64d8c.pdf",
+      "label": "BEML Q4 FY26 investor presentation",
+      "locator": "Slide 12"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+      "label": "BEML Annual Report 2025-26",
+      "locator": "Chairman's message"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Wins its largest order: 16 high-speed trains",
+    "detail": "NHSRCL ordered supply and maintenance of 16 high-speed trains worth ₹5,432 Cr, BEML's highest-ever single order; in June 2026 the order was still to be finalised.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+      "label": "BEML Investors Meet presentation, 4 Dec 2026",
+      "locator": "Slide 13"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65efdcc5-1d39-4b8d-ae3c-10781cafefb5.pdf",
+      "label": "BEML Q4 FY26 earnings call transcript, June 2026"
+     }
+    ]
+   }
+  ]
+ },
+ "about_sources": [
+  {
+   "label": "BEML Investors Meet presentation, 4 Dec 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a574c09-6038-4870-b808-7ef6def15f68.pdf",
+   "locator": "company background, timeline and facts"
+  },
+  {
+   "label": "BEML Q4 FY26 investor presentation",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9a50370d-8d7d-4e83-a4bb-a4b7d9e64d8c.pdf",
+   "locator": "company background, timeline and facts"
+  },
+  {
+   "label": "BEML investor call transcript, 13 Aug 2026",
+   "url": "https://www.bemlindia.in/wp-content/uploads/2026/08/InvestorsCall-ElaraSec-BEML-Aug13-2026.pdf",
+   "locator": "company background, timeline and facts"
+  },
+  {
+   "label": "BEML Annual Report 2025-26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/806b7adc-754b-4676-a319-3faff84e3e0f.pdf",
+   "locator": "company background, timeline and facts"
+  },
+  {
+   "label": "BEML Q3 FY26 earnings call transcript, 12 Feb 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=af7b929a-d4df-4e23-9112-8838e511ec9c.pdf",
+   "locator": "company background, timeline and facts"
+  },
+  {
+   "label": "BEML Q4 FY26 earnings call transcript, June 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65efdcc5-1d39-4b8d-ae3c-10781cafefb5.pdf",
+   "locator": "company background, timeline and facts"
+  }
+ ]
+}

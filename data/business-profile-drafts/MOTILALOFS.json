@@ -1,0 +1,308 @@
+{
+  "company": "MOTILALOFS",
+  "company_name": "Motilal Oswal Financial Services",
+  "prepared_on": "2026-12-04",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-30",
+  "about_company": {
+    "about_short": "Indian capital-markets group: broking, mutual funds and alternates, private wealth, investment banking and home loans.",
+    "about_long": "Motilal Oswal Financial Services runs four operating businesses and a treasury book. Asset & Private Wealth Management (mutual funds, PMS/AIF, private equity, real estate and credit funds, and wealth advice to rich families) earned 42% of the four businesses' FY26 net revenue, Wealth Management (retail broking, product distribution and margin trade funding) 38%, Capital Markets (institutional broking, research and investment banking) 12% and Housing Finance (affordable home loans) 8%. Revenue comes from fees on assets managed and advised, brokerage, distribution commissions and interest on margin and home loans; 60% of FY26 net revenue was annual recurring revenue, rising to 66% in H1 FY27. The treasury book, ₹11,346 Cr in Sep-26 and invested largely in the group's own funds, sits outside operating profit, so reported profit swings with markets: FY26 operating PAT was ₹2,360 Cr against total PAT including OCI of ₹2,043 Cr. Founded in 1987 as a sub-broker and listed in 2007, the company is 67.54% owned by its promoter group (Mar-26).",
+    "business_intro": "Motilal Oswal is a capital-markets group that earns fees for managing and advising on investors' money (mutual funds, alternates and private wealth), brokerage and distribution commissions from retail investors, interest on margin and home loans, and research and deal fees from institutions and companies. It also invests its own surplus capital, mostly in its own funds, and reports that book separately from its operating profit.",
+    "company_timeline": [
+      {
+        "year": 1987,
+        "title": "Founded as a sub-broking outfit",
+        "detail": "Started with ₹1 lakh of net worth as a sub-broker (Prudential Portfolio Services); retail and institutional equities broking followed in 1990-95.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+            "locator": "Slide 4, Net Worth Trend"
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "title": "Raises private equity and enters investment banking",
+        "detail": "Capital raised from private equity investors; the group entered investment banking, private equity and wealth management.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+            "locator": "Slide 4, Net Worth Trend"
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "title": "Lists through an IPO subscribed 26.4 times",
+        "detail": "The company has raised no external equity capital since the 2007 IPO; growth has been funded from retained profits.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+            "locator": "Slides 4 and 7"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "title": "Asset management arm launches its first mutual fund",
+        "detail": "Motilal Oswal Asset Management Company launched its maiden mutual fund offering.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+            "locator": "Slide 4, Net Worth Trend"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "title": "Enters affordable housing finance; starts treasury book",
+        "detail": "Entered affordable housing finance and began deploying free cash flows into treasury investments, a book that reached ₹11,346 Cr by Sep-26.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+            "locator": "Slide 4, Net Worth Trend"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Receives SEBI licence to act as a custodian",
+        "detail": "Approval received in Q2 FY27 (Jul-Sep 2026), the first custody licence to a non-bank in more than a decade per the company; operations are to start from Q4 FY27.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+            "locator": "Custodian licence slide"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "The annual report states that no single customer in any segment exceeds ten percent of group revenue. The client base is retail-heavy: 16.1 mn+ clients across businesses in Sep-26 (15.5 mn+ in FY26; counted business by business), including about 1.6 mn active broking clients in Wealth Management.",
+        "title": "No customer is 10% of revenue; 16.1 mn+ clients",
+        "period": "FY26 and Sep-26",
+        "metrics": [
+          {
+            "unit": "mn clients",
+            "label": "Total clients, FY26 (15.5 mn+)",
+            "value": 15.5
+          },
+          {
+            "unit": "mn clients",
+            "label": "Total clients, Sep-26 (16.1 mn+)",
+            "value": 16.1
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1cec0b8-dcb1-4dce-9765-3172c7fbacea.pdf",
+            "label": "Annual Report 2025-26",
+            "locator": "Note 51, Segment Reporting"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "The group reports a single domestic geography: operations are concentrated in India. Wealth Management reaches 95% of the country's pin codes through branches and 7,464 external wealth managers (Sep-26), and about 30%+ of the asset manager's non-digital sales come from beyond the top 10 markets.",
+        "title": "India only, reaching 95% of pin codes",
+        "period": "FY26 and Sep-26",
+        "metrics": [
+          {
+            "unit": "% of pin codes",
+            "label": "Pin codes reached (95%)",
+            "value": 95
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1cec0b8-dcb1-4dce-9765-3172c7fbacea.pdf",
+            "label": "Annual Report 2025-26",
+            "locator": "Note 51, Segment Reporting"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "FY26 net operating revenue of ₹5,914 Cr split into net interest income 31%, management and advisory fees 26%, brokerage 23%, distribution fees 16% and other operating revenue 4%. Brokerage was 36% in FY22; in H1 FY27 it was 22% while management and advisory fees reached 31%.",
+        "title": "Fees and interest now earn more than brokerage",
+        "period": "FY22 to H1 FY27",
+        "metrics": [
+          {
+            "unit": "% of FY26 net revenue",
+            "label": "Net interest income",
+            "value": 31
+          },
+          {
+            "unit": "% of FY26 net revenue",
+            "label": "Management & advisory fees",
+            "value": 26
+          },
+          {
+            "unit": "% of FY26 net revenue",
+            "label": "Brokerage",
+            "value": 23
+          },
+          {
+            "unit": "% of FY26 net revenue",
+            "label": "Distribution fees",
+            "value": 16
+          },
+          {
+            "unit": "% of FY26 net revenue",
+            "label": "Other operating revenue",
+            "value": 4
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+            "locator": "Revenue stream wise break-up"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "The group invests surplus profit in a treasury book, largely in its own funds: ₹11,346 Cr in Sep-26, with a 17.1% XIRR since FY14 per the company. Its mark-to-market gains and losses are kept out of operating PAT: treasury PAT including OCI was a loss of ₹317 Cr in FY26 and a gain of ₹1,257 Cr in H1 FY27.",
+        "title": "A ₹11,346 Cr treasury book sits beside the businesses",
+        "period": "FY26 to H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+            "label": "Investor presentation, Q4 FY26 (29 Apr 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=03a21911-d1fe-4ec9-9033-739fbc8ec35f.pdf",
+            "label": "Earnings call transcript, Q1 FY27"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Margin trade funding and loans sit on the balance sheet: the Wealth Management loan book was ₹10,197 Cr, private-wealth lending ₹7,333 Cr and home-loan AUM ₹6,476 Cr in Sep-26, against borrowings of ₹26,842 Cr (₹21,255 Cr in Mar-26). In FY26, operating cash flow was −₹6,071 Cr as loans rose ₹3,323 Cr and fixed deposits over three months ₹4,425 Cr, funded by commercial paper and debentures.",
+        "title": "Loan books are funded with borrowings, absorbing cash",
+        "period": "FY26 and Sep-26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1cec0b8-dcb1-4dce-9765-3172c7fbacea.pdf",
+            "label": "Annual Report 2025-26",
+            "locator": "Consolidated Cash Flow Statement"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "The asset manager runs about ₹2 lakh Cr of mutual fund, PMS and AIF assets (Sep-26) with a 2.7% share of mutual fund AUM. Its share of industry net sales was 5.7% in FY26, 3.7% in Q1 FY27 and 6.0% in Sep-26; 10 of its 11 strategies beat their benchmark over three years.",
+        "title": "Mutual fund flows run ahead of a 2.7% AUM share",
+        "period": "FY26 to Sep-26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+            "locator": "Asset Management market share table"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "Private Wealth Management serves HNI and UHNI families with a net worth of ₹5 Cr+, including 400+ Hurun UHNI families, through 443 relationship managers. Client AUM was ₹2.96 lakh Cr in Sep-26, up 58% YoY, and its lending book ₹7,333 Cr.",
+        "title": "Private wealth: 443 RMs manage ₹2.96 lakh Cr",
+        "period": "Sep-26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+            "locator": "Private Wealth Management slides"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "Institutional equities covers 403 companies across 32 sectors, about 76% of India's market cap, for 915 institutional clients. Investment banking completed 41 deals worth ₹99,000 Cr+ in H1 FY27 and ranked #1 in QIPs.",
+        "title": "Research covers 403 companies; #1 in QIPs in H1 FY27",
+        "period": "H1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+            "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+            "locator": "Capital Markets slides"
+          }
+        ],
+        "category": "capabilities"
+      }
+    ],
+    "what_changed": {
+      "text": "Asset management became the largest profit contributor in Q2 FY27 at 43% of operating PAT. Annual recurring revenue rose from 54% of net revenue in FY25 to 60% in FY26 and 66% in H1 FY27, while brokerage fell from 28% to 23% and 22% as retail broking revenue stalled under F&O rule changes and flat markets.",
+      "period": "FY25 to H1 FY27",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+          "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)"
+        },
+        {
+          "url": "https://www.motilaloswal.com/content/dam/mofsl-website-adobe/investor-relations/26-27q2ct-q2fy27.pdf",
+          "label": "Earnings call transcript, Q2 FY27"
+        }
+      ],
+      "headline": "Asset management overtook broking as the profit engine"
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Investor presentation, Q4 FY26 (29 Apr 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2ee19565-4e62-4415-bbe0-7f6e7bd12492.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Results press release and investor presentation, Q2 FY27 (29 Oct 2026)",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=39d9cbd5-ac45-42b9-949e-f148b475d938.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Annual Report 2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d1cec0b8-dcb1-4dce-9765-3172c7fbacea.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q1 FY27",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=03a21911-d1fe-4ec9-9033-739fbc8ec35f.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Earnings call transcript, Q2 FY27",
+      "url": "https://www.motilaloswal.com/content/dam/mofsl-website-adobe/investor-relations/26-27q2ct-q2fy27.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

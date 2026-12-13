@@ -1,4 +1,11 @@
 {
+  "360ONE": {
+    "site": "https://www.360.one/",
+    "siteFrom": "company.website",
+    "tier": "picked",
+    "source": "https://www.360.one/assets/icons/360-one-brand-logo-black.svg",
+    "fetchedAt": "2026-12-04"
+  },
   "AARTIDRUGS": {
     "site": "http://www.aartidrugs.com/",
     "siteFrom": "screener",
@@ -54,6 +61,13 @@
     "tier": "icon",
     "source": "https://www.ambergroupindia.com/wp-content/uploads/2025/02/cropped-Amber-Logo-Favicon-180x180.png",
     "fetchedAt": "2026-10-29"
+  },
+  "ANANDRATHI": {
+    "site": "https://www.anandrathiwealth.in/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "google-favicon",
+    "fetchedAt": "2026-12-04"
   },
   "APARINDS": {
     "site": "http://www.apar.com/",
@@ -115,6 +129,13 @@
     "source": "https://belriseindustries.com/assets/site/images/logo.png",
     "fetchedAt": "2026-10-29"
   },
+  "BEML": {
+    "site": "https://www.bemlindia.in/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.bemlindia.in/wp-content/uploads/2025/02/FAV_icon-150x150-1.png",
+    "fetchedAt": "2026-12-04"
+  },
   "BETA": {
     "site": "http://www.betadrugslimited.com/",
     "siteFrom": "screener",
@@ -164,6 +185,13 @@
     "tier": "favicon-32",
     "source": "https://concordbiotech.com/wp-content/uploads/2025/01/favicon.png",
     "fetchedAt": "2026-10-29"
+  },
+  "CORONA": {
+    "site": "https://www.coronaremedies.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.coronaremedies.com/wp-content/uploads/2022/05/new-logo-google.png",
+    "fetchedAt": "2026-12-13"
   },
   "CRAFTSMAN": {
     "tier": "favicon-32",
@@ -264,6 +292,13 @@
     "source": "https://www.goodluckindia.com/assets/favicon.jpg",
     "fetchedAt": "2026-10-29"
   },
+  "GREAVESCOT": {
+    "site": "https://www.greavescotton.com/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "https://www.greavescotton.com/favicon.ico",
+    "fetchedAt": "2026-12-04"
+  },
   "GRSE": {
     "site": "https://grse.in/",
     "siteFrom": "company.website",
@@ -282,6 +317,13 @@
     "tier": "icon",
     "source": "https://happyforgingsltd.com/wp-content/uploads/2023/09/favicon.png",
     "fetchedAt": "2026-10-29"
+  },
+  "HEGAM": {
+    "site": "https://www.hegadvancedmaterials.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.hegadvancedmaterials.com/images/HEGAM-icon.png",
+    "fetchedAt": "2026-12-04"
   },
   "HFCL": {
     "tier": "icon",
@@ -420,6 +462,13 @@
     "source": "https://krblrice.com/wp-content/uploads/2024/08/cropped-krbl_fav-180x180.png",
     "fetchedAt": "2026-11-20"
   },
+  "KRISHNADEF": {
+    "site": "https://www.krishnaallied.com/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "google-favicon",
+    "fetchedAt": "2026-12-13"
+  },
   "KRN": {
     "site": "http://www.krnheatexchanger.com/",
     "siteFrom": "screener",
@@ -452,6 +501,13 @@
     "source": "https://macpowercnc.com/wp-content/uploads/2026/08/android-chrome-192x192-1.png",
     "fetchedAt": "2026-10-29"
   },
+  "MANAKCOAT": {
+    "site": "https://www.manaksiacoatedmetals.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.manaksiacoatedmetals.com/fav.ico",
+    "fetchedAt": "2026-12-13"
+  },
   "MANORAMA": {
     "tier": "icon",
     "source": "https://manoramagroup.co.in/img/favicon.png",
@@ -483,6 +539,20 @@
     "tier": "icon",
     "source": "https://static.wixstatic.com/media/01ef4d_0da61b5b85714dda8c2aa9b327baba27%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/01ef4d_0da61b5b85714dda8c2aa9b327baba27%7Emv2.png",
     "fetchedAt": "2026-10-29"
+  },
+  "MOTILALOFS": {
+    "site": "https://www.motilaloswal.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.motilaloswal.com/favicon.ico",
+    "fetchedAt": "2026-12-04"
+  },
+  "MSUMI": {
+    "site": "https://www.mswil.motherson.com/",
+    "siteFrom": "company.website",
+    "tier": "favicon-32",
+    "source": "google-favicon",
+    "fetchedAt": "2026-12-13"
   },
   "MTARTECH": {
     "tier": "favicon-32",
@@ -542,6 +612,13 @@
     "source": "https://omnitecheng.com/wp-content/themes/tf_child/images/favicon.png",
     "fetchedAt": "2026-10-29"
   },
+  "ONEPOINT": {
+    "site": "https://www.1point1.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://cdn.prod.website-files.com/67ab7d8cb75ff3a997dd4044/67c1e55f8ee1056d010a849e_1P1%20Favicon%20(1).png",
+    "fetchedAt": "2026-12-13"
+  },
   "OSWALPUMPS": {
     "site": "https://oswalpumps.com/",
     "siteFrom": "screener",
@@ -556,12 +633,26 @@
     "source": "https://assetscdn1.paytm.com/images/catalog/view_item/2832559/1725599834382.png",
     "fetchedAt": "2026-10-29"
   },
+  "PDSL": {
+    "site": "https://www.pdsltd.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://pdsltd.com/wp-content/uploads/2025/10/favicon.png",
+    "fetchedAt": "2026-12-04"
+  },
   "PGEL": {
     "site": "https://pgel.in/",
     "siteFrom": "screener",
     "tier": "picked",
     "source": "https://pgel.in/assets/images/favicon/favicon.png",
     "fetchedAt": "2026-11-09"
+  },
+  "PGIL": {
+    "site": "https://www.pearlglobal.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.pearlglobal.com/wp-content/uploads/2021/08/cropped-site-identity-180x180.png",
+    "fetchedAt": "2026-12-13"
   },
   "PINELABS": {
     "tier": "favicon-32",

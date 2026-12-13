@@ -107,3 +107,23 @@ with `promote_business_profile.py` after the business snapshot re-import, which
 restored the review record. Customer concentration is not disclosed, so the
 customer fact describes the dealer and retail channel instead.
 Rollback backup: `concallyser/data/analysis/section_fix_backups/RRKABEL_2026-10-06/business_profile_backup.json`.
+
+## Greaves Cotton and HEG Advanced Materials — 4 December 2026 (new coverage)
+
+Built in the by-hand onboards (no deep-track) from each company's issuer documents
+(concallyser `section_fix_backups/<CODE>_2026-12-04/`); both backgrounds are already
+live inside `business_snapshot.about_company`. User-approved 4 December 2026; review
+records written by `promote_business_profile.py` (rollback backup:
+`concallyser/data/analysis/section_fix_backups/business_profile_promote_2026-12-04_GREAVESCOT_HEGAM.json`).
+
+- **GREAVESCOT** uses the Q4 FY26 – Q2 FY27 calls and decks and the FY25 / FY26 annual
+  reports. Consolidated view: engines, gensets and Excel Controlinkage as the core,
+  Greaves Electric Mobility (Ampere) as the investee. The French microcar OEM is the largest
+  export engine customer, not the largest overall; the "63%" figure on the Q4 FY26 call is
+  read two ways there and is not used as a market share. GEML's IPO is described as planned,
+  with no date.
+- **HEGAM** is on a post-demerger basis: the graphite-electrode business left for the new
+  HEG Ltd on 1 September 2026, so the background covers hydro and wind power, REPlus
+  (battery packs and storage, 74% owned) and TACC (anode plant under construction). The
+  Jan 2026 demerger webinar and the Jul 2026 roadshow deck are labelled as such, not as
+  quarterly results documents. Electrode history appears only in the 2026 timeline entry.
