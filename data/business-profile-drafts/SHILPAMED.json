@@ -1,0 +1,284 @@
+{
+ "company": "SHILPAMED",
+ "company_name": "Shilpa Medicare Limited",
+ "prepared_on": "2026-11-12",
+ "review_status": "draft_step6_patch_pending_user_review",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-11-11",
+ "about_company": {
+  "about_short": "Shilpa Medicare develops and manufactures APIs, formulations, biologics, and offers CDMO services globally.",
+  "about_long": "Shilpa Medicare Limited is a vertically integrated pharmaceutical company with over 35 years of track record. It operates across three main segments: API (active pharmaceutical ingredients including oncology, non-oncology, peptides, and polymers), Formulations (finished dosage forms such as tablets, injectables, transdermal patches, and oral dissolving films), and Biologics (biosimilars, novel biologics, recombinant human albumin, and CDMO services for biologics). The company serves customers in 70+ countries, with regulatory approvals from USFDA, EU GMP, and other global agencies. Revenue is generated through product sales, profit-sharing arrangements, licensing income, and CDMO fees. Shilpa differentiates itself through complex, limited-competition products and integrated manufacturing capabilities across small molecules and biologics.",
+  "business_intro": "Shilpa Medicare makes active pharmaceutical ingredients (APIs), finished medicines and biologics, and also does contract development and manufacturing (CDMO) for other drug companies. It sells to customers in 70+ countries. Revenue comes from product sales, profit-sharing arrangements, licensing income and CDMO fees.",
+  "company_timeline": [
+   {
+    "year": 1987,
+    "title": "Shilpa Medicare established",
+    "detail": "The company describes a 35+ year track record.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dd699d43-b02c-49b7-a8ba-9fad8f28b415.pdf",
+      "label": "Q1 FY26 investor presentation, company snapshot",
+      "locator": "Company snapshot slide"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "title": "Nilotinib launched in the EU as the sole generic",
+    "detail": "Launched in the quarter ended December 2024 (Q3 FY25). Other generics began entering by Q2 FY27; management said it saw no big change in numbers yet, because the product is sold through tenders that run one to three years.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f7b8099b-2683-49d5-8ce3-cfec419b30d8.pdf",
+      "label": "Q3 FY25 investor presentation, CEO commentary",
+      "locator": "Management commentary"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+      "label": "Q2 FY27 earnings call transcript, Q&A on Nilotinib competition",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "NorUDCA launched in India under its own brand, Noduca",
+    "detail": "Launched in Q3 FY26 (October to December 2025), alongside marketing partnerships with 3 large Indian companies.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0f646961-62a0-4a72-b502-e3540ce604b9.pdf",
+      "label": "Q3 FY26 investor presentation, NorUDCA slide",
+      "locator": "NorUDCA slide"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "OLC block commissioned; rotigotine filed in US",
+    "detail": "Both in Q4 FY26 (January to March 2026).",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33c87f15-3d6d-4a67-a887-1f40772259bf.pdf",
+      "label": "Q4 FY26 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+      "label": "Q4 FY26 investor presentation, product pipeline",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "ADC drug-substance GMP facility commissioned at Dharwad",
+    "detail": "Reported as commissioned in the Q1 FY27 deck (April to June 2026); the Q4 FY26 deck had expected it in Q1 FY27.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab43b0e-31f7-4565-8197-60d8aa5dba4a.pdf",
+      "label": "Q1 FY27 investor presentation, Integrated CDMO slide",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+      "label": "Q4 FY26 investor presentation, Integrated CDMO slide",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Credit rating raised from A+ to AA-",
+    "detail": "Announced in the Q1 FY27 results deck (August 2026).",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab43b0e-31f7-4565-8197-60d8aa5dba4a.pdf",
+      "label": "Q1 FY27 investor presentation, financial summary",
+      "locator": null
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "text": "Revenue INR 1,549 cr, up 18% on FY25 (INR 1,310 cr). EBITDA INR 445 cr, a 29% margin (26% in FY25).",
+    "title": "FY26 scale and margin",
+    "period": "FY26 (April 2025 to March 2026), consolidated",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+      "label": "Q4 FY26 investor presentation, FY26 financial performance",
+      "locator": "FY26 financial performance slide"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "API INR 769 cr (49%), Formulations INR 618 cr (40%), Biologics INR 150 cr (10%), Others INR 12 cr (1%), out of INR 1,549 cr. API here is sales to outside customers; captive supply to Shilpa's own formulations is excluded.",
+    "title": "Revenue by division, external sales",
+    "period": "FY26, share of consolidated revenue of INR 1,549 cr",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+      "label": "Q4 FY26 investor presentation, FY26 revenue break-up",
+      "locator": "FY26 financial performance slide"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "Total income INR 1,007 cr, up 44% on H1 FY26 (INR 700 cr). EBITDA INR 290 cr, a 29% margin (30% in H1 FY26). In Q2 FY27 alone, total income was INR 538 cr, up 45% on Q2 FY26 (INR 372 cr), and gross margin was 65%, against 71% in Q1 FY27; management pointed to higher API sales and higher API raw-material costs. Q2 FY27 consolidated figures include subsidiary FTF Pharma only to 8 September 2026; the company says revenue, EBITDA and profit before tax are lower by INR 2.78 cr, INR 4.32 cr and INR 3.75 cr than with a full quarter.",
+    "title": "H1 FY27 scale",
+    "period": "H1 FY27 (April to September 2026), consolidated",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, Q2 and H1 FY27 financial performance",
+      "locator": "Financial performance slides"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+      "label": "Q2 FY27 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/61dc68b3-cc08-4c26-9e0b-b56a1e5d9899.pdf",
+      "label": "Q2 FY27 financial results, notes to the consolidated results",
+      "locator": "Note 6"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "API CDMO revenue was about INR 110 cr in FY26, roughly 7% of INR 1,549 cr revenue. It is counted within the divisions, not as a separate segment. One CDMO programme is commercial, against 25+ NCE client programmes; 4 are under registration with regulators and 2 are in Phase III (Q2 FY27 call). A wider line the deck calls Specialty CDMO (API CDMO, peptide and polymer together) grew about 36% year on year in Q2 FY27; it is not additive with the INR 110 cr figure.",
+    "title": "CDMO sits inside the divisions",
+    "period": "FY26 (API CDMO); programme counts as of the Q2 FY27 call",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33c87f15-3d6d-4a67-a887-1f40772259bf.pdf",
+      "label": "Q4 FY26 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+      "label": "Q2 FY27 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, CDMO programme status and API slides",
+      "locator": null
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "400+ R&D personnel and 500+ regulatory filings across the world, with 10+ regulator-approved manufacturing and R&D facilities.",
+    "title": "R&D and regulatory depth",
+    "period": "As stated in the Q2 FY27 deck (November 2026)",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, company snapshot",
+      "locator": "Company snapshot slide"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "Worldwide presence in 70+ countries. Within formulations, Q2 FY27 revenue of INR 210 cr included Europe INR 82 cr, the US INR 35 cr and India INR 20 cr; the rest was other markets and licensing income.",
+    "title": "Customer reach",
+    "period": "Q2 FY27 deck (November 2026); regional split is Q2 FY27",
+    "metrics": [
+     {
+      "unit": "countries",
+      "label": "Countries (70+)",
+      "value": 70
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, company snapshot",
+      "locator": "Company snapshot slide"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, formulations revenue by market",
+      "locator": "Formulations (FDF) revenue slide"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "Net debt to EBITDA was 1.3x, against 6.7x in FY23. Net debt was INR 612 cr at the end of September 2026.",
+    "title": "Borrowings against earnings",
+    "period": "TTM to H1 FY27 (September 2026); FY23",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, financial summary",
+      "locator": "Net debt to EBITDA chart"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+      "label": "Q2 FY27 earnings call transcript, CFO remarks",
+      "locator": null
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "Reported ROCE is 13.3%, up from 8.8% in FY25 (the Q2 FY27 call rounds FY25 to 9%). Excluding capital put into biologics and novel biologics (NBE), which the company says are still being monetised, adjusted ROCE is 18.3% on the call and 18.2% on the same day's deck chart.",
+    "title": "Return on capital, reported and adjusted",
+    "period": "Q2 FY27 call (vs FY25); adjusted is TTM to H1 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+      "label": "Q2 FY27 earnings call transcript, CFO remarks",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+      "label": "Q2 FY27 investor presentation, financial summary",
+      "locator": "Adjusted ROCE chart"
+     }
+    ],
+    "category": "business_model"
+   }
+  ],
+  "what_changed": {
+   "text": "Share of consolidated revenue went from API 66%, Formulations 30%, Biologics 3% in FY24 to API 49%, Formulations 40%, Biologics 10% in FY26. EBITDA margin moved from 22% (FY24) to 29% (FY26). Net debt to EBITDA fell from 6.7x (FY23) to 1.3x (trailing twelve months to Q1 FY27).",
+   "period": "FY24 to FY26 for mix and margin; FY23 to Q1 FY27 for debt",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c2ede01c-3cbb-451a-9046-23cccaa25c3d.pdf",
+     "label": "Q4 FY24 investor presentation, FY24 revenue break-up",
+     "locator": "FY24 financial performance slide"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+     "label": "Q4 FY26 investor presentation, FY26 financial performance",
+     "locator": "FY26 financial performance slide"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab43b0e-31f7-4565-8197-60d8aa5dba4a.pdf",
+     "label": "Q1 FY27 investor presentation, financial summary",
+     "locator": "Net debt to EBITDA chart"
+    }
+   ],
+   "headline": "Mix moved from mostly API to three sizeable divisions, while margin rose and debt fell"
+  }
+ },
+ "about_sources": [
+  "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0f646961-62a0-4a72-b502-e3540ce604b9.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c2ede01c-3cbb-451a-9046-23cccaa25c3d.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dd699d43-b02c-49b7-a8ba-9fad8f28b415.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f7b8099b-2683-49d5-8ce3-cfec419b30d8.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/090e922e-f934-4f72-ba68-e81d7b7f89c7.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33c87f15-3d6d-4a67-a887-1f40772259bf.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54a4187b-8883-4b4e-a5f8-cb7f04797cab.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/61dc68b3-cc08-4c26-9e0b-b56a1e5d9899.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d8fbdf4d-cadc-4d71-b78c-359c6dc287ea.pdf",
+  "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab43b0e-31f7-4565-8197-60d8aa5dba4a.pdf"
+ ]
+}

@@ -1,0 +1,347 @@
+{
+  "company": "SBCL",
+  "company_name": "Shivalik Bimetal Controls Limited",
+  "prepared_on": "2026-11-13",
+  "review_status": "draft_pending_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-12",
+  "about_company": {
+    "about_short": "Precision materials manufacturer for electrical sensing, switching, and thermal control.",
+    "about_long": "Shivalik Bimetal Controls Limited (SBCL) makes shunt resistors (current-sensing parts made by electron-beam welding), thermostatic bimetals and, through its wholly owned subsidiary Shivalik Engineered Products, silver electrical contacts. These parts go into smart meters, switchgear, appliances, electric vehicles and energy-storage systems. Its three plants are all in Solan, Himachal Pradesh; it also holds a clad-metal joint venture (ICS) at Indore with ArcelorMittal, a sales subsidiary in Italy, and a Pune unit that began making bus-bar and cell-connector assemblies in 2026. It served 300+ OEM and Tier-1 customers in 38 countries in FY26, and exports were 56.66% of FY26 standalone revenue.",
+    "business_intro": "Shivalik makes small precision metal parts that sense current or react to heat inside electrical equipment: shunt resistors, thermostatic bimetals and, through a subsidiary, silver electrical contacts. Its buyers are makers of smart meters, switchgear, appliances and electric vehicles and their component suppliers, 300+ of them in 38 countries in FY26. It earns revenue by selling bonded metal strip and, increasingly, finished components cut and welded to each customer's design.",
+    "company_timeline": [
+      {
+        "year": 1986,
+        "title": "Starts its first plant, making thermostatic bimetals",
+        "detail": "Incorporated in June 1984 and converted into a public company in May 1986; the company calls the October 1986 plant the first in Asia to make thermostatic bimetals.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slide 8 (Timeline & Milestones)"
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "title": "Acquires electron-beam welding technology and know-how",
+        "detail": "Electron-beam welding is the process behind its shunt resistors; the company now builds its own welding machines.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slide 8 (Timeline & Milestones)"
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "title": "Launches shunt resistors as a product line",
+        "detail": "Shunts were 40.27% of FY26 product-line revenue (INR230.68 crore), level with bimetals.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slides 8-10"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "title": "Buys out JV partner Checon in the contacts business",
+        "detail": "Shivalik Engineered Products, a silver-contacts joint venture with Checon Corporation (USA) formed in 2006, has been a subsidiary since 12 April 2022 per the statutory subsidiary statement. The investor deck and management describe the buyout as a 2023 event.",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "Form AOC-1, PDF p.57"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2cf4bf6f-8751-4ce6-811b-86310e98bf40.pdf",
+            "label": "FY25 annual report",
+            "locator": "Form AOC-1, PDF p.60"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f70480b0-d42c-4af8-9f49-624550218e47.pdf",
+            "label": "Q1 FY24 earnings call (2 Aug 2023)",
+            "locator": "Q&A: 'a joint venture until about a year ago'"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slides 8, 12"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Sets up a sales subsidiary in Italy",
+        "detail": "Shivalik Bimetals Europe SRL, Milan, a wholly owned subsidiary from 10 October 2024, sells directly to European customers in place of agents.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2cf4bf6f-8751-4ce6-811b-86310e98bf40.pdf",
+            "label": "FY25 annual report",
+            "locator": "Directors' report, PDF p.53; AOC-1, PDF p.60"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "MD&A, PDF p.39"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Pune assembly unit gets consent to operate for Phase I",
+        "detail": "The Maharashtra Pollution Control Board consent, received after the June 2026 quarter, is valid to 30 June 2032. One cell-connecting programme is in mass production and two or three more are at advanced stages (Nov 2026 call). Management had said in August 2026 that the main facility would be fully running only in October; the Q2 FY27 deck says approvals for Phase II are still being sought.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6ab1623-428f-4579-9e19-2ed03ba98ffd.pdf",
+            "label": "Q1 FY27 investor presentation",
+            "locator": "Slides 17, 26"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5967f84b-294d-4fb1-aff1-7ffa983bd059.pdf",
+            "label": "Q1 FY27 earnings call (7 Aug 2026)",
+            "locator": "Printed p.2"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/844c18e9-69b0-4dc5-947e-a96cde62112f.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": "Slide 17"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f60a8d-098f-4614-a050-8e6ee063fc32.pdf",
+            "label": "Q2 FY27 earnings call (4 Nov 2026)",
+            "locator": "Printed p.6"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "The company served 300+ OEM and Tier-1 customers across 38 countries in FY26. One customer, not named in the annual report, bought INR100.16 crore in FY26: 17.54% of consolidated revenue (13.47% in FY25) and 21.68% of standalone revenue. Management has said its largest shunt customer, which it named as Vishay in November 2025, was once 30-35% of revenue and peaked near 38-39% before falling to about 13-14%; it did not say whether that is the same customer the annual report counts.",
+        "title": "300+ OEM and Tier-1 customers; one takes about a sixth of revenue",
+        "period": "FY26 (FY25 in brackets); call remarks Nov 2025, May 2026",
+        "metrics": [
+          {
+            "unit": "% consol. revenue",
+            "label": "Top customer, FY26",
+            "value": 17.54
+          },
+          {
+            "unit": "% consol. revenue",
+            "label": "Top customer, FY25",
+            "value": 13.47
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "Consolidated note 42, PDF p.217; standalone note 41, PDF p.169"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slide 3"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/19adc7ec-5a40-4af1-b5ea-2010374af248.pdf",
+            "label": "Q2 FY26 earnings call (13 Nov 2025)",
+            "locator": "Printed p.13"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc9f1353-6c83-4608-9025-4203d8443915.pdf",
+            "label": "Q4 FY26 earnings call (20 May 2026)",
+            "locator": "Printed p.17"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "The headline export share of 56.66% for FY26 is on the standalone company: INR261.72 crore of INR461.95 crore was earned outside India. For the group, outside-India revenue was INR269.86 crore of INR570.86 crore, about 47% (derived). By region, FY26 group revenue was India INR301.00 crore, Americas INR102.45 crore (FY25: INR122.01 crore), Europe INR80.56 crore (FY25: INR59.66 crore) and others INR86.85 crore. For H1 FY27 the deck puts exports at 53%, which matches the standalone base: India is about 47% of standalone core-product revenue. Americas shunt sales fell 47.43% in Q2 FY27, much of it because parts for US customers now ship straight to their users, mostly in Asia.",
+        "title": "Exports: 57% of standalone revenue, 47% of group revenue",
+        "period": "FY26 vs FY25; H1 and Q2 FY27 (to 30 Sep 2026)",
+        "metrics": [
+          {
+            "unit": "% of group revenue",
+            "label": "India, FY26",
+            "value": 52.7
+          },
+          {
+            "unit": "% of group revenue",
+            "label": "Americas, FY26",
+            "value": 17.9
+          },
+          {
+            "unit": "% of group revenue",
+            "label": "Europe, FY26",
+            "value": 14.1
+          },
+          {
+            "unit": "% of group revenue",
+            "label": "Other regions, FY26",
+            "value": 15.2
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "Standalone note 41, PDF pp.168-169; consolidated note 42, PDF pp.216-217"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slide 3"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/844c18e9-69b0-4dc5-947e-a96cde62112f.pdf",
+            "label": "Q2 FY27 investor presentation",
+            "locator": "Slides 3, 26, 31"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f60a8d-098f-4614-a050-8e6ee063fc32.pdf",
+            "label": "Q2 FY27 earnings call (4 Nov 2026)",
+            "locator": "Printed p.15"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "FY26 revenue by product line: shunt resistors INR230.68 crore (40.27%), thermostatic bimetals INR231.25 crore (40.37%) and electrical contacts INR110.94 crore (19.37%). Shunts and bimetals are made by the listed company; contacts sit in the Shivalik Engineered Products subsidiary. The statutory accounts report a single segment, so this split is the company's own product view. Contacts revenue grew 55.5% in FY26 (INR71.33 crore to INR110.94 crore); management said about 30-31 points was product growth and nearly 21-22 came from the jump in precious-metal prices.",
+        "title": "Three product lines; contacts revenue moves with silver",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slide 9"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc9f1353-6c83-4608-9025-4203d8443915.pdf",
+            "label": "Q4 FY26 earnings call (20 May 2026)",
+            "locator": "Printed p.19"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "MD&A, PDF p.40"
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Plants 1 and 2 (the listed company) are at Chambaghat and Kather in Solan, Himachal Pradesh, and Plant 3 (Shivalik Engineered Products) is also in Solan. Innovative Clad Solutions, a clad-metal joint venture with ArcelorMittal Stainless & Nickel Alloys at the Pithampur SEZ near Indore, has been an associate since 4 March 2008 and is not a Shivalik plant. The contacts business moved into a new plant that was fully working by end-June or early July 2026, and the Pune unit is the newest site (see timeline). The company counts about 1,000 people, and management says the existing asset base can support more than INR1,300 crore of revenue.",
+        "title": "Three plants in Solan, a JV at Indore, a new unit in Pune",
+        "period": "FY26; contacts plant and Pune as of Nov 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f60a8d-098f-4614-a050-8e6ee063fc32.pdf",
+            "label": "Q2 FY27 earnings call (4 Nov 2026)",
+            "locator": "Printed p.13"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slides 4, 8, 15"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2cf4bf6f-8751-4ce6-811b-86310e98bf40.pdf",
+            "label": "FY25 annual report",
+            "locator": "AOC-1 Part B, PDF p.61"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+            "label": "FY26 annual report",
+            "locator": "MD&A, PDF p.38"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "Shunts are made by electron-beam welding copper to manganin strip; the company says it builds these welding machines itself for about half the cost of importing them. Bimetals are made by diffusion bonding, and the company counts 77 bimetal grades against a global median of 10 on its own comparison. It says a customer takes about 24 months to re-qualify a replacement supplier. These are the company's own claims, not independent measurements.",
+        "title": "Electron-beam welding and diffusion bonding, with its own machines",
+        "period": "As stated in the Q4 FY26 deck (May 2026)",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+            "label": "Q4 FY26 investor presentation",
+            "locator": "Slides 18, 24"
+          }
+        ],
+        "category": "capabilities"
+      }
+    ],
+    "what_changed": {
+      "text": "The share of shunts sold as finished components rather than strip went from about 55% to about 65% year on year, which management said lifted realisation per kg by about 10-12% (May 2026 call; it did not say whether the share is by volume or value). In November 2025 it said shunt growth despite a multi-year fall in orders from its largest customer was 'all coming from components'. In the same answer it tied the margin gain to components. Standalone gross margin rose from 46.57% in FY25 to 49.39% in FY26; the deck credits cost control, product mix and efficiency, and no segment margins are disclosed. In Nov 2026 management said 'a vast majority' of the old strip business had converted.",
+      "period": "FY25 to FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc9f1353-6c83-4608-9025-4203d8443915.pdf",
+          "label": "Q4 FY26 earnings call (20 May 2026)",
+          "locator": "Printed p.3"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/19adc7ec-5a40-4af1-b5ea-2010374af248.pdf",
+          "label": "Q2 FY26 earnings call (13 Nov 2025)",
+          "locator": "Printed pp.13, 17"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+          "label": "Q4 FY26 investor presentation",
+          "locator": "Slide 35 (standalone P&L)"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f60a8d-098f-4614-a050-8e6ee063fc32.pdf",
+          "label": "Q2 FY27 earnings call (4 Nov 2026)",
+          "locator": "Printed p.14"
+        }
+      ],
+      "headline": "Shunts shifted from selling strip to finished components, and standalone gross margin rose 2.8 points in FY26"
+    }
+  },
+  "about_sources": [
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3c0790f6-96d4-42fc-8cdd-4d9bb58e28dd.pdf",
+      "label": "Q4 FY26 investor presentation"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30288_SBCL_2025_2026_A_12276320_11082026121032.pdf",
+      "label": "FY26 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2cf4bf6f-8751-4ce6-811b-86310e98bf40.pdf",
+      "label": "FY25 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/f70480b0-d42c-4af8-9f49-624550218e47.pdf",
+      "label": "Q1 FY24 earnings call (2 Aug 2023)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6ab1623-428f-4579-9e19-2ed03ba98ffd.pdf",
+      "label": "Q1 FY27 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5967f84b-294d-4fb1-aff1-7ffa983bd059.pdf",
+      "label": "Q1 FY27 earnings call (7 Aug 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/844c18e9-69b0-4dc5-947e-a96cde62112f.pdf",
+      "label": "Q2 FY27 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/72f60a8d-098f-4614-a050-8e6ee063fc32.pdf",
+      "label": "Q2 FY27 earnings call (4 Nov 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/19adc7ec-5a40-4af1-b5ea-2010374af248.pdf",
+      "label": "Q2 FY26 earnings call (13 Nov 2025)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc9f1353-6c83-4608-9025-4203d8443915.pdf",
+      "label": "Q4 FY26 earnings call (20 May 2026)"
+    }
+  ]
+}

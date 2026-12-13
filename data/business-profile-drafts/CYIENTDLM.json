@@ -1,0 +1,335 @@
+{
+  "company": "CYIENTDLM",
+  "company_name": "Cyient DLM Limited",
+  "prepared_on": "2026-10-23",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-23",
+  "about_company": {
+    "about_long": "Cyient DLM Limited is an electronics manufacturing services (EMS) provider that builds complex, high-reliability electronic systems for original equipment manufacturers (OEMs). Its core end-markets are aerospace and defence, industrial, medical technology, and automotive (with a focus on electric vehicles). The company offers printed circuit board assemblies (PCBA), box builds, cable harnesses, and mechanical integration, and increasingly engages in build-to-specification (B2S) design-led work, renamed electronic products in October 2026. Revenue is generated primarily from manufacturing services for customers outside India — with the US and Europe being key markets — under long-cycle orders that are typically executed over 18-24 months. The company operates manufacturing facilities in Mysuru, Hyderabad and Bengaluru (precision machining), India, and through its US subsidiary Cyient DLM Electronics Inc. (formerly Altek) in Torrington, Connecticut. It is pursuing a phased strategy called 'Strengthen, Expand, Transform' to widen its industry coverage into robotics and AI data centres and to move up the value chain into product platforms.",
+    "about_short": "Electronics manufacturing services (EMS) provider for aerospace, defence, industrial, medical and automotive customers.",
+    "what_changed": {
+      "text": "FY26 revenue fell 17% to ₹12,615 Mn after a large defence order completed in FY25. Defence went from 48% to 9% of revenue while Aerospace rose from 25% to 43%, Industrial from 10% to 27% (with Altek's first full year) and Medical from 16% to 19%. Aerospace and defence together fell to 52% of revenue from 73%, and customers above 10% each fell to 56% of revenue from 69%.",
+      "period": "FY25 to FY26",
+      "sources": [
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+          "label": "Cyient DLM annual report 2025-26",
+          "locator": "The new industry mix; consolidated notes"
+        },
+        {
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e7a12b1b-7b23-40f8-886f-4ecd878344e6.pdf",
+          "label": "Cyient DLM Q4 FY26 investor presentation",
+          "locator": "Financials - DLM group FY26"
+        }
+      ],
+      "headline": "Defence fell from 48% to 9% of revenue after one large order ended"
+    },
+    "business_facts": [
+      {
+        "text": "Customers that each contributed 10% or more of consolidated revenue made up 55.71% of FY26 revenue from operations (7,027.51 of 12,614.85, in ₹ million), down from 69.21% in FY25 (10,516.72 of 15,196.26), after the large defence order completed. The annual report does not say how many customers cross the 10% line.",
+        "title": "Customers above 10% each: 56% of FY26 revenue, from 69%",
+        "period": "FY26 vs FY25",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Customers ≥10% each, FY25",
+            "value": 69.21
+          },
+          {
+            "unit": "% of revenue",
+            "label": "Customers ≥10% each, FY26",
+            "value": 55.71
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+            "label": "Cyient DLM annual report 2025-26",
+            "locator": "Consolidated notes, information about major customers"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "By customer location, FY26 consolidated revenue (₹ million) was 54% North America (6,866.32), 32% EMEA (4,065.04), 10% India (1,218.90) and 4% APAC excluding India (464.59), of 12,614.85 in all. In FY25 India was 48% (7,256.92 of 15,196.26), when the company described its India business as mainly defence.",
+        "title": "North America was 54% of FY26 revenue; India fell to 10%",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "North America",
+            "value": 54.4
+          },
+          {
+            "unit": "% of revenue",
+            "label": "EMEA",
+            "value": 32.2
+          },
+          {
+            "unit": "% of revenue",
+            "label": "India",
+            "value": 9.7
+          },
+          {
+            "unit": "% of revenue",
+            "label": "APAC excluding India",
+            "value": 3.7
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+            "label": "Cyient DLM annual report 2025-26",
+            "locator": "Consolidated notes, geographical information"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a34a1376-3406-4079-ae8b-5d5d71623a64.pdf",
+            "label": "Cyient DLM Q3 FY25 investor presentation",
+            "locator": "Q3 FY25 revenue share"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "Most revenue is build-to-print: Cyient DLM manufactures to the customer's design and the customer directs the supply chain. In build-to-specification (B2S) work it also designs the product and manages component selection and sourcing. B2S was 6% of FY26 revenue, and in January 2026 four anchor customers were involving Cyient DLM in developing their next-generation products. In October 2026 the company renamed B2S as electronic products and said its four programmes are worth close to $1 billion over 7 to 9 years, with only some contracts signed so far; they are not in the order book, and management expects production to start in FY29 and ramp from FY30.",
+        "title": "Build-to-specification work was 6% of FY26 revenue",
+        "period": "FY26; Q2 FY27 call",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+            "label": "Cyient DLM annual report 2025-26",
+            "locator": "Shift from build-to-print to build-to-spec"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5ee23ae2-3f45-49ac-bf40-c731fba1a68a.pdf",
+            "label": "Cyient DLM Q3 FY26 earnings-call transcript",
+            "locator": null
+          },
+          {
+            "label": "Cyient DLM Q2 FY27 earnings-call transcript",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac757419-7e8f-4498-bd10-a9ac141b588c.pdf",
+            "locator": null
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "Cyient DLM manufactures at four facilities in Karnataka and Telangana: a Hyderabad unit in an SEZ near the airport, a two-campus unit in Mysuru and a precision-machining unit in Bengaluru (opened in 2023). Altek Electronics (renamed Cyient DLM Electronics Inc. in Q2 FY27) adds an 81,000 sq ft ITAR-certified plant in Connecticut, USA. Management put capacity utilisation at about 50% to 60% in January 2026.",
+        "title": "Four Indian facilities plus Altek's plant in Connecticut",
+        "period": "FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+            "label": "Cyient DLM annual report 2025-26",
+            "locator": "Manufacturing facilities"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Manufacturing facilities"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5ee23ae2-3f45-49ac-bf40-c731fba1a68a.pdf",
+            "label": "Cyient DLM Q3 FY26 earnings-call transcript",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b666bf1-f8c8-4fe4-ad8d-f8bc1777197d.pdf",
+            "label": "Cyient DLM Q2 FY27 results press release",
+            "locator": null
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "The order book reached ₹28,137 Mn at 30 September 2026, the highest since the IPO, with a book-to-bill of 1.6x in Q2 FY27. Management says orders are typically executed over 18 to 24 months, depending on each client's scheduling. The four electronic-products (build-to-specification) programmes management puts at close to $1 billion are not in this order book.",
+        "title": "Order book of ₹28,137 Mn at 30 September 2026",
+        "period": "As on 30 September 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1361dc7-de51-42bb-8ebe-c7377e5e8806.pdf",
+            "label": "Cyient DLM Q2 FY27 investor presentation",
+            "locator": "Q2 highlights"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=359f9981-7864-4f06-986a-b8f2803c5c95.pdf",
+            "label": "Cyient DLM Q3 FY25 earnings-call transcript",
+            "locator": null
+          },
+          {
+            "label": "Cyient DLM Q2 FY27 earnings-call transcript",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac757419-7e8f-4498-bd10-a9ac141b588c.pdf",
+            "locator": null
+          }
+        ],
+        "category": "business_model"
+      },
+      {
+        "text": "The company is AS9100D certified and holds NADCAP accreditations for electronics printed board assemblies (since 2015) and cable and harness assemblies (since 2017); it completed a NADCAP audit for cable harness assembly at its Mysuru unit in Q1 FY27. Altek (now Cyient DLM Electronics Inc.), bought in 2024, is ITAR-registered. The IATF automotive audit was cleared in Q4 FY26, when series supply for automotive started.",
+        "title": "Holds AS9100D and NADCAP; ITAR via Altek; IATF since FY26",
+        "period": "As of Q1 FY27",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Our journey; certifications"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93a163cf-1716-42ef-9279-4d7447436a21.pdf",
+            "label": "Cyient DLM Q1 FY27 earnings-call transcript",
+            "locator": null
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e7a12b1b-7b23-40f8-886f-4ecd878344e6.pdf",
+            "label": "Cyient DLM Q4 FY26 investor presentation",
+            "locator": "Business highlights"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b666bf1-f8c8-4fe4-ad8d-f8bc1777197d.pdf",
+            "label": "Cyient DLM Q2 FY27 results press release",
+            "locator": null
+          }
+        ],
+        "category": "capabilities"
+      }
+    ],
+    "business_intro": "Cyient DLM builds electronics to its customers' designs: printed circuit board assemblies, box builds, cable harnesses and precision-machined parts for aerospace, defence, industrial, medical and automotive equipment makers, mostly in North America and Europe. This build-to-print work is paid per order and depends on customers' volumes; build-to-specification work, where Cyient DLM also designs the product, was 6% of FY26 revenue. Cyient Ltd owns 52.12% of the company.",
+    "company_timeline": [
+      {
+        "year": 1993,
+        "title": "Incorporated as Rangsons Electronics",
+        "detail": "Incorporated as Rangsons Electronics; the name changed from Rangsons Electronics Private Limited to Cyient DLM Private Limited in 2016.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "title": "Cyient Ltd acquires a 74% stake",
+        "detail": "Cyient Limited acquired 10,11,580 equity shares, 74% of the share capital of Rangsons Electronics.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Cyient Ltd acquires the remaining 26%",
+        "detail": "Cyient Limited acquired the remaining 3,55,420 equity shares, 26% of the company's share capital.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Our journey"
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "title": "Opens a manufacturing plant in Hyderabad",
+        "detail": "A manufacturing facility was established in Hyderabad, Telangana; it sits in a special economic zone near Hyderabad airport.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Our journey"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+            "label": "Cyient DLM annual report 2025-26",
+            "locator": "Manufacturing facilities"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Lists on NSE and BSE",
+        "detail": "Shares listed on 10 July 2023 after an IPO fresh issue of 22,364,653 shares at ₹265 each, which followed a pre-IPO placement of 4,075,471 shares at the same price. A precision machining facility opened in Bengaluru the same year.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Management discussion and analysis; Our journey"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4ecfa703-af9c-4ccd-8903-506b449139ae.pdf",
+            "label": "Cyient DLM Q1 FY24 investor presentation",
+            "locator": "Highlights of the quarter"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Acquires Altek Electronics",
+        "detail": "Bought in October 2024 for a purchase consideration of 1,537.30 (₹ million): an ITAR-certified EMS company in Connecticut, USA, founded in 1972. Consolidated from Q3 FY25, it lifted Industrial and Med Tech revenue.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+            "label": "Cyient DLM annual report 2024-25",
+            "locator": "Acquisition of Altek Electronics; consolidated notes"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0277f883-4368-4b1d-89c1-1c5b8644522e.pdf",
+            "label": "Cyient DLM Q2 FY25 investor presentation",
+            "locator": "Acquisition of Altek Electronics"
+          },
+          {
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a34a1376-3406-4079-ae8b-5d5d71623a64.pdf",
+            "label": "Cyient DLM Q3 FY25 investor presentation",
+            "locator": "Q3 FY25 revenue share"
+          }
+        ]
+      }
+    ]
+  },
+  "about_sources": [
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/20354fe7-51eb-4f68-afda-39f1743afde4.pdf",
+      "label": "Cyient DLM annual report 2024-25"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
+      "label": "Cyient DLM annual report 2025-26"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4ecfa703-af9c-4ccd-8903-506b449139ae.pdf",
+      "label": "Cyient DLM Q1 FY24 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0277f883-4368-4b1d-89c1-1c5b8644522e.pdf",
+      "label": "Cyient DLM Q2 FY25 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a34a1376-3406-4079-ae8b-5d5d71623a64.pdf",
+      "label": "Cyient DLM Q3 FY25 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5ee23ae2-3f45-49ac-bf40-c731fba1a68a.pdf",
+      "label": "Cyient DLM Q3 FY26 earnings-call transcript"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1936de27-4b88-4367-a5f6-689d6782e703.pdf",
+      "label": "Cyient DLM Q1 FY27 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=359f9981-7864-4f06-986a-b8f2803c5c95.pdf",
+      "label": "Cyient DLM Q3 FY25 earnings-call transcript"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93a163cf-1716-42ef-9279-4d7447436a21.pdf",
+      "label": "Cyient DLM Q1 FY27 earnings-call transcript"
+    },
+    {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e7a12b1b-7b23-40f8-886f-4ecd878344e6.pdf",
+      "label": "Cyient DLM Q4 FY26 investor presentation"
+    }
+  ]
+}

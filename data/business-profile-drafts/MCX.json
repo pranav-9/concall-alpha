@@ -1,0 +1,400 @@
+{
+ "company": "MCX",
+ "company_name": "Multi Commodity Exchange of India",
+ "prepared_on": "2026-11-12",
+ "review_status": "user_approved",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-11-11",
+ "about_company": {
+  "about_short": "Multi Commodity Exchange of India Limited operates a commodity derivatives exchange.",
+  "about_long": "Multi Commodity Exchange of India Limited (MCX) operates India's first listed commodity derivatives exchange. The company provides a platform for trading in a variety of commodity derivatives, including futures and options. Its services facilitate price discovery and risk management for participants across diverse sectors such as bullion, base metals, energy, and agriculture. Revenue is primarily generated through transaction fees and other exchange-related services. MCX serves a broad market including institutional investors, brokers, and individual traders seeking to hedge commodity price exposure or speculate on price movements. Transaction fees are about 97% of the exchange's operating revenue, and options earned about two-thirds of them in FY26 (₹1,399 crore of ₹2,091 crore, from the quarterly split management gives on its calls). Trades are cleared and settled by its wholly owned clearing corporation, MCXCCL.",
+  "business_intro": "MCX runs India's main commodity derivatives exchange: members and their clients trade futures and options on bullion, energy, metals and agricultural commodities, and its wholly-owned subsidiary MCXCCL clears and settles every trade. It earns a transaction fee on the volume traded, about 97% of standalone revenue from operations in FY26, plus admission and subscription fees, terminal and connectivity charges, and income on its investments.",
+  "company_timeline": [
+   {
+    "year": 2002,
+    "title": "Incorporated",
+    "detail": "Multi Commodity Exchange of India was incorporated in 2002.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0380b86e-aae6-4f8d-afee-cbc9ed2b9fb3.pdf",
+      "label": "MCX Q1 FY26 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1964d311-8c37-49f4-9adb-15656f97d00b.pdf",
+      "label": "MCX Annual Report 2024-25"
+     }
+    ]
+   },
+   {
+    "year": 2003,
+    "title": "Exchange began operations",
+    "detail": "Trading began on November 10, 2003.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0380b86e-aae6-4f8d-afee-cbc9ed2b9fb3.pdf",
+      "label": "MCX Q1 FY26 investor presentation"
+     }
+    ]
+   },
+   {
+    "year": 2012,
+    "title": "Listed on BSE, India's first listed exchange",
+    "detail": "The shares listed on BSE in 2012; NSE admitted them to trading from March 9, 2012. The company describes itself as India's first listed exchange.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1964d311-8c37-49f4-9adb-15656f97d00b.pdf",
+      "label": "MCX Annual Report 2024-25"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dab2bb62-4eb1-40c6-b41a-f4c1b8afcc43.pdf",
+      "label": "MCX Annual Report 2023-24"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b3113f2-04dd-4505-a328-48aa659b87c0.pdf",
+      "label": "MCX Q1 FY27 investor presentation"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "title": "Clearing subsidiary MCXCCL began operations",
+    "detail": "MCXCCL, a 100% subsidiary, has been the central counterparty for all trades on MCX since September 3, 2018; the company calls it India's first commodity clearing corporation.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b3113f2-04dd-4505-a328-48aa659b87c0.pdf",
+      "label": "MCX Q1 FY27 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0380b86e-aae6-4f8d-afee-cbc9ed2b9fb3.pdf",
+      "label": "MCX Q1 FY26 investor presentation"
+     }
+    ]
+   },
+   {
+    "year": 2023,
+    "title": "New Commodity Derivatives Platform went live",
+    "detail": "The exchange moved to its new Commodity Derivatives Platform on October 16, 2023.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/47c42475-7618-4425-ae7c-719570886c9e.pdf",
+      "label": "MCX Q2 FY24 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dab2bb62-4eb1-40c6-b41a-f4c1b8afcc43.pdf",
+      "label": "MCX Annual Report 2023-24"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Launched electricity futures",
+    "detail": "Electricity futures, launched on July 10, 2025, are India's first exchange-traded electricity derivative.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+      "label": "MCX Annual Report 2025-26"
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "text": "The exchange charges a transaction fee based on the volume of transactions. In FY26 transaction fees were ₹2,090.96 cr, about 97% of standalone revenue from operations of ₹2,153.67 cr, and other operating income was ₹62.71 cr. The exchange also earns admission and annual subscription fees, terminal charges and connectivity income, plus investment income (₹116.99 cr) outside operating revenue.",
+    "title": "Transaction fees are about 97% of operating revenue",
+    "period": "FY26 (standalone)",
+    "metrics": [
+     {
+      "unit": "₹ cr",
+      "label": "Transaction fees",
+      "value": 2090.96
+     },
+     {
+      "unit": "%",
+      "label": "Share of operating revenue",
+      "value": 97
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+      "label": "MCX Annual Report 2025-26"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "Adding the futures/options split the CFO gave on each FY26 call (Q1 ₹109/₹227 cr, Q2 ₹114/₹223 cr, Q3 ₹227/₹380 cr, Q4 ₹242/₹569 cr) gives options about ₹1,399 cr and futures about ₹692 cr, so options were roughly 67% of the ₹2,091 cr total. In Q4 FY26 alone options were 70% (₹569 cr of ₹811 cr).",
+    "title": "Options earn about two-thirds of transaction fees",
+    "period": "FY26, derived from the four quarterly calls",
+    "metrics": [
+     {
+      "unit": "₹ cr",
+      "label": "Options revenue",
+      "value": 1399
+     },
+     {
+      "unit": "₹ cr",
+      "label": "Futures revenue",
+      "value": 692
+     },
+     {
+      "unit": "%",
+      "label": "Options share",
+      "value": 67
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ceea0ba3-1ef6-4f1a-a9e8-32f67de2ccd6.pdf",
+      "label": "MCX Q1 FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/288b4e65-3d02-4539-b24a-4ca545814222.pdf",
+      "label": "MCX Q2 FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/416c5c51-7c07-41bf-b455-051da29efb7f.pdf",
+      "label": "MCX Q3 FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7528e39e-5430-4675-9d76-5611b6c1d928.pdf",
+      "label": "MCX Q4 FY26 earnings call transcript"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "The Q2 FY27 investor deck, citing SEBI and exchange websites, says MCX holds over 98% market share in futures and options turnover; the results press release puts it at over 98% of the value of commodity futures contracts traded in H1 FY27.",
+    "title": "Over 98% share of commodity derivatives turnover",
+    "period": "H1 FY27 / Q2 FY27 deck",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+      "label": "MCX Q2 FY27 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20b7bbb2-e8cd-4b59-a231-3915a1b7e045.pdf",
+      "label": "MCX Q2 FY27 results press release"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "Gold and silver together were 66% of MCX's commodity futures turnover in H1 FY27 (gold 37.83%, silver 28.35%).",
+    "title": "Gold and silver dominate futures turnover",
+    "period": "H1 FY27",
+    "metrics": [
+     {
+      "unit": "% of futures turnover",
+      "label": "Gold + silver share",
+      "value": 66
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+      "label": "MCX Q2 FY27 investor presentation"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "The Q2 FY27 investor deck shows 613 members, 28,913 authorised persons and 5.37 crore unique client codes, reaching 652 cities and towns. Average daily turnover across futures and options was ₹12.63 lakh crore in Q2 FY27, up 207.1% from ₹4.11 lakh crore in Q2 FY26.",
+    "title": "5.37 crore client codes through 613 members",
+    "period": "Q2 FY27 deck; ADT for Q2 FY27",
+    "metrics": [
+     {
+      "unit": "crore",
+      "label": "Unique client codes",
+      "value": 5.37
+     },
+     {
+      "unit": "members",
+      "label": "Members",
+      "value": 613
+     },
+     {
+      "unit": "persons",
+      "label": "Authorised persons",
+      "value": 28913
+     },
+     {
+      "unit": "cities",
+      "label": "Cities / towns",
+      "value": 652
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+      "label": "MCX Q2 FY27 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20b7bbb2-e8cd-4b59-a231-3915a1b7e045.pdf",
+      "label": "MCX Q2 FY27 results press release"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "MCXCCL, the 100% subsidiary that is central counterparty for every trade on MCX, shows 258 clearing members and 10 empanelled clearing banks in the Q2 FY27 deck, and a core settlement guarantee fund of ₹1,472.16 cr as on September 30, 2026. No contribution to the fund was required in Q2 FY27 under SEBI's revised norms of August 12, 2026.",
+    "title": "Clearing in-house through MCXCCL",
+    "period": "Q2 FY27",
+    "metrics": [
+     {
+      "unit": "₹ cr",
+      "label": "Settlement guarantee fund",
+      "value": 1472.16
+     },
+     {
+      "unit": "members",
+      "label": "Clearing members",
+      "value": 258
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+      "label": "MCX Q2 FY27 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/006dffdb-6de0-4661-a8d8-087d4f737434.pdf",
+      "label": "MCX Q2 FY27 financial results"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "The group reports a single segment, facilitating trading in commodities, and renders services only in the domestic market in India, so it has no geographical segment.",
+    "title": "One segment, domestic market only",
+    "period": "FY26 (consolidated)",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+      "label": "MCX Annual Report 2025-26"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "MCX Coal Exchange of India Limited, a wholly owned subsidiary incorporated on June 11, 2026, is consolidated in the group's Q2 FY27 results. MCX had put in ₹52.50 cr of capital by September 30, 2026, ₹51.50 cr of it in Q2 FY27. On the Q1 FY27 call management called it a coal exchange, not a derivatives initiative at this point. The Q2 FY27 deck lists \"Coal and Minerals Trading Platforms: October 2026\", and the results still report a single segment.",
+    "title": "Coal exchange subsidiary set up with ₹52.50 cr",
+    "period": "As on September 30, 2026",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/006dffdb-6de0-4661-a8d8-087d4f737434.pdf",
+      "label": "MCX Q2 FY27 financial results"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+      "label": "MCX Annual Report 2025-26"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5811825-62ee-496e-8783-f248900a283f.pdf",
+      "label": "MCX Q1 FY27 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+      "label": "MCX Q2 FY27 investor presentation"
+     }
+    ],
+    "category": "business_model"
+   }
+  ],
+  "what_changed": {
+   "text": "Consolidated income from operations rose 107% to ₹2,302.00 cr in FY26 from ₹1,112.66 cr in FY25. Transaction fees drove it: the standalone exchange booked ₹2,090.96 cr against ₹961.80 cr (+117%). It was not a switch from futures to options: in Q4 FY26 futures revenue was ₹242 cr and options ₹569 cr, against ₹75 cr and ₹179 cr in Q4 FY25, both a little over three times, so options stayed at about 70% of the quarter's fees.",
+   "period": "FY26 vs FY25; Q4 FY26 vs Q4 FY25",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/159926e7-8f51-49ed-b2e4-91a396ce779c.pdf",
+     "label": "MCX Q4 FY26 investor presentation"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+     "label": "MCX Annual Report 2025-26"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7528e39e-5430-4675-9d76-5611b6c1d928.pdf",
+     "label": "MCX Q4 FY26 earnings call transcript"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/21878684-8a49-4598-8bde-eb9ba9fe1438.pdf",
+     "label": "MCX Q4 FY25 earnings call transcript"
+    }
+   ],
+   "headline": "FY26 revenue from operations more than doubled, with futures and options fees both tripling by Q4"
+  }
+ },
+ "about_sources": [
+  {
+   "label": "MCX Q1 FY26 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/0380b86e-aae6-4f8d-afee-cbc9ed2b9fb3.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Annual Report 2024-25",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1964d311-8c37-49f4-9adb-15656f97d00b.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Annual Report 2023-24",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dab2bb62-4eb1-40c6-b41a-f4c1b8afcc43.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q1 FY27 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8b3113f2-04dd-4505-a328-48aa659b87c0.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q2 FY24 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/47c42475-7618-4425-ae7c-719570886c9e.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Annual Report 2025-26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/14a275c3-afb7-4db3-b745-a22d023bfe29.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q1 FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ceea0ba3-1ef6-4f1a-a9e8-32f67de2ccd6.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q2 FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/288b4e65-3d02-4539-b24a-4ca545814222.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q3 FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/416c5c51-7c07-41bf-b455-051da29efb7f.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q4 FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7528e39e-5430-4675-9d76-5611b6c1d928.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q2 FY27 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d88342bd-475d-4a77-a786-4f937ef760d9.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q2 FY27 results press release",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20b7bbb2-e8cd-4b59-a231-3915a1b7e045.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q2 FY27 financial results",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/006dffdb-6de0-4661-a8d8-087d4f737434.pdf",
+   "locator": null
+  },
+  {
+   "label": "MCX Q1 FY27 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5811825-62ee-496e-8783-f248900a283f.pdf",
+   "locator": null
+  }
+ ]
+}

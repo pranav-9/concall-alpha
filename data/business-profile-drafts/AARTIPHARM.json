@@ -1,0 +1,347 @@
+{
+ "company": "AARTIPHARM",
+ "company_name": "Aarti Pharmalabs Limited",
+ "prepared_on": "2026-11-12",
+ "review_status": "draft",
+ "source_period": "Q2 FY27",
+ "latest_source_date": "2026-11-04",
+ "about_company": {
+  "about_short": "API, Xanthine derivatives & CDMO manufacturer for pharma & beverage industries.",
+  "business_intro": "Aarti Pharmalabs sells active pharmaceutical ingredients (APIs), Xanthine derivatives such as caffeine, and contract development and manufacturing (CDMO/CMO) services, mainly to pharmaceutical, nutraceutical and beverage customers in India and abroad. Revenue comes from product sales in the API and Xanthine businesses and from making intermediates and APIs for innovators' new molecules under CDMO/CMO contracts.",
+  "about_long": "Aarti Pharmalabs Limited (APL) is a globally recognized manufacturer of generic active pharmaceutical ingredients (APIs), Xanthine derivatives (e.g., caffeine), and a leading small molecule CDMO/CMO. It serves pharmaceutical, nutraceutical, and beverage end-markets, with revenues primarily generated from product sales and contract development/manufacturing services. The company operates seven manufacturing units in western India, with three USFDA-approved facilities, and has a strong regulatory focus. Revenue comes from three verticals, Xanthine derivatives (beverage & pharma grade), API & intermediates (regulated & ROW markets) and CDMO/CMO (services for innovators), plus trading and other sales; the company reports a single operating segment, pharmaceuticals. APL is backward-integrated for most products and has 60 US DMFs and 44 CEPs.",
+  "company_timeline": [
+   {
+    "year": 1984,
+    "title": "Aarti Organic Private Limited incorporated",
+    "detail": "The company's milestones start here; its pharma business was built inside Aarti Industries until the 2022 demerger. Aarti Pharmalabs Ltd itself was incorporated on 22 Nov 2019.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 investor presentation, Key Milestones"
+     },
+     {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2025-26, Our Journey and BRSR"
+     }
+    ]
+   },
+   {
+    "year": 2001,
+    "title": "First API unit at Dombivli; Xanthine unit started",
+    "detail": "Commissioned API Unit 1 at Dombivli and started the Xanthine unit. The FY26 annual report dates this 2002; the investor decks and the FY24 and FY25 annual reports say 2001.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Key Milestones"
+     },
+     {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2025-26, Our Journey"
+     }
+    ]
+   },
+   {
+    "year": 2016,
+    "title": "Caffeine production commissioned at Tarapur Unit 5",
+    "detail": "Initial capacity of 100 metric tonnes per month.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Key Milestones and Geographical Presence"
+     }
+    ]
+   },
+   {
+    "year": 2022,
+    "title": "Demerged from Aarti Industries",
+    "detail": "Aarti Industries' pharma business moved into Aarti Pharmalabs: NCLT sanction 21 Sep 2022, effective 17 Oct 2022, appointed date 1 Jul 2021.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d37b095a-57a7-4d0d-af8c-d5f2bd082a66.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2023-24, Directors' Report"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Key Milestones"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Atali greenfield Phase 1 commissioned",
+    "detail": "450+ kL reactor capacity at the new Atali (Gujarat) site; qualifying batches started in Q3 FY26. The Q2 FY27 deck says both phases of Block 1 are operational; on the 29 Oct 2026 call Phase 1B was still on trial batches, with capitalisation planned for Q3 FY27.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 investor presentation, Key Milestones"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Operational Highlights"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76bad7c0-d749-4375-bdc0-9ab978273597.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 earnings call transcript"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Expands Xanthine capacity to 9,600 TPA (Tarapur Unit 5)",
+    "detail": "Adds 3,600 TPA to the 6,000 TPA run in FY26 (5,000 TPA from 2023, debottlenecked to 6,000 in FY26); the phased ramp-up runs to FY27 end.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Key Milestones"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/085f5cd1-1ce8-443f-8f57-58a02d1d7258.pdf",
+      "label": "Aarti Pharmalabs Q2FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ceeed49-b65b-4deb-8148-6c35994c140b.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 earnings call transcript"
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "text": "Runs 3 R&D centres across Maharashtra and Gujarat. The API & Intermediates business alone has 1,500+ KL of fungible multipurpose reactor capacity and 14 API finished lines.",
+    "title": "R&D and reactor capacity",
+    "period": "FY26",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 investor presentation"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "Customers outside India were 55.4% of FY26 standalone revenue from customers, up from 52.9% in FY25. The H1 FY27 investor deck's pie puts international sales at 61% and domestic at 39%, basis not stated.",
+    "title": "Export share: 55% of FY26 revenue from outside India",
+    "period": "FY26",
+    "metrics": [
+     {
+      "unit": "% of FY26 revenue",
+      "label": "Outside India",
+      "value": 55.4
+     },
+     {
+      "unit": "% of FY26 revenue",
+      "label": "Within India",
+      "value": 44.6
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2025-26, standalone segment note",
+      "locator": "Note 36(b) Geographical Information"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Geographical Sales (H1-FY27)"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "No single customer contributed 10% or more of the company's standalone revenue in FY26 or FY25.",
+    "title": "Customer concentration: no customer at 10% of revenue",
+    "period": "FY25-FY26",
+    "sources": [
+     {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2025-26, standalone segment note",
+      "locator": "Note 36(c) Information about major customers"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "In H1 FY27 the CDMO/CMO business worked with 23 customers on 59 active projects, 39 of them commercial and 20 in development. It had 21 customers at the end of FY26 and 22 in Q1 FY27. Management says about 20% of projects drive about 80% of CDMO revenue; many recent additions are smaller campaign projects moved from China, where customers added Aarti as an extra source under China-plus-one.",
+    "title": "CDMO/CMO customers and projects",
+    "period": "H1 FY27",
+    "metrics": [
+     {
+      "unit": "customers",
+      "label": "CDMO/CMO customers",
+      "value": 23
+     },
+     {
+      "unit": "projects",
+      "label": "Active projects",
+      "value": 59
+     },
+     {
+      "unit": "projects",
+      "label": "Commercial projects",
+      "value": 39
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, CDMO & CMO"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ceeed49-b65b-4deb-8148-6c35994c140b.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ed3c9b8-f4a2-4676-97d3-b3c701e80089.pdf",
+      "label": "Aarti Pharmalabs Q1FY27 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76bad7c0-d749-4375-bdc0-9ab978273597.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 earnings call transcript"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "In H1 FY27, 67% of Xanthine sales volume went to beverage customers and 33% to others, and 68% of Xanthine sales were international, 32% domestic. In FY26 the volume split was 68% / 32% and the geographic split 57% international, 43% domestic. These are shares of Xanthine sales, not of company revenue.",
+    "title": "Xanthine: two-thirds of volume goes to beverage customers",
+    "period": "H1 FY27",
+    "metrics": [
+     {
+      "unit": "% of Xanthine sales",
+      "label": "International, FY26",
+      "value": 57
+     },
+     {
+      "unit": "% of Xanthine sales",
+      "label": "International, H1 FY27",
+      "value": 68
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Xanthine Derivatives & Allied Products"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 investor presentation, Xanthine Derivatives & Allied Products"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "The Tarapur Unit 5 expansion took Xanthine capacity to 9,600+ TPA from the 6,000 TPA run in FY26 (5,000 TPA before FY26 debottlenecking). On the 29 Oct 2026 call management put the current operating level 'near 7,000' against the 9,600 nameplate, and plans the intermediate stage to be fully operational, and the project fully capitalised, by FY27 end.",
+    "title": "Xanthine capacity expanded to 9,600+ TPA",
+    "period": "Q2 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Xanthine Derivatives & Allied Products"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/085f5cd1-1ce8-443f-8f57-58a02d1d7258.pdf",
+      "label": "Aarti Pharmalabs Q2FY26 earnings call transcript"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76bad7c0-d749-4375-bdc0-9ab978273597.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 earnings call transcript"
+     }
+    ],
+    "category": "expansion"
+   },
+   {
+    "text": "Atali Block 1 (450+ kL): the Q2 FY27 deck says both phases have been operationalised; on the 29 Oct 2026 call the MD said Phase 1 is complete and Phase 1B trial batches were under way that week, with capitalisation planned for Q3 FY27. Block 2, a ₹149 Cr, ~405 kL block dedicated to certain CDMO/CMO projects, has broken ground; commercialisation is planned for H2 FY28 (planned capacity, not yet operating). Management describes the site as scalable up to 8-10x Phase 1's capacity, an aspiration rather than committed capex.",
+    "title": "Atali: Block 1 ramping up, Block 2 under construction",
+    "period": "Q2 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, Capex Update and Future Outlook"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+      "label": "Aarti Pharmalabs Q4FY26 investor presentation"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76bad7c0-d749-4375-bdc0-9ab978273597.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 earnings call transcript"
+     }
+    ],
+    "category": "expansion"
+   },
+   {
+    "text": "Aarti Pharmalabs holds 50% of Ganesh Polychem Limited. Until 31 Mar 2025 it was a joint operation, its share of assets, liabilities, revenue and expenses consolidated proportionately; from 1 Apr 2025, under an addendum to the shareholders' agreement, it is a joint venture under the equity method, so consolidated FY26 figures are not directly comparable with FY25. Standalone figures are unaffected.",
+    "title": "Ganesh Polychem: 50% joint venture, equity-accounted from FY26",
+    "period": "FY26",
+    "sources": [
+     {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+      "label": "Aarti Pharmalabs Annual Report FY2025-26, MD&A and consolidated notes"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+      "label": "Aarti Pharmalabs Q2FY27 investor presentation, consolidated statement footnote"
+     }
+    ],
+    "category": "business_model"
+   }
+  ],
+  "what_changed": {
+   "text": "Within the three verticals the company splits (trading, export incentives and other sales sit outside them), CDMO/CMO rose from 11.3% of sales in FY24 to 16.5% in FY26 as its sales grew from ₹161 Cr to ₹276 Cr. Xanthine went from 52.6% to 47.5%, and API & Intermediates rose to 43.6% in FY25 before falling back to 36.0% in FY26. Standalone figures.",
+   "period": "FY24 to FY26",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/df45d866-44c7-4002-af15-877424037137.pdf",
+     "label": "Aarti Pharmalabs Q4FY25 investor presentation, Quarterly Revenue Break-up"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf",
+     "label": "Aarti Pharmalabs Q4FY26 investor presentation, Business-wise Revenue Break-up"
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf",
+     "label": "Aarti Pharmalabs Q2FY27 investor presentation, CDMO Sales chart"
+    }
+   ],
+   "headline": "CDMO/CMO's share of the three verticals rose from 11.3% to 16.5%"
+  }
+ },
+ "about_sources": [
+  {
+   "label": "Aarti Pharmalabs Q4FY26 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1bc07c9-2385-4f56-a43c-cb4be188d309.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Annual Report FY2025-26",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q2FY27 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9df363fe-8ae8-438f-810e-dffb73365917.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Annual Report FY2023-24",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d37b095a-57a7-4d0d-af8c-d5f2bd082a66.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q2FY27 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76bad7c0-d749-4375-bdc0-9ab978273597.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q2FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/085f5cd1-1ce8-443f-8f57-58a02d1d7258.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q4FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3ceeed49-b65b-4deb-8148-6c35994c140b.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q1FY27 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ed3c9b8-f4a2-4676-97d3-b3c701e80089.pdf"
+  },
+  {
+   "label": "Aarti Pharmalabs Q4FY25 investor presentation",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/df45d866-44c7-4002-af15-877424037137.pdf"
+  }
+ ]
+}

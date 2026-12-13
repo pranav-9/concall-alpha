@@ -1,0 +1,402 @@
+{
+ "company": "STLTECH",
+ "company_name": "Sterlite Technologies Limited",
+ "prepared_on": "2026-11-12",
+ "review_status": "draft_pending_user_review",
+ "source_period": "FY24 to Q2 FY27; official Q2 FY27 call (23 Oct 2026)",
+ "latest_source_date": "2026-10-27",
+ "about_company": {
+  "about_short": "Sterlite Technologies Ltd (STL) is a global optical fiber, cable, and connectivity solutions provider.",
+  "about_long": "STL is a leading global digital connectivity infrastructure company, manufacturing optical fiber, fiber cables, specialty cables, and optical connectivity products. It serves telecom operators, data centers and cloud companies, citizen networks, and large enterprises. The company calls itself India's #1 end-to-end optical manufacturer, with a 9% global market share in optical fiber cable outside China in H1 FY27 (8% in FY26). Revenue is primarily generated from the sale of optical fiber, fiber optic cables, and optical connectivity solutions. The company also operates a smaller digital and technology solutions business (STL Digital) offering cloud, cybersecurity, and data and AI services. STL has a fully integrated value chain from glass preform to finished cable and connectivity. Figures are for continuing operations: the Global Services business was demerged into STL Networks on 31 March 2025.",
+  "business_intro": "STL makes optical fibre, fibre cables, specialty cables and optical connectivity products and sells them to telecom operators, data-centre and cloud companies, citizen-network programmes and large enterprises in more than 100 countries. Nearly all revenue comes from these products (Optical Networking, 96% of segment revenue in H1 FY27); a small unit, STL Digital, sells digital and technology services. Figures here are for continuing operations, after the Global Services business was demerged on 31 March 2025.",
+  "company_timeline": [
+   {
+    "year": 2023,
+    "title": "Starts operating its US plant in South Carolina",
+    "detail": "Management said in October 2023 that bringing the US plant into operation completed the company's capex cycle; by May 2024 it said STL was fully set up to supply US-made optical fibre cable products.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ada3a160-f761-4b79-bd64-2b5f16f5d072.pdf",
+      "label": "STL Q2 FY24 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ab8a5353-690d-44b9-9a2c-85e662c1313e.pdf",
+      "label": "STL Q4 FY24 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/98f6b077-32ee-41f8-b96d-a36366cf2a48.pdf",
+      "label": "STL Q3 FY25 earnings call transcript",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "title": "Demerges Global Services into STL Networks",
+    "detail": "STL kept optical networking and STL Digital. Effective 31 March 2025, after final NCLT approval (February 2025). Shareholders received STL Networks shares 1:1 on the 24 April 2025 record date. Later results are shown for continuing operations, with FY24 restated on the same basis.",
+    "sources": [
+     {
+      "url": "https://nsearchives.nseindia.com/corporate/STLTECH_17052025150212_SEintimationQ4FY25Earningscalloutcome_signed.pdf",
+      "label": "STL Q4 FY25 results presentation",
+      "locator": "Slides 27-28"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3a33a16d-778d-4047-8e61-79e95df6983b.pdf",
+      "label": "STL Q4 FY25 earnings call transcript",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Launches India's first hollow-core fibre cable",
+    "detail": "Announced with Q4 FY26 results (earnings call of 29 April 2026), with the first commercial order for G.654.E fibre; both fibres are aimed at AI data-centre and long-haul networks. By Q2 FY27 the hollow-core cable was in its first commercial pilot and G.654.E had moved from new-product development to commercialisation.",
+    "sources": [
+     {
+      "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf",
+      "label": "STL Q4 FY26 results presentation",
+      "locator": "Slide 19"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d9792f14-5da1-407c-988c-72dc2efbbfc7.pdf",
+      "label": "STL Q4 FY26 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Slides 17 and 19"
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Raises Rs 1,500 crore through a QIP",
+    "detail": "25,728,500 shares allotted at Rs 583.01 on 1 July 2026; 75% of proceeds for deleveraging, 25% general purposes. By 30 September 2026 the Rs 1,103.77 crore debt-repayment portion was fully used, and the company reported net cash of Rs 703 crore, of which about Rs 396 crore is restricted cash tied to a legal matter at its US entity.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Note 3; slide 25; Annexure III"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Results filing note 5; slides 26-27"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a08fac5-bc05-4f79-acee-f6a5076525cd.pdf",
+      "label": "STL Q1 FY27 earnings call transcript",
+      "locator": null
+     }
+    ]
+   },
+   {
+    "year": 2026,
+    "title": "Wins two hyperscaler deals, potential value US$2.3 bn",
+    "detail": "A US$1.11 bn (about Rs 10,500 Cr) Product Award Letter for FY27 to FY29, announced with Q1 FY27 results, and a US$1.2 bn (about Rs 11,500 Cr) long-term agreement for CY26 to CY30, announced with Q2 FY27 results, both to supply optical connectivity products. Awards and agreements, not delivered revenue.",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Press release"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Press release; slide 15"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cde0da46-b120-452c-aefd-38be56db37c6.pdf",
+      "label": "STL Q2 FY27 earnings call transcript (23 Oct 2026)",
+      "locator": null
+     }
+    ]
+   }
+  ],
+  "business_facts": [
+   {
+    "text": "Two reporting segments. Optical Networking (fibre, cables, specialty cables, optical connectivity) had segment revenue of Rs 4,486 Cr in FY26 (94% of the two segments) and Rs 4,302 Cr in H1 FY27 (96%). STL Digital (digital and technology solutions) had Rs 284 Cr (6%) and Rs 159 Cr (4%). Segment revenue is before inter-segment eliminations (Rs 25 Cr in FY26, Rs 22 Cr in H1 FY27); consolidated revenue from continuing operations was Rs 4,745 Cr in FY26 and Rs 4,439 Cr in H1 FY27.",
+    "title": "Where revenue comes from",
+    "period": "FY26 and H1 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Consolidated segment results table"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "STL calls itself India's #1 end-to-end optical manufacturer. Its global market share in optical fibre cable (OFC) outside China was 8% in FY26 and 9% in H1 FY27, up from 7% in H1 FY26 (STL sales volume / total market demand; CRU and STL estimates). Optical connectivity attach rate (optical connectivity revenue / OFC revenue): 22% in FY25, 15% in FY26, 24% in H1 FY27 (20% in H1 FY26).",
+    "title": "Market position and connectivity attach rate",
+    "period": "FY25 to H1 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Slides 4 and 16"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Slides 5 and 20"
+     },
+     {
+      "url": "https://nsearchives.nseindia.com/corporate/STLTECH_17052025150212_SEintimationQ4FY25Earningscalloutcome_signed.pdf",
+      "label": "STL Q4 FY25 results presentation",
+      "locator": "Slide 15"
+     }
+    ],
+    "category": "capabilities"
+   },
+   {
+    "text": "Share of revenue from continuing operations (FY26 Rs 4,745 Cr; H1 FY27 Rs 4,439 Cr): data centre and cloud 1% in FY26 and 33% in H1 FY27; large enterprises 17% and 14%; telecom and citizen networks 82% and 53%. No single customer contributed more than 10% of revenue in FY25 or FY26. The three-way split is the grouping used since the Q1 FY27 presentation; the Q4 FY26 presentation showed enterprise and data centre together at 19% for FY26.",
+    "title": "Customer segments and concentration",
+    "period": "FY26 and H1 FY27",
+    "metrics": [
+     {
+      "unit": "% of revenue",
+      "label": "Telecom & citizen networks, H1 FY27",
+      "value": 53
+     },
+     {
+      "unit": "% of revenue",
+      "label": "Data centre & cloud, H1 FY27",
+      "value": 33
+     },
+     {
+      "unit": "% of revenue",
+      "label": "Large enterprises, H1 FY27",
+      "value": 14
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Slide 23"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Slide 24"
+     },
+     {
+      "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf",
+      "label": "STL Q4 FY26 results presentation",
+      "locator": "Slide 26"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dd5015f0-cbf9-4237-b96c-b72ded707e24.pdf",
+      "label": "STL Annual Report FY26",
+      "locator": "Note 43, segment information"
+     }
+    ],
+    "category": "customers"
+   },
+   {
+    "text": "Share of revenue from continuing operations. North America: 25% in FY25, 39% in FY26, 61% in H1 FY27. Europe: about 40% in FY26 (the call said 40%, the presentation 39%) and 21% in H1 FY27. Rest of world: 22% in FY26 and 18% in H1 FY27. In the audited accounts, customers outside India were 80% of revenue in FY25 (Rs 3,197 Cr of Rs 3,996 Cr) and 84% in FY26 (Rs 3,969 Cr of Rs 4,745 Cr).",
+    "title": "Revenue by region",
+    "period": "FY25 to H1 FY27",
+    "metrics": [
+     {
+      "unit": "% of revenue",
+      "label": "North America, FY25",
+      "value": 25
+     },
+     {
+      "unit": "% of revenue",
+      "label": "North America, FY26",
+      "value": 39
+     },
+     {
+      "unit": "% of revenue",
+      "label": "North America, H1 FY27",
+      "value": 61
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d9792f14-5da1-407c-988c-72dc2efbbfc7.pdf",
+      "label": "STL Q4 FY26 earnings call transcript",
+      "locator": null
+     },
+     {
+      "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf",
+      "label": "STL Q4 FY26 results presentation",
+      "locator": "Slide 26"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Slide 23"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dd5015f0-cbf9-4237-b96c-b72ded707e24.pdf",
+      "label": "STL Annual Report FY26",
+      "locator": "Note 43, geographical information"
+     }
+    ],
+    "category": "geography"
+   },
+   {
+    "text": "10+ advanced manufacturing facilities with zero waste to landfill and zero liquid discharge; manufacturing in North America, Europe and Asia, with products delivered in more than 100 countries. 805+ patents filed and granted at Q2 FY27, excluding 8 patents being transferred to Invenia (785+ at Q1 FY27).",
+    "title": "Manufacturing base and patents",
+    "period": "Q2 FY27",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Slide 4 and press release"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Slide 5"
+     }
+    ],
+    "category": "footprint"
+   },
+   {
+    "text": "Digital and technology solutions for telcos and enterprises, reported from continuing operations. Revenue Rs 298 Cr in FY24, Rs 290 Cr in FY25, Rs 284 Cr in FY26. EBITDA was a loss of Rs 83 Cr in FY24 and Rs 23 Cr in FY25, and a profit of Rs 3 Cr in FY26. 9 new customers were added in FY26, taking the total to 35.",
+    "title": "STL Digital",
+    "period": "FY24 to FY26",
+    "sources": [
+     {
+      "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf",
+      "label": "STL Q4 FY26 results presentation",
+      "locator": "Slide 29"
+     },
+     {
+      "url": "https://nsearchives.nseindia.com/corporate/STLTECH_17052025150212_SEintimationQ4FY25Earningscalloutcome_signed.pdf",
+      "label": "STL Q4 FY25 results presentation",
+      "locator": "Slide 20"
+     }
+    ],
+    "category": "business_model"
+   },
+   {
+    "text": "Open order book Rs 35,274 Cr at 30 September 2026, up from Rs 18,618 Cr at 30 June 2026; Rs 3,021 Cr of it is scheduled for Q3 FY27. The Q2 FY27 call measures the book from Rs 7,687 Cr at the start of FY27, but the Q4 FY26 call gave Rs 7,309 Cr as the FY26 closing book and Rs 7,687 Cr as FY26 order inflow. H1 FY27 wins include a US$1.2 bn hyperscaler agreement for CY26 to CY30 (a potential value), a US$1.11 bn hyperscaler Product Award Letter for FY27 to FY29, US$288 Mn and US$210 Mn cable deals and a Rs 960 Cr Indian telecom contract: awards, not delivered revenue. Management says more revenue now comes from this scheduled backlog and spot orders are a negligible share (Q2 FY27 call).",
+    "title": "Order book and large awards",
+    "period": "30 September 2026 (Q2 FY27)",
+    "sources": [
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+      "label": "STL Q2 FY27 results filing (press release and presentation)",
+      "locator": "Press release; slides 15 and 24"
+     },
+     {
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf",
+      "label": "STL Q1 FY27 results presentation and filing",
+      "locator": "Slides 15 and 25"
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cde0da46-b120-452c-aefd-38be56db37c6.pdf",
+      "label": "STL Q2 FY27 earnings call transcript (23 Oct 2026)",
+      "locator": null
+     },
+     {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d9792f14-5da1-407c-988c-72dc2efbbfc7.pdf",
+      "label": "STL Q4 FY26 earnings call transcript",
+      "locator": null
+     }
+    ],
+    "category": "expansion"
+   },
+   {
+    "text": "Revenue Rs 4,083 Cr in FY24, Rs 3,996 Cr in FY25, Rs 4,745 Cr in FY26. EBITDA Rs 527 Cr (12.9%), Rs 452 Cr (11.3%) and Rs 628 Cr (13.2%). FY24 is shown on the same continuing-operations basis in the Q4 FY25 presentation.",
+    "title": "Scale and profitability, continuing operations",
+    "period": "FY24 to FY26",
+    "sources": [
+     {
+      "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf",
+      "label": "STL Q4 FY26 results presentation",
+      "locator": "Slide 28"
+     },
+     {
+      "url": "https://nsearchives.nseindia.com/corporate/STLTECH_17052025150212_SEintimationQ4FY25Earningscalloutcome_signed.pdf",
+      "label": "STL Q4 FY25 results presentation",
+      "locator": "Slide 26"
+     }
+    ],
+    "category": "business_model"
+   }
+  ],
+  "what_changed": {
+   "text": "Data centre and cloud customers were 1% of FY26 revenue from continuing operations (Rs 4,745 Cr) and 33% of H1 FY27 revenue (Rs 4,439 Cr); North America's share rose from 39% to 61%. EBITDA margin excluding a one-time Rs 161 Cr US tariff refund was 24.4% in H1 FY27 and 27.1% in Q2 FY27, against 13.2% for FY26; the reported H1 margin was 28.0%. Management credits better capacity utilisation and product and customer mix, and says data-centre solutions earn higher margins than telecom but gives no figure. The comparison sets a half-year against a full year.",
+   "period": "FY26 vs H1 FY27",
+   "sources": [
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf",
+     "label": "STL Q2 FY27 results filing (press release and presentation)",
+     "locator": "Slides 22-23 and segment results table"
+    },
+    {
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a08fac5-bc05-4f79-acee-f6a5076525cd.pdf",
+     "label": "STL Q1 FY27 earnings call transcript",
+     "locator": null
+    },
+    {
+     "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cde0da46-b120-452c-aefd-38be56db37c6.pdf",
+     "label": "STL Q2 FY27 earnings call transcript (23 Oct 2026)",
+     "locator": null
+    }
+   ],
+   "headline": "Data centre & cloud rose from 1% of FY26 revenue to 33% in H1 FY27; operational EBITDA margin from 13.2% to 24.4%"
+  }
+ },
+ "about_sources": [
+  {
+   "label": "STL Q2 FY24 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ada3a160-f761-4b79-bd64-2b5f16f5d072.pdf"
+  },
+  {
+   "label": "STL Q4 FY24 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/ab8a5353-690d-44b9-9a2c-85e662c1313e.pdf"
+  },
+  {
+   "label": "STL Q3 FY25 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/98f6b077-32ee-41f8-b96d-a36366cf2a48.pdf"
+  },
+  {
+   "label": "STL Q4 FY25 results presentation",
+   "url": "https://nsearchives.nseindia.com/corporate/STLTECH_17052025150212_SEintimationQ4FY25Earningscalloutcome_signed.pdf"
+  },
+  {
+   "label": "STL Q4 FY25 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3a33a16d-778d-4047-8e61-79e95df6983b.pdf"
+  },
+  {
+   "label": "STL Q4 FY26 results presentation",
+   "url": "https://stl.tech/wp-content/uploads/2026/05/Investor-Earnings-Presentation.pdf"
+  },
+  {
+   "label": "STL Q4 FY26 earnings call transcript",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/d9792f14-5da1-407c-988c-72dc2efbbfc7.pdf"
+  },
+  {
+   "label": "STL Q2 FY27 results filing (press release and presentation)",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/63bc1a88-0f77-4aeb-a7b6-f1dd382b0172.pdf"
+  },
+  {
+   "label": "STL Q1 FY27 results presentation and filing",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffa18a79-e103-49db-ba78-2e6d478a9a9a.pdf"
+  },
+  {
+   "label": "STL Q1 FY27 earnings call transcript",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a08fac5-bc05-4f79-acee-f6a5076525cd.pdf"
+  },
+  {
+   "label": "STL Q2 FY27 earnings call transcript (23 Oct 2026)",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cde0da46-b120-452c-aefd-38be56db37c6.pdf"
+  },
+  {
+   "label": "STL Annual Report FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/dd5015f0-cbf9-4237-b96c-b72ded707e24.pdf"
+  }
+ ]
+}

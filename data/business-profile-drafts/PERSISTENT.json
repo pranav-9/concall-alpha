@@ -1,0 +1,287 @@
+{
+  "company": "PERSISTENT",
+  "company_name": "Persistent Systems",
+  "prepared_on": "2026-10-24",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-10-23",
+  "about_company": {
+    "about_short": "AI-led, platform-driven digital engineering and enterprise modernization partner.",
+    "business_intro": "Persistent Systems builds, modernises and runs software for enterprises, from product engineering to data, cloud and AI work, and bills mostly on time-and-material or fixed-price contracts. Its clients are software and tech companies, banks and insurers, and healthcare and life-science firms, 81.4% of them by revenue in North America (Q2 FY27), served mainly from India.",
+    "about_long": "Persistent Systems is a Pune-based digital engineering firm that builds and modernises software for enterprises: product and platform engineering, data and AI, cloud modernisation, design-led work and agentic business automation. It sells across three verticals: software and hi-tech companies (42.8% of Q2 FY27 revenue), banks and insurers (33.7%) and healthcare and life sciences (23.5%). North America brings in 81.4% of revenue, and most of the work is delivered from India, which carries 84.3% of effort. Contracts are time-and-material or fixed-price. Revenue was $1,654.4M in FY26 and $487.6M in Q2 FY27, up 20.0% year on year. These are Persistent's own consolidated figures; the agreed combination with Nagarro, a European digital engineering firm, had not closed by October 2026 and is not in them.",
+    "company_timeline": [
+      {
+        "year": 1990,
+        "title": "Founded; first work on database indexing",
+        "detail": "The company dates its inception to 1990, when it built database indexes and other structures.",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Slide 4"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "title": "IPO, 93x oversubscribed",
+        "detail": "Persistent listed in 2010; the issue was oversubscribed 93 times.",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Slide 4"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Annual revenue crosses $1 billion (FY23)",
+        "detail": "Revenue from operations was $1,036.0M in FY23 (year to March 2023), up 35.3% on FY22, and $1,186.0M in FY24.",
+        "sources": [
+          {
+            "label": "Investor presentation Q4 FY24",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c994b965-0fb1-43ce-8854-3e8ad422cb1c.pdf",
+            "locator": "Fact sheet"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Signs $650M+, 6.5-year deal with a global tech company",
+        "detail": "Signed in Q1 FY27: a 6.5-year services agreement with a leading global technology company, total contract value above $650M. Management said 75-80% or more of it had ramped up by Q2 FY27.",
+        "sources": [
+          {
+            "label": "Investor presentation Q1 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b69fe96-720a-48da-9ace-c045c4422419.pdf"
+          },
+          {
+            "label": "Earnings call transcript Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Signs agreement to combine with Nagarro",
+        "detail": "Business combination agreement signed in late June 2026. The tender for Nagarro shares closed with about 94.04% accepted (October 2026); some regulatory approvals were still pending, so the deal had not closed and Nagarro is not in reported figures.",
+        "sources": [
+          {
+            "label": "Investor presentation Q1 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b69fe96-720a-48da-9ace-c045c4422419.pdf"
+          },
+          {
+            "label": "Earnings call transcript Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "Top 5 clients rose to 38.1% of revenue (Q2 FY27)",
+        "text": "The five largest clients were 31.3% of revenue in FY25 and 32.2% in FY26, then 33.2% in Q1 FY27 and 38.1% in Q2 FY27 as the $650M+ technology-client deal ramped up. The top 10 clients were 46.8% of Q2 FY27 revenue. Revenue from the top 5 grew 38.9% year on year in Q2 FY27.",
+        "period": "FY25 to Q2 FY27",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Fact sheet, slide 44"
+          },
+          {
+            "label": "Earnings call transcript Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Top 5, FY25",
+            "value": 31.3,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Top 5, FY26",
+            "value": 32.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Top 5, Q1 FY27",
+            "value": 33.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Top 5, Q2 FY27",
+            "value": 38.1,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "North America is 81.4% of revenue (Q2 FY27)",
+        "text": "In Q2 FY27, North America brought in 81.4% of revenue, India 9.2%, Europe 7.1% and the rest of the world 2.3%. The split has barely moved: North America was 80.8% in FY25 and 80.6% in FY26.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Fact sheet, slide 43"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "North America",
+            "value": 81.4,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "India",
+            "value": 9.2,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Europe",
+            "value": 7.1,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Rest of World",
+            "value": 2.3,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "customers",
+        "title": "One healthcare client was 10.5% of FY25 revenue",
+        "text": "A single client in Healthcare & Life Sciences brought in 10.5% of FY25 consolidated revenue (Rs 12,593.7 out of Rs 1,19,387.17, both in Rs million). The year before, the client above the 10% line sat in Software, Hi-Tech & Emerging Industries (Rs 9,248.88 million in FY24).",
+        "period": "FY25",
+        "sources": [
+          {
+            "label": "Annual report FY25",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/659e0149-a77e-46a1-adab-05e676fe9996.pdf",
+            "locator": "Note 34, segment information"
+          }
+        ]
+      },
+      {
+        "category": "customers",
+        "title": "Clients include 18 of the Fortune 50",
+        "text": "The company counts 18 of the Fortune 50 as clients, along with 9 of the top 10 technology companies and 7 of the top 10 US banks (Q2 FY27 presentation). It had 218 clients above $1M of trailing revenue and 4 above $75M in Q2 FY27.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Slides 7 and 44"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "29,598 people, 25,452 of them in India",
+        "text": "Headcount was 29,598 at the end of Q2 FY27 (27,502 at FY26 end): 25,452 in India, 3,477 in North America, 432 in Europe and 237 elsewhere. India carried 84.3% of the delivery effort in Q2 FY27.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Slides 5 and 45"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Each vertical earns 35-37% before shared costs (FY26)",
+        "text": "Segment results before unallocated costs, depreciation and finance costs were 34.7% of segment revenue for BFSI, 37.2% for Healthcare & Life Sciences and 35.0% for Software, Hi-Tech & Emerging Industries in FY26. Professional and employee costs are not split by segment, so these are not operating margins. Contracts are time-and-material or fixed-price.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Financial results Q2 FY27 (segment note)",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65a6126a-e1b1-4c5b-a0d8-5b9648dc32b6.pdf",
+            "locator": "Note 2, segment information"
+          },
+          {
+            "label": "Annual report FY25",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/659e0149-a77e-46a1-adab-05e676fe9996.pdf",
+            "locator": "Accounting policies, revenue recognition"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "Five service lines plus its own AI platform, SASVA",
+        "text": "Services are grouped into Product & Platform Engineering, Data & Artificial Intelligence, Cloud-enabled Enterprise Modernization, CX & Design-Led Transformation and Agentic Business Automation (the last renamed from Intelligent Automation in Q1 FY27). Its SASVA platform speeds up software development and runs on its own tuned models as well as third-party ones.",
+        "period": "Q2 FY27",
+        "sources": [
+          {
+            "label": "Investor presentation Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+            "locator": "Slide 6"
+          },
+          {
+            "label": "Earnings call transcript Q2 FY27",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Mix shifted from tech clients to healthcare and banks, then back",
+      "text": "Software, Hi-Tech & Emerging Industries fell from 47.4% of revenue in FY23 to 39.8% in FY26, while Healthcare & Life Sciences rose from 19.7% to 25.6% and BFSI from 32.9% to 34.6%. In Q2 FY27 the large technology-client deal pushed Software, Hi-Tech back to 42.8% of revenue, and the top 5 clients to 38.1%.",
+      "period": "FY23 to Q2 FY27",
+      "sources": [
+        {
+          "label": "Investor presentation Q4 FY24",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c994b965-0fb1-43ce-8854-3e8ad422cb1c.pdf",
+          "locator": "Fact sheet"
+        },
+        {
+          "label": "Investor presentation Q4 FY26",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb576c3c-6adf-4f63-9347-4de1b08d8a60.pdf",
+          "locator": "Fact sheet"
+        },
+        {
+          "label": "Investor presentation Q2 FY27",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf",
+          "locator": "Fact sheet, slides 43-44"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Persistent Q2 FY27 investor presentation & fact sheet",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/69eb4f2c-1eb5-4654-a500-c7bef33d2f19.pdf"
+    },
+    {
+      "label": "Persistent Q2 FY27 financial results",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65a6126a-e1b1-4c5b-a0d8-5b9648dc32b6.pdf"
+    },
+    {
+      "label": "Persistent Q2 FY27 earnings-call transcript",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524eadda-3966-4f4f-8888-bfaf2cb0d69e.pdf"
+    },
+    {
+      "label": "Persistent Q1 FY27 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3b69fe96-720a-48da-9ace-c045c4422419.pdf"
+    },
+    {
+      "label": "Persistent Q1 FY27 earnings-call transcript",
+      "url": "https://www.persistent.com/wp-content/uploads/2026/08/Analyst-Call-Transcript-Q1FY27.pdf"
+    },
+    {
+      "label": "Persistent Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eb576c3c-6adf-4f63-9347-4de1b08d8a60.pdf"
+    },
+    {
+      "label": "Persistent Q4 FY24 investor presentation",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c994b965-0fb1-43ce-8854-3e8ad422cb1c.pdf"
+    },
+    {
+      "label": "Persistent annual report FY2024-25",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/659e0149-a77e-46a1-adab-05e676fe9996.pdf"
+    }
+  ]
+}

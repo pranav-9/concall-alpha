@@ -1,0 +1,367 @@
+{
+  "company": "SAILIFE",
+  "company_name": "Sai Life Sciences Limited",
+  "prepared_on": "2026-11-13",
+  "review_status": "draft_pending_review",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-12",
+  "about_company": {
+    "about_short": "An innovator-focused small-molecule CRDMO covering discovery (CRO) and CDMO, from early research to commercial supply.",
+    "about_long": "Sai Life Sciences operates as an integrated CRDMO for global pharmaceutical and biotech companies, combining discovery, development, and manufacturing capabilities on one platform. Its revenue engine is split between Discovery Services (CRO) and CMC Services (CDMO), allowing the company to support molecules from early drug discovery through process development, clinical supply, and commercial production. Most of the work is done in India, at an integrated R&D campus in Hyderabad and a manufacturing site in Bidar; small overseas labs in Greater Boston and Manchester, which management calls satellite centers, keep it close to customers and help bring larger programs back to India.",
+    "business_intro": "Sai Life Sciences is a contract research, development and manufacturing organization (CRDMO) for pharma and biotech innovators, focused on small-molecule drugs. Its Discovery Services arm (CRO) does chemistry, biology and drug-metabolism (DMPK) work for drug discovery; its CMC Services arm (CDMO) develops and makes active ingredients and intermediates, from clinical to commercial supply. Customers pay for dedicated scientist teams (FTE contracts) or per project or supply order (fee-for-service), and nearly all revenue comes from outside India.",
+    "company_timeline": [
+      {
+        "year": 1999,
+        "title": "Founded as a medicinal chemistry provider for US biotechs",
+        "detail": "Process R&D followed in 2002 and small-scale biotech manufacturing in 2004.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, Our Journey",
+            "locator": "p.20"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+            "label": "Q1 FY27 investor presentation, Our Growth Journey",
+            "locator": "Slide 13"
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "title": "Bought a 40 KL (kilolitre) plant at Bidar, now Unit IV",
+        "detail": "The plant (Merrifield Pharma) became Unit IV. Bidar now hosts about 700 KL of installed cGMP manufacturing capacity (30 September 2026).",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, Our Journey",
+            "locator": "p.20"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+            "label": "Q2 FY27 investor presentation, Global Presence",
+            "locator": "Slide 16"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "title": "Added biology to become a full discovery provider",
+        "detail": "A new production block (PB-07, more than 120 KL) also opened at Bidar that year.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, Our Journey",
+            "locator": "p.21"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+            "label": "Q1 FY27 investor presentation, Our Growth Journey",
+            "locator": "Slide 13"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "title": "Opened R&D labs in Manchester (UK) and Greater Boston (US)",
+        "detail": "The annual report dates both openings to 2019. On the August 2026 call the CFO put the Boston lab at 'somewhere around the end of 2020'.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, Our Journey",
+            "locator": "p.21"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/597af4ad-26ff-4921-8230-e5c8bcc718f3.pdf",
+            "label": "Q1 FY27 earnings call transcript, CFO answer on Boston and Manchester",
+            "locator": "p.14"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "title": "Listed on NSE and BSE; IPO cash repaid ₹720 Cr of debt",
+        "detail": "Shares listed on 18 December 2024. Finance costs fell 11.3% in FY25, which the annual report attributes to the repayment.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, notes to the consolidated accounts",
+            "locator": "Note 49, p.232"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, management discussion",
+            "locator": "p.40"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Added about 91 KL at Bidar; opened a peptide centre",
+        "detail": "In the quarter to June 2025 (Q1 FY26) a new Bidar block (PB-11 Phase II) began commercial operations, taking installed capacity to about 700 KL, and the Peptide Research Center opened on the Hyderabad campus.",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8346dc33-3f76-4839-81bf-2266e198b181.pdf",
+            "label": "Q1 FY26 investor presentation, Q1 FY26 Business Highlights",
+            "locator": "Slide 7"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, Our Journey",
+            "locator": "p.21"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "text": "19 of the 25 largest pharma companies, ranked by CY2025 market cap, are customers, among 300+ active customers across the US, UK, EU and Japan.",
+        "title": "Customer reach",
+        "period": "As at 31 March 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+            "label": "Q1 FY27 investor presentation, Key Highlights",
+            "locator": "Slide 12"
+          },
+          {
+            "url": "https://www.sailife.com/wp-content/uploads/2026/06/Earnings-Call-Transcript.pdf",
+            "label": "Q4 FY26 earnings call transcript, CEO remarks",
+            "locator": "p.2"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "The top 10 customers were 54% of total revenue, the top 5 were 37% and the largest single customer was 12%. Management says its top customer engagement spans several services, reducing concentration risk at any one service level.",
+        "title": "Customer concentration",
+        "period": "FY26",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Largest customer, FY26",
+            "value": 12
+          },
+          {
+            "unit": "% of revenue",
+            "label": "2-5, FY26",
+            "value": 25
+          },
+          {
+            "unit": "% of revenue",
+            "label": "6-10, FY26",
+            "value": 17
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.sailife.com/wp-content/uploads/2026/06/Earnings-Call-Transcript.pdf",
+            "label": "Q4 FY26 earnings call transcript, CEO remarks",
+            "locator": "p.3"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "Returning customers accounted for over 90% of revenue in both FY25 and FY26, while new customers continued to be added.",
+        "title": "Repeat business",
+        "period": "FY25 and FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/597af4ad-26ff-4921-8230-e5c8bcc718f3.pdf",
+            "label": "Q1 FY27 earnings call transcript, CFO remarks",
+            "locator": "p.6"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "99.4% of consolidated revenue from external customers came from customers outside India (₹2,124 Cr of ₹2,137 Cr; ₹12 Cr came from India). The base excludes ₹56 Cr of other operating income. In FY25 the share was 98.7%.",
+        "title": "Almost all revenue is earned outside India",
+        "period": "FY26 (year to 31 March 2026)",
+        "metrics": [
+          {
+            "unit": "% of revenue",
+            "label": "Outside India, FY26",
+            "value": 99.4
+          },
+          {
+            "unit": "% of revenue",
+            "label": "India, FY26",
+            "value": 0.6
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30618_SAILIFE_2025_2026_A_19707296_25082026191312.pdf",
+            "label": "Annual report FY2025-26, consolidated Note 42 (segment reporting)",
+            "locator": "p.316"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30618_SAILIFE_2025_2026_A_19707296_25082026191312.pdf",
+            "label": "Annual report FY2025-26, consolidated Note 27 (revenue from operations)",
+            "locator": "p.307"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+            "label": "Annual report FY2024-25, consolidated Note 41 (segment reporting)",
+            "locator": "p.226"
+          }
+        ],
+        "category": "geography"
+      },
+      {
+        "text": "In operation: about 700 KL (kilolitres) of cGMP manufacturing capacity at Bidar, an integrated R&D campus at Genome Valley (Hyderabad), a process R&D lab at Alderley Park (Manchester) and an exploratory biology lab in Greater Boston, with 4,400+ people (2,500+ in R&D) at 30 September 2026. Ready but not yet in commercial production: about 220 KL more at Bidar, in final quality trials (6 Nov 2026). Planned: a second 225 KL Bidar block, moved from Q4 FY27 to early Q3 FY28, about two quarters later, and a new manufacturing site in Telangana, where the company expects to break ground in Q4 FY27. The CFO calls Boston and Manchester 'satellite centers'.",
+        "title": "Where the work is done",
+        "period": "30 Sep 2026; plans as of the 6 Nov 2026 call",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+            "label": "Q2 FY27 investor presentation, Global Presence",
+            "locator": "Slide 16"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89557f77-2b3c-497b-99e7-f2bb3b3a05cf.pdf",
+            "label": "Q2 FY27 earnings call transcript, CFO remarks on capacity, headcount and the new site",
+            "locator": "pp.4, 5, 15"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/597af4ad-26ff-4921-8230-e5c8bcc718f3.pdf",
+            "label": "Q1 FY27 earnings call transcript, CFO answer on Boston and Manchester",
+            "locator": "p.14"
+          }
+        ],
+        "category": "footprint"
+      },
+      {
+        "text": "Pharma companies were 94% of CMC revenue in FY26 (91% in FY25) and biotech 6% (9%). In Discovery, pharma was 48% of revenue in FY26 (38% in FY25) and biotech 52% (62%). Each split is of that business's own revenue.",
+        "title": "Pharma versus biotech, by business",
+        "period": "FY25 and FY26",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+            "label": "Q1 FY27 investor presentation, CMC Services (CDMO)",
+            "locator": "Slide 21"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+            "label": "Q1 FY27 investor presentation, Discovery Services (CRO)",
+            "locator": "Slide 18"
+          }
+        ],
+        "category": "customers"
+      },
+      {
+        "text": "As on 30 September 2026: 34 active commercial molecules and 14 in Phase III or pre-registration. Commercial molecules were 34 on the 15 May 2026 call and 33 on the 7 Aug 2026 call, after one molecule churned (the CFO says the August deck's 34 was a typo). One late-phase molecule moved to commercial in Q2 FY27. Late phase was 11 at 31 March 2026, 14 by June after three additions, and 14 at September (one in, one out).",
+        "title": "Molecule pipeline",
+        "period": "31 Mar 2026 to 30 Sep 2026",
+        "sources": [
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+            "label": "Q2 FY27 investor presentation, Key Highlights",
+            "locator": "Slide 14"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89557f77-2b3c-497b-99e7-f2bb3b3a05cf.pdf",
+            "label": "Q2 FY27 earnings call transcript, CFO answers on the molecule counts",
+            "locator": "pp.7, 10"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/597af4ad-26ff-4921-8230-e5c8bcc718f3.pdf",
+            "label": "Q1 FY27 earnings call transcript, CFO remarks",
+            "locator": "p.5"
+          },
+          {
+            "url": "https://www.sailife.com/wp-content/uploads/2026/06/Earnings-Call-Transcript.pdf",
+            "label": "Q4 FY26 earnings call transcript, CEO remarks",
+            "locator": "p.2"
+          }
+        ],
+        "category": "capabilities"
+      },
+      {
+        "text": "The audited accounts show one segment, 'Contract research and manufacturing', and no segment margin is published. The CDMO/CRO split is management's own, from its investor presentations, on a consolidated basis with no acquisition or disposal reported for FY22 to FY26. The presentations' CMC line is audited CDMO revenue plus other operating income: in FY26, ₹1,361 Cr plus ₹56 Cr made ₹1,417 Cr, against ₹775 Cr for Discovery. Mix percentages on this page are each business's revenue as a share of the two combined.",
+        "title": "How Sai reports its two businesses",
+        "period": "FY26, consolidated",
+        "sources": [
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30618_SAILIFE_2025_2026_A_19707296_25082026191312.pdf",
+            "label": "Annual report FY2025-26, consolidated Note 42 (segment reporting)",
+            "locator": "p.316"
+          },
+          {
+            "url": "https://nsearchives.nseindia.com/annual_reports/AR_30618_SAILIFE_2025_2026_A_19707296_25082026191312.pdf",
+            "label": "Annual report FY2025-26, consolidated Note 27 (revenue from operations)",
+            "locator": "p.307"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+            "label": "Q2 FY27 investor presentation, CMC Services (CDMO)",
+            "locator": "Slide 23"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+            "label": "Q2 FY27 investor presentation, Discovery Services (CRO)",
+            "locator": "Slide 20"
+          }
+        ],
+        "category": "business_model"
+      }
+    ],
+    "what_changed": {
+      "text": "The 19 large-pharma customers contributed 28% of revenue in FY22 and 49% in FY26. Management attributes this to large pharma increasingly consolidating the full life cycle, from early development to commercial manufacturing.",
+      "period": "FY22 to FY26",
+      "sources": [
+        {
+          "url": "https://www.sailife.com/wp-content/uploads/2026/06/Earnings-Call-Transcript.pdf",
+          "label": "Q4 FY26 earnings call transcript, CEO and CFO remarks",
+          "locator": "pp.2, 4"
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+          "label": "Q1 FY27 investor presentation, Key Highlights",
+          "locator": "Slide 12"
+        }
+      ],
+      "headline": "Large pharma became about half of revenue"
+    }
+  },
+  "about_sources": [
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89557f77-2b3c-497b-99e7-f2bb3b3a05cf.pdf",
+      "label": "Q2 FY27 earnings call transcript (6 Nov 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15530947-ecd4-4f8d-99b5-3d59b47f1e78.pdf",
+      "label": "Q2 FY27 investor presentation"
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_30618_SAILIFE_2025_2026_A_19707296_25082026191312.pdf",
+      "label": "FY26 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8281e663-cf99-4bc9-bd64-2284b74ea6fa.pdf",
+      "label": "FY25 annual report"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/597af4ad-26ff-4921-8230-e5c8bcc718f3.pdf",
+      "label": "Q1 FY27 earnings call transcript (7 Aug 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b86f38d-7a42-4a09-8c5d-4bf013f94a85.pdf",
+      "label": "Q1 FY27 investor presentation"
+    },
+    {
+      "url": "https://www.sailife.com/wp-content/uploads/2026/06/Earnings-Call-Transcript.pdf",
+      "label": "Q4 FY26 earnings call transcript (15 May 2026)"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8346dc33-3f76-4839-81bf-2266e198b181.pdf",
+      "label": "Q1 FY26 investor presentation"
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/615438d9-d874-482e-b06a-8706e28f2f77.pdf",
+      "label": "Q4 FY25 investor presentation"
+    }
+  ]
+}

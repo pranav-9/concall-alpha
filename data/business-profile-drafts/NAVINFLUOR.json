@@ -1,10 +1,10 @@
 {
   "company": "NAVINFLUOR",
   "company_name": "Navin Fluorine International Ltd",
-  "prepared_on": "2026-10-30",
+  "prepared_on": "2026-11-12",
   "review_status": "user_approved",
   "source_period": "Q2 FY27",
-  "latest_source_date": "2026-10-30",
+  "latest_source_date": "2026-11-06",
   "about_company": {
     "about_long": "Navin Fluorine International, founded in 1967 at Surat, makes fluorine-based chemicals in three verticals. High Performance Products (HPP) sells refrigerant gases under the Mafron brand, including R22 and R32, HFO made under a long-term supply contract first signed with Honeywell and now held by Solstice Advanced Materials, and inorganic fluorides and hydrofluoric acid. Specialty Chemicals makes fluoro-intermediates for agrochemical and pharma companies in multi-purpose plants at Surat and Dahej. CDMO, branded Navin Molecular since FY24, develops and manufactures pharma intermediates for innovators from Dewas and Manchester Organics in the UK. The company makes its own hydrofluoric acid, its core input, and started a new AHF plant at Dahej in FY26. About 67% of FY26 revenue came from exports. An Advanced Materials business, starting with a data-centre liquid coolant built with Chemours, is still being set up and is not yet a reported vertical.",
     "about_short": "Navin Fluorine is an Indian fluorochemicals maker: refrigerant gases and inorganic fluorides (HPP), specialty fluoro-intermediates, and contract pharma manufacturing (CDMO).",
@@ -99,7 +99,7 @@
         "category": "capabilities"
       },
       {
-        "text": "Navin makes HFO refrigerants at Dahej under a long-term supply contract first signed with Honeywell for seven years and now held by Solstice Advanced Materials US. In October 2026 it was extended by four years over the original seven, adding about $180 million of revenue potential for a total contract value of about $590 million over 11 years.",
+        "text": "Navin makes HFO refrigerants at Dahej under a long-term supply contract first signed with Honeywell for seven years and now held by Solstice Advanced Materials US. In October 2026 it was extended by four years, to December 2032, adding about $180 million of revenue potential for a total contract value of about $590 million over 11 years. Management says the $180 million rests on the customer's minimum expected quantities and that contract pricing is a pass-through.",
         "title": "HFO supply contract extended to 11 years",
         "period": "Oct 2026",
         "sources": [
@@ -112,6 +112,11 @@
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8efd175a-4c8d-467b-aa33-b788176175f2.pdf",
             "label": "Navin Fluorine Q1 FY27 earnings call transcript",
             "locator": "p. 15"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8208e424-002b-4299-b68d-4bc45311047e.pdf",
+            "label": "Navin Fluorine Q2 FY27 earnings call transcript",
+            "locator": "pp. 3, 7, 8, 13"
           }
         ],
         "category": "customers"
@@ -169,6 +174,16 @@
             "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
             "label": "Navin Fluorine Integrated Annual Report 2025-26",
             "locator": "Key Milestones (pp. 16-17)"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6338bc90-8568-4ce2-b9f0-2a96a182681f.pdf",
+            "label": "Navin Fluorine Q2 FY26 earnings call transcript",
+            "locator": "p. 4"
+          },
+          {
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4d4f9ad7-3c40-4074-836c-c692608d15e9.pdf",
+            "label": "Navin Fluorine Q3 FY25 earnings call transcript",
+            "locator": "pp. 12, 20"
           }
         ]
       },
@@ -226,6 +241,18 @@
     {
       "label": "Navin Fluorine Annual Report 2023-24",
       "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/56a74eb3-6e0e-4915-83e8-135f894a9f6b.pdf"
+    },
+    {
+      "label": "Navin Fluorine Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8208e424-002b-4299-b68d-4bc45311047e.pdf"
+    },
+    {
+      "label": "Navin Fluorine Q2 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6338bc90-8568-4ce2-b9f0-2a96a182681f.pdf"
+    },
+    {
+      "label": "Navin Fluorine Q3 FY25 earnings call transcript",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/4d4f9ad7-3c40-4074-836c-c692608d15e9.pdf"
     }
   ]
 }
