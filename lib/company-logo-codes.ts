@@ -49,6 +49,7 @@ export const COMPANY_LOGO_CODES: ReadonlySet<string> = new Set([
   "FLUOROCHEM",
   "GALAPREC",
   "GLAND",
+  "GMMPFAUDLR",
   "GOLDIAM",
   "GOODLUCK",
   "GREAVESCOT",
