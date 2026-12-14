@@ -1,0 +1,341 @@
+{
+  "company": "GMMPFAUDLR",
+  "company_name": "GMM Pfaudler Limited",
+  "prepared_on": "2026-12-14",
+  "review_status": "user_approved",
+  "source_period": "Q2 FY27",
+  "latest_source_date": "2026-11-05",
+  "about_company": {
+    "about_short": "Makes glass-lined reactors and other process equipment for chemical, pharma and industrial plants, in India and abroad.",
+    "about_long": "GMM Pfaudler makes process equipment for chemical, pharmaceutical and other process plants, led by Pfaudler glass-lined reactors and vessels, where management puts its market share at 40-50%. Since Q1 FY27 it reports four global divisions: Corrosion Resistant Technologies (glass-lined and fluoropolymer equipment, a derived 49% of H1 FY27 revenue), Process Performance Technologies (mixing, filtration, drying, separation and sealing, 29%), Process System Technologies (complete process and modular systems, 14%) and Heavy Engineering Technologies (engineered-to-order equipment from India for nuclear, power and oil and gas, 8%). It earns revenue on equipment orders and on services and spares for its installed base, which were 29.5% of FY26 product-line revenue. Operations outside India earned 72% of FY26 consolidated revenue from a footprint of 19 manufacturing facilities across four continents, built mainly through acquisitions led by the global Pfaudler business. Industries outside chemicals and pharma brought 42% of FY26 order intake, up from 23% in FY23.",
+    "business_intro": "GMM Pfaudler designs and builds equipment that chemical and pharmaceutical plants use to react, mix, filter, dry and store corrosive materials, and is best known for Pfaudler glass-lined reactors. It sells equipment against orders from plant owners and engineering contractors, and earns recurring revenue from services, spares and refurbishment on its installed base. About seven-tenths of revenue is earned outside India, through subsidiaries in Europe, the Americas and Asia.",
+    "company_timeline": [
+      {
+        "year": 1962,
+        "title": "Incorporated as Gujarat Machinery Manufacturers",
+        "detail": "Incorporated in India on 17 November 1962 as Gujarat Machinery Manufacturers Limited; the registered office is at Karamsad, Gujarat.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "title": "Acquires HDO Technologies",
+        "detail": "A bolt-on acquisition in 2021; management says the work done through HDO gave it a footing in the nuclear industry.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          },
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=405cfdbd-600f-4dc1-8a3a-0cbc4fce9be1.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "title": "Acquires Mixel and MixPro mixing businesses",
+        "detail": "Mixel (France) and MixPro (Professional Mixing Equipment, Canada) were added in 2023 and, with Mixion in India and later SEMCO, form the group's mixing platform.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abe1b8dc-3b81-47e2-951d-ce2bd0e83f00.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires 51% of GMM Inox in Poland",
+        "detail": "A 51% stake in GMM Inox sp. z o.o. for a capital contribution of about ₹25.30 Cr, a subsidiary from 10 June 2025; Poland is becoming a low-cost manufacturing hub for Europe.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "title": "Acquires SEMCO in Brazil",
+        "detail": "100% of SEMCO Tecnologia em Processos bought through Pfaudler Ltda. for about ₹162 Cr, a subsidiary from 11 August 2025 (Q2 FY26); it adds mixing for mining, metals and minerals and water treatment.",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "title": "Reorganises into four global divisions",
+        "detail": "From Q1 FY27 (April-June 2026) the businesses are run and reported as CRT, PPT, HET and PST instead of by region, overseen by Group CEO Gregory Gelhaus and Group CFO Ankit Nayyar.",
+        "sources": [
+          {
+            "label": "Q1 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cc7309b-c09d-4908-93d4-08c1a8024d0a.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf"
+          }
+        ]
+      }
+    ],
+    "business_facts": [
+      {
+        "category": "customers",
+        "title": "Pharma makers and chip makers lead recent demand",
+        "text": "Glass-lined demand in India over the two quarters to Q2 FY27 came mainly from pharma makers such as Divi's, MSN and Sai Life adding capacity, and Indian customers placed close to ₹150 Cr of peptide orders in about six months. In the US, the Edlon business supplies high-purity lined systems to semiconductor makers including Micron and Intel. The company does not disclose customer concentration.",
+        "period": "FY26 to H1 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=405cfdbd-600f-4dc1-8a3a-0cbc4fce9be1.pdf"
+          },
+          {
+            "label": "Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b898ceb5-6fa9-44e1-b612-1fc569d993c6.pdf"
+          }
+        ]
+      },
+      {
+        "category": "geography",
+        "title": "Overseas operations earn 72% of revenue",
+        "text": "On the segment note, India earned ₹976.42 Cr and overseas operations ₹2,547.52 Cr of FY26 consolidated revenue of ₹3,523.94 Cr (FY25: ₹853.62 Cr and ₹2,345.07 Cr of ₹3,198.69 Cr). On a standalone basis, the Indian parent exported 11.79% of its FY26 turnover.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "India",
+            "value": 27.7,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Overseas",
+            "value": 72.3,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Services were 29.5% of FY26 revenue",
+        "text": "FY26 consolidated revenue by product line was Technologies ₹2,035.53 Cr (58.0%), Services ₹1,036.31 Cr (29.5%) and Systems ₹437.36 Cr (12.5%) of ₹3,509.20 Cr. Services cover support across the equipment's life, from installation to refurbishment; management says it lost some European service share and is working to win it back.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          },
+          {
+            "label": "Q1 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cc7309b-c09d-4908-93d4-08c1a8024d0a.pdf"
+          },
+          {
+            "label": "Q1 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=521d7045-696d-49d3-b923-4f1e6f70ff54.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Technologies",
+            "value": 58.0,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Services",
+            "value": 29.5,
+            "unit": "% of revenue"
+          },
+          {
+            "label": "Systems",
+            "value": 12.5,
+            "unit": "% of revenue"
+          }
+        ]
+      },
+      {
+        "category": "business_model",
+        "title": "Non-traditional industries reached 44% of orders",
+        "text": "Industries outside chemicals and pharma, such as oil and gas, petrochemicals, defence, nuclear, metals and minerals and semiconductors, brought 23% of order intake in FY23, 31% in FY24, 33% in FY25, 42% in FY26 and 44% in H1 FY27.",
+        "period": "FY23 to H1 FY27",
+        "sources": [
+          {
+            "label": "Q4 FY26 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a509711-b9b7-4ab9-b993-4f6be6962107.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf"
+          }
+        ],
+        "metrics": [
+          {
+            "label": "Non-traditional, FY23",
+            "value": 23,
+            "unit": "% of order intake"
+          },
+          {
+            "label": "Non-traditional, FY24",
+            "value": 31,
+            "unit": "% of order intake"
+          },
+          {
+            "label": "Non-traditional, FY25",
+            "value": 33,
+            "unit": "% of order intake"
+          },
+          {
+            "label": "Non-traditional, FY26",
+            "value": 42,
+            "unit": "% of order intake"
+          },
+          {
+            "label": "Non-traditional, H1 FY27",
+            "value": 44,
+            "unit": "% of order intake"
+          }
+        ]
+      },
+      {
+        "category": "capabilities",
+        "title": "40-50% share of the glass-lined market",
+        "text": "Management puts the company's glass-lined market share at 40-50% and calls it the market leader in most markets; CRT has the industry's largest installed base, with a large aftermarket and service franchise. Management describes glass-lined as a mature market where the task is cutting cost, not gaining share.",
+        "period": "Q2 FY26 to Q1 FY27",
+        "sources": [
+          {
+            "label": "Q2 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d7907bd-25b7-449a-b351-be47944cc470.pdf"
+          },
+          {
+            "label": "Q1 FY27 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=521d7045-696d-49d3-b923-4f1e6f70ff54.pdf"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abe1b8dc-3b81-47e2-951d-ce2bd0e83f00.pdf"
+          }
+        ]
+      },
+      {
+        "category": "footprint",
+        "title": "19 manufacturing facilities across four continents",
+        "text": "The group has 19 manufacturing facilities across four continents; the Indian parent's (standalone) plants are at Karamsad and Vatva in Gujarat. Glass-lined plants ran in the US, Brazil, the UK, Italy, Germany, China and India; the UK plant has since closed and the Hyderabad plant was merged into Karamsad in FY25.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Annual Report FY2025-26",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abe1b8dc-3b81-47e2-951d-ce2bd0e83f00.pdf"
+          },
+          {
+            "label": "Q1 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cc7309b-c09d-4908-93d4-08c1a8024d0a.pdf"
+          },
+          {
+            "label": "Q2 FY27 investor presentation",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf"
+          }
+        ]
+      },
+      {
+        "category": "expansion",
+        "title": "Edlon grew to a USD 25 Mn semiconductor business",
+        "text": "Edlon, the US fluoropolymer-lining business inside CRT, was a USD 10 Mn business put up for sale a few years ago; it was kept as semiconductor demand rose and is now a USD 25 Mn, high-margin business, for which a new US site was announced.",
+        "period": "FY26",
+        "sources": [
+          {
+            "label": "Q4 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b898ceb5-6fa9-44e1-b612-1fc569d993c6.pdf"
+          },
+          {
+            "label": "Q3 FY26 earnings call transcript",
+            "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abe1b8dc-3b81-47e2-951d-ce2bd0e83f00.pdf"
+          }
+        ]
+      }
+    ],
+    "what_changed": {
+      "headline": "Regrouped into four global divisions while restructuring loss-making Europe",
+      "text": "From Q1 FY27 the group reports four global divisions instead of regions. H1 FY27 revenue rose 17% to ₹1,989 Cr, led by PPT (+29%) and PST (+51%) while CRT grew 5%. The loss-making European entities lost about ₹43 Cr at EBITDA, so the reported margin was 10.2% against 15.2% without them. The UK plant is closed, German headcount has been cut and selected work is moving to Poland and India.",
+      "period": "H1 FY27",
+      "sources": [
+        {
+          "label": "Q2 FY27 investor presentation",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf"
+        },
+        {
+          "label": "Q2 FY27 earnings call transcript",
+          "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=405cfdbd-600f-4dc1-8a3a-0cbc4fce9be1.pdf"
+        }
+      ]
+    }
+  },
+  "about_sources": [
+    {
+      "label": "Annual Report FY2025-26",
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7054a515-7a1a-40f4-a67e-e425c72e05fc.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d93b006-25ae-42bb-82a5-9cb265d42ed9.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=405cfdbd-600f-4dc1-8a3a-0cbc4fce9be1.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q1 FY27 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cc7309b-c09d-4908-93d4-08c1a8024d0a.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q1 FY27 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=521d7045-696d-49d3-b923-4f1e6f70ff54.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 investor presentation",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2a509711-b9b7-4ab9-b993-4f6be6962107.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q4 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b898ceb5-6fa9-44e1-b612-1fc569d993c6.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q3 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=abe1b8dc-3b81-47e2-951d-ce2bd0e83f00.pdf",
+      "locator": "company background, timeline and facts"
+    },
+    {
+      "label": "Q2 FY26 earnings call transcript",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d7907bd-25b7-449a-b351-be47944cc470.pdf",
+      "locator": "company background, timeline and facts"
+    }
+  ]
+}

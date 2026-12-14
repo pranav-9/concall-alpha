@@ -289,6 +289,13 @@
     "source": "https://glandpharma.com/images/header_logo.webp",
     "fetchedAt": "2026-10-29"
   },
+  "GMMPFAUDLR": {
+    "site": "https://www.gmmpfaudler.com/",
+    "siteFrom": "company.website",
+    "tier": "icon",
+    "source": "https://www.gmmpfaudler.com/assets/site/custom/images/favicon/favicon_new.png",
+    "fetchedAt": "2026-12-14"
+  },
   "GOLDIAM": {
     "tier": "favicon-32",
     "source": "google-favicon",
